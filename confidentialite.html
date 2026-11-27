@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité — Pompio</title>
+  <meta name="description" content="Notice de confidentialité de Pompio : aucune donnée sur un serveur Pompio, ce qui reste sur le téléphone et ce qui est envoyé aux services publics.">
+  <meta name="theme-color" content="#18342C">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <nav class="wrap" aria-label="Navigation principale">
+      <a class="brand" href="./" aria-label="Pompio, accueil">
+        <svg viewBox="97 76 206 308" aria-hidden="true"><path d="M200 76c-18 29-103 126-103 205a103 103 0 0 0 206 0C303 202 218 105 200 76Z" fill="#D9EF73"/><path d="M200 157c-8 15-49 69-49 119a49 49 0 0 0 98 0c0-50-41-104-49-119Z" fill="#18342C"/><path d="M201 201v23m0 22v21" stroke="#D9EF73" stroke-width="9" stroke-linecap="round"/></svg>
+        pompio
+      </a>
+      <ul>
+        <li class="opt"><a href="./#fonctionnement">Fonctionnement</a></li>
+        <li><a href="./#confidentialite">Vos données</a></li>
+        <li><a href="./#sources">Sources</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="contenu" class="wrap doc"><!-- Copie de Pompio/docs/legal/confidentialite.html (source, vérifiée par les tests) : synchroniser à chaque changement. -->
+    <p class="meta">Pompio · version du 27 novembre 2026</p>
+    <h1>Confidentialité</h1>
+    <p>Éditeur : MZ. Pompio ne crée pas de compte et n’exploite aucun serveur applicatif, publicité ou outil de mesure d’audience. Cette page décrit le traitement effectué par l’application et les services publics qu’elle interroge.</p>
+    <p>Pompio est un service indépendant : il n’est ni édité ni approuvé par l’État ou une administration (DGCCRF, IGN…). Il réutilise leurs données publiques ouvertes, dont la source est citée ci-dessous.</p>
+    <h2>Données sur votre appareil</h2>
+    <p>Vos préférences, favoris, véhicule, cache de résultats, zone de recherche et, si vous les définissez, les raccourcis « Domicile » et « Travail » (adresse choisie, position arrondie à environ 100 m) sont conservés localement pour faire fonctionner l’application hors connexion. Ils ne sont pas copiés dans les sauvegardes en ligne du téléphone. La position GPS précise sert au calcul des résultats sur le téléphone et est transmise aux services publics concernés lors d’une recherche. Pompio ne la conserve pas comme historique. Les rappels, si vous les activez, sont planifiés par le système de notifications local du téléphone.</p>
+    <p>« Effacer les données locales » dans Réglages supprime les données et le cache enregistrés par Pompio sur cet appareil. La désinstallation peut également supprimer ces données. Cette action ne supprime pas d’éventuels journaux conservés par les services tiers.</p>
+    <h2>Requêtes aux services publics</h2>
+    <ul>
+      <li>Une recherche de carburant transmet à l’API publique de la DGCCRF (<code>data.economie.gouv.fr</code>) la position précise, le rayon, le carburant et les champs demandés pour rechercher les stations proches.</li>
+      <li>Une recherche de bornes transmet à l’API tabulaire de data.gouv.fr (<code>tabular-api.data.gouv.fr</code>), qui sert la Base nationale des IRVE, une zone de recherche calculée depuis la position précise.</li>
+      <li>Une recherche par adresse envoie le texte saisi à la Base Adresse Nationale, sur la Géoplateforme de l’IGN (<code>data.geopf.fr</code>).</li>
+      <li>La carte charge les tuiles du Plan IGN depuis la Géoplateforme (<code>data.geopf.fr</code>).</li>
+    </ul>
+    <p>Ces services peuvent recevoir les données techniques ordinaires des requêtes réseau, dont l’adresse IP. Chaque organisme applique ses propres règles de sécurité, journalisation et conservation, sous sa responsabilité. Pompio ne maîtrise pas leurs journaux et ne peut pas les effacer à votre place. Les recherches ne passent pas par une infrastructure exploitée par Pompio.</p>
+    <h2>Application GPS</h2>
+    <p>« Y aller » transmet seulement les coordonnées de la station à l’application GPS que vous choisissez (Google Maps, Waze, Plans…), qui applique ses propres règles de confidentialité.</p>
+    <h2>Permissions</h2>
+    <p>La localisation n’est demandée qu’après votre action et peut être refusée ; vous pouvez aussi saisir une adresse. Les notifications sont facultatives et ne sont pas envoyées depuis un serveur Pompio. Aucun compte tiers ni permission de suivi publicitaire n’est requis.</p>
+    <h2>Sources des données</h2>
+    <p>Les résultats proviennent des jeux publics DGCCRF « Prix des carburants » (<a href="https://www.prix-carburants.gouv.fr">prix-carburants.gouv.fr</a>), Base nationale des IRVE (<a href="https://transport.data.gouv.fr">transport.data.gouv.fr</a>), Base Adresse Nationale (<a href="https://adresse.data.gouv.fr">adresse.data.gouv.fr</a>) et Plan IGN (<a href="https://geoservices.ign.fr">geoservices.ign.fr</a>), réutilisés sous Licence Ouverte (Etalab 2.0). Les données de prix, horaires et disponibilité sont déclaratives et peuvent être anciennes.</p>
+    <h2>Contact</h2>
+    <p id="contact">Pour toute question sur cette notice ou sur l’application, y compris une demande relative à l’affichage d’une marque : <a href="mailto:moncocondouillet@gmail.com">moncocondouillet@gmail.com</a>.</p>
+    <h2>Évolutions</h2>
+    <p>Cette notice peut être actualisée si les traitements changent. Date de cette version : 27 novembre 2026.</p>
+    </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Pompio · Contact : <a href="mailto:moncocondouillet@gmail.com">moncocondouillet@gmail.com</a></p>
+      <ul>
+        <li><a href="confidentialite.html">Confidentialité</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
