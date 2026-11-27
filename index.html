@@ -3,161 +3,357 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pompio — La bonne station. Maintenant.</title>
-  <meta name="description" content="Pompio trouve la station-service ou la borne de recharge qu’il vous faut, avec les prix officiels datés. Sans compte, sans publicité, vos données restent sur votre téléphone.">
-  <meta name="theme-color" content="#18342C">
+  <title>Bonarrêt : prix des carburants et bornes de recharge près de vous</title>
+  <meta name="description" content="Station essence la moins chère ou borne de recharge compatible près de vous, avec les prix officiels datés. Appli Android gratuite, sans compte ni pub.">
+  <link rel="canonical" href="https://moncocondouillet.github.io/pompio-site/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0E211B">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icone-192.png">
   <link rel="stylesheet" href="style.css">
+
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:title" content="Pompio — La bonne station. Maintenant.">
-  <meta property="og:description" content="Prix officiels des carburants et bornes de recharge autour de vous. Sans compte, sans publicité.">
+  <meta property="og:site_name" content="Bonarrêt">
+  <meta property="og:title" content="Bonarrêt : la bonne station, maintenant">
+  <meta property="og:description" content="Prix officiels des carburants et bornes de recharge autour de vous. Gratuit, sans compte, sans publicité.">
   <meta property="og:image" content="https://moncocondouillet.github.io/pompio-site/img/banniere.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="bonarrêt — La bonne station. Maintenant. Carburant et recharge, prix officiels, sans compte.">
   <meta property="og:url" content="https://moncocondouillet.github.io/pompio-site/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Bonarrêt",
+        "url": "https://moncocondouillet.github.io/pompio-site/",
+        "description": "Bonarrêt trouve la station-service ou la borne de recharge qu’il vous faut autour de vous, avec les prix officiels des carburants et leur date. Sans compte, sans publicité.",
+        "operatingSystem": "Android 7.0 ou plus",
+        "applicationCategory": "TravelApplication",
+        "inLanguage": "fr-FR",
+        "image": "https://moncocondouillet.github.io/pompio-site/img/icone-512.png",
+        "screenshot": [
+          "https://moncocondouillet.github.io/pompio-site/img/accueil.webp",
+          "https://moncocondouillet.github.io/pompio-site/img/fiche.webp",
+          "https://moncocondouillet.github.io/pompio-site/img/carte.webp",
+          "https://moncocondouillet.github.io/pompio-site/img/recharge.webp"
+        ],
+        "featureList": [
+          "Prix des carburants officiels et datés (Gazole, SP95-E10, SP95, SP98, E85, GPLc)",
+          "Bornes de recharge compatibles avec votre véhicule",
+          "Carte IGN des prix",
+          "Classement expliqué : prix, distance, date du prix",
+          "Fonctionne hors connexion",
+          "Sans compte, sans publicité, sans suivi"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "author": { "@type": "Person", "name": "MZ" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Comment trouver la station essence la moins chère autour de moi ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ouvrez Bonarrêt : la station recommandée s’affiche en haut de l’écran, avec le prix, la distance et la date du prix. Vous pouvez aussi trier par « Moins cher » ou « Plus proche », ou parcourir la carte IGN des prix." } },
+          { "@type": "Question", "name": "D’où viennent les prix des carburants affichés ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Des données publiques ouvertes de la DGCCRF (prix-carburants.gouv.fr), déclarées par les stations. Chaque prix est affiché avec sa date ; un prix ancien est signalé, jamais caché. Les prix peuvent avoir changé : vérifiez sur place." } },
+          { "@type": "Question", "name": "Bonarrêt trouve-t-il les bornes de recharge pour voiture électrique ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui. Bonarrêt s’appuie sur la Base nationale des IRVE et affiche la puissance, les prises et le tarif déclaré. Une borne n’est dite « compatible » que lorsque c’est prouvé pour votre voiture." } },
+          { "@type": "Question", "name": "Quels carburants sont pris en charge ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Gazole, SP95-E10, SP95, SP98, E85 (superéthanol) et GPLc, ainsi que la recharge électrique." } },
+          { "@type": "Question", "name": "Faut-il créer un compte ? Mes données sont-elles revendues ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Aucun compte. Bonarrêt n’a pas de serveur à lui : vos réglages restent sur votre téléphone, et rien n’est envoyé à des annonceurs." } },
+          { "@type": "Question", "name": "Bonarrêt est-il gratuit ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui : l’essentiel est gratuit, pour toujours, et sans publicité. L’application arrive bientôt sur Google Play, pour Android 7 et plus." } },
+          { "@type": "Question", "name": "Bonarrêt fonctionne-t-il sans réseau ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Les derniers résultats restent affichés hors connexion, avec leur heure, tout comme vos favoris, Domicile et Travail." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
+
   <header class="top">
     <nav class="wrap" aria-label="Navigation principale">
-      <a class="brand" href="./" aria-label="Pompio, accueil">
-        <svg viewBox="97 76 206 308" aria-hidden="true"><path d="M200 76c-18 29-103 126-103 205a103 103 0 0 0 206 0C303 202 218 105 200 76Z" fill="#D9EF73"/><path d="M200 157c-8 15-49 69-49 119a49 49 0 0 0 98 0c0-50-41-104-49-119Z" fill="#18342C"/><path d="M201 201v23m0 22v21" stroke="#D9EF73" stroke-width="9" stroke-linecap="round"/></svg>
-        pompio
+      <a class="brand" href="./" aria-label="Bonarrêt, accueil">
+        <svg viewBox="97 76 206 308" aria-hidden="true"><path d="M200 76c-18 29-103 126-103 205a103 103 0 0 0 206 0C303 202 218 105 200 76Z" fill="#D9EF73"/><path d="M200 157c-8 15-49 69-49 119a49 49 0 0 0 98 0c0-50-41-104-49-119Z" fill="#0E211B"/><path d="M201 201v23m0 22v21" stroke="#D9EF73" stroke-width="9" stroke-linecap="round"/></svg>
+        bonarrêt
       </a>
       <ul>
         <li class="opt"><a href="#fonctionnement">Fonctionnement</a></li>
+        <li class="opt"><a href="#classement">Classement</a></li>
         <li><a href="#confidentialite">Vos données</a></li>
-        <li><a href="#sources">Sources</a></li>
+        <li><a href="#questions">Questions</a></li>
+        <li><p class="status"><span class="dot" aria-hidden="true"></span>Bientôt sur Google Play</p></li>
       </ul>
     </nav>
   </header>
 
   <main id="contenu">
     <div class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div class="copy">
-          <h1>La bonne station.<br><em>Maintenant.</em></h1>
-          <p class="lead">Pompio répond à une seule question : où faire le plein ou recharger, tout de suite ? Une réponse claire, avec les prix officiels et leur date.</p>
-          <p class="badge">Bientôt sur Google Play <small>· Android 7 et plus</small></p>
+          <h1>
+            <span class="kicker">Prix des carburants · Bornes de recharge</span>
+            <span class="line"><span>La bonne station.</span></span>
+            <span class="line"><span><em>Maintenant.</em></span></span>
+          </h1>
+          <p class="lead">Bonarrêt répond à une seule question : où faire le plein ou recharger, tout de suite ? Une réponse claire, avec les prix officiels et leur date.</p>
+          <div class="actions">
+            <a class="btn" href="#fonctionnement">Découvrir Bonarrêt
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <p class="soon">Bientôt sur Google Play <span>· Android 7 et plus</span></p>
+          </div>
           <ul class="facts">
-            <li>Sans inscription</li>
-            <li>Sans publicité</li>
-            <li>L’essentiel gratuit, pour toujours</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans inscription</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans publicité</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>L’essentiel gratuit, pour toujours</li>
           </ul>
         </div>
-        <div class="phones">
-          <div class="phone"><img src="img/accueil.webp" width="540" height="1170" alt="Accueil de Pompio : la station recommandée en SP95-E10 à 1,909 € le litre, à 2 km, sans rupture signalée, avec le bouton « Y aller »."></div>
-          <div class="phone"><img src="img/recharge.webp" width="540" height="1170" alt="Recharge : une borne compatible avec la prise CCS, jusqu’à 150 kW, à 520 m."></div>
+
+        <div class="visual">
+          <div class="v-back"><div class="device"><img src="img/recharge.webp" width="540" height="1170" decoding="async" alt="Recharge : une borne compatible avec la prise CCS, jusqu’à 150 kW, à 520 m."></div></div>
+          <div class="v-main"><div class="device"><img src="img/accueil.webp" width="540" height="1170" fetchpriority="high" alt="Accueil de Bonarrêt : la station recommandée en SP95-E10 à 1,909 € le litre, à 2 km, sans rupture signalée, avec le bouton « Y aller »."></div></div>
+          <div class="totem" aria-hidden="true">
+            <p class="lbl">SP95-E10 · Recommandé</p>
+            <p class="price" data-count="1909"><span class="big">1,90</span><sup>9</sup><span class="unit">€/L</span></p>
+            <p class="meta-row"><span>Déclaré auj. 15 h 37</span><span>2,0 km</span></p>
+          </div>
+          <div class="why" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18342C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.5V14M12 17h.01"/></svg>
+            <div><p>Pourquoi ce choix ?</p><p>−7,1 cts vs moyenne alentour</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proof">
+        <div class="wrap">
+          <p class="eyebrow">Construit sur les données publiques ouvertes</p>
+          <p>prix-carburants.gouv.fr</p>
+          <p>Base nationale des IRVE</p>
+          <p>Base Adresse Nationale</p>
+          <p>Plan IGN</p>
         </div>
       </div>
     </div>
 
-    <section id="fonctionnement">
-      <div class="wrap">
-        <h2>Une réponse, pas une liste à éplucher</h2>
-        <p class="intro">En ouvrant Pompio, la meilleure option est déjà en haut de l’écran. Un geste sur « Y aller », et votre application GPS prend le relais.</p>
-        <div class="grid">
-          <article class="card">
-            <div class="icon" aria-hidden="true">1</div>
-            <h3>La bonne station, en un coup d’œil</h3>
-            <p>Le prix, la distance, la date du prix et la raison du choix : la moins chère, la plus proche ou le meilleur compromis.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">€</div>
-            <h3>Des prix datés, jamais inventés</h3>
-            <p>Les prix déclarés par les stations, avec leur date. Un prix ancien est signalé, jamais caché. Une station en rupture signalée n’est jamais recommandée.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">⚡</div>
-            <h3>Carburant et recharge</h3>
-            <p>Gazole, SP95-E10, SP95, SP98, E85, GPLc et bornes de recharge. « Compatible » seulement quand c’est prouvé pour votre voiture.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">⌁</div>
-            <h3>Même hors connexion</h3>
-            <p>Les derniers résultats restent affichés, avec leur heure. Favoris, Domicile et Travail, mode conduite en très grand.</p>
-          </article>
-        </div>
+    <div class="ticker">
+      <div class="ticker-track">
+        <ul aria-label="Carburants et recharges pris en charge">
+          <li>Gazole</li><li>SP95-E10</li><li>SP95</li><li>SP98</li><li>E85 superéthanol</li><li>GPLc</li><li>Recharge CCS</li><li>Type 2</li><li>Prix officiels datés</li><li>Carte IGN</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Gazole</li><li>SP95-E10</li><li>SP95</li><li>SP98</li><li>E85 superéthanol</li><li>GPLc</li><li>Recharge CCS</li><li>Type 2</li><li>Prix officiels datés</li><li>Carte IGN</li>
+        </ul>
       </div>
-    </section>
+    </div>
 
-    <section aria-labelledby="ecrans" style="padding-top:0">
+    <!-- 01 — Fonctionnement -->
+    <section id="fonctionnement" class="sec">
       <div class="wrap">
-        <h2 id="ecrans">Chaque écran va droit au but</h2>
-        <div class="gallery" tabindex="0" aria-label="Captures d’écran, défilement horizontal">
-          <figure>
-            <div class="phone"><img src="img/fiche.webp" width="540" height="1170" loading="lazy" alt="Fiche d’une station : prix de chaque carburant, ruptures, horaires et « Y aller » sous le pouce."></div>
-            <figcaption>La fiche station<span>Tous les carburants, les horaires, les services déclarés.</span></figcaption>
-          </figure>
-          <figure>
-            <div class="phone"><img src="img/carte.webp" width="540" height="1170" loading="lazy" alt="Carte IGN avec les prix des stations, marqués d’une flèche vers le bas, un tiret ou une flèche vers le haut."></div>
-            <figcaption>La carte IGN<span>Chaque prix dit s’il est bas, moyen ou élevé, par une flèche et pas seulement par une couleur.</span></figcaption>
-          </figure>
-          <figure>
-            <div class="phone"><img src="img/pourquoi.webp" width="540" height="1170" loading="lazy" alt="Explication du classement : écart à la moyenne, distance à vol d’oiseau et date du prix."></div>
-            <figcaption>« Pourquoi ? »<span>Le choix est toujours expliqué.</span></figcaption>
-          </figure>
-          <figure>
-            <div class="phone"><img src="img/recharge.webp" width="540" height="1170" loading="lazy" alt="Liste des bornes de recharge triées par pertinence."></div>
-            <figcaption>Les bornes<span>Puissance, prises et tarif déclaré, compatibilité d’abord.</span></figcaption>
-          </figure>
+        <p class="eyebrow reveal">01 — Fonctionnement</p>
+        <div class="head">
+          <h2 class="reveal">Une réponse,<br>pas une liste à éplucher.</h2>
+          <p class="reveal" style="--d:1">En ouvrant Bonarrêt, la meilleure option est déjà en haut de l’écran : la station-service la moins chère, la plus proche ou le meilleur compromis. Un geste sur « Y aller », et votre application GPS prend le relais.</p>
         </div>
-      </div>
-    </section>
-
-    <section aria-labelledby="classement" style="padding-top:0">
-      <div class="wrap">
-        <h2 id="classement">Un classement expliqué, jamais acheté</h2>
-        <p class="intro">Le choix « Recommandé » pèse trois choses, toujours les mêmes, pour tout le monde.</p>
-        <div class="rank" role="list">
-          <div class="bar" role="listitem"><span>Le prix</span><div aria-hidden="true"><i style="width:100%"></i></div></div>
-          <div class="bar" role="listitem"><span>La distance</span><div aria-hidden="true"><i style="width:50%"></i></div></div>
-          <div class="bar" role="listitem"><span>La date du prix</span><div aria-hidden="true"><i style="width:17%"></i></div></div>
-        </div>
-        <p class="note">Le prix compte le plus, puis la distance à vol d’oiseau, puis la fraîcheur du prix. Les stations en rupture signalée sont écartées. Aucune enseigne ne paie pour être mieux placée.</p>
-      </div>
-    </section>
-
-    <section id="confidentialite" style="padding-top:0">
-      <div class="wrap">
-        <div class="privacy">
-          <div>
-            <h2>Pas de compte. Pas de publicité. Pas de suivi.</h2>
-            <p>Pompio n’a pas de serveur à lui. Vos réglages restent sur votre téléphone.</p>
+        <div class="feat">
+          <div class="stage reveal">
+            <div class="device"><img src="img/fiche.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Fiche d’une station : prix de chaque carburant, ruptures, horaires et « Y aller » sous le pouce."></div>
           </div>
-          <div>
-            <h3>Gardé sur le téléphone</h3>
+          <ol class="rows">
+            <li class="row reveal">
+              <span class="n">01</span>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
+              <div><h3>La bonne station, en un coup d’œil</h3><p>Le prix, la distance, la date du prix et la raison du choix : la moins chère, la plus proche ou le meilleur compromis.</p></div>
+            </li>
+            <li class="row reveal" style="--d:1">
+              <span class="n">02</span>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+              <div><h3>Des prix datés, jamais inventés</h3><p>Les prix des carburants déclarés par les stations, avec leur date. Un prix ancien est signalé, jamais caché. Une station en rupture signalée n’est jamais recommandée.</p></div>
+            </li>
+            <li class="row reveal" style="--d:2">
+              <span class="n">03</span>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z"/></svg></span>
+              <div><h3>Carburant et recharge électrique</h3><p>Gazole, SP95-E10, SP95, SP98, E85, GPLc et bornes de recharge. « Compatible » seulement quand c’est prouvé pour votre voiture.</p></div>
+            </li>
+            <li class="row reveal" style="--d:3">
+              <span class="n">04</span>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 6-3.2M22 8.5a15 15 0 0 0-9.5-3.9M5.5 12.3a10 10 0 0 1 3-1.8M18.5 12.3a10 10 0 0 0-2.6-1.6M9 16a4.5 4.5 0 0 1 5.5-.4M12 19.5h.01M3 3l18 18"/></svg></span>
+              <div><h3>Même hors connexion</h3><p>Les derniers résultats restent affichés, avec leur heure. Favoris, Domicile et Travail, mode conduite en très grand.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — Écrans -->
+    <section class="sec sec-tight" aria-labelledby="ecrans">
+      <div class="wrap">
+        <p class="eyebrow reveal">02 — Écrans</p>
+        <h2 id="ecrans" class="reveal">Chaque écran va droit au but.</h2>
+        <div class="gallery" tabindex="0" aria-label="Captures d’écran de l’application">
+          <figure class="reveal">
+            <div class="device"><img src="img/fiche.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Fiche d’une station : prix de chaque carburant, ruptures, horaires."></div>
+            <figcaption><b>La fiche station</b><span>Tous les carburants, les horaires, les services déclarés.</span></figcaption>
+          </figure>
+          <figure class="reveal" style="--d:1">
+            <div class="device"><img src="img/carte.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Carte IGN avec les prix des stations, marqués d’une flèche vers le bas, un tiret ou une flèche vers le haut."></div>
+            <figcaption><b>La carte des prix IGN</b><span>Chaque prix dit s’il est bas, moyen ou élevé, par une flèche et pas seulement par une couleur.</span></figcaption>
+          </figure>
+          <figure class="reveal" style="--d:2">
+            <div class="device"><img src="img/pourquoi.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Explication du classement : écart à la moyenne, distance à vol d’oiseau et date du prix."></div>
+            <figcaption><b>« Pourquoi ? »</b><span>Le choix est toujours expliqué.</span></figcaption>
+          </figure>
+          <figure class="reveal" style="--d:3">
+            <div class="device"><img src="img/recharge.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Liste des bornes de recharge triées par pertinence."></div>
+            <figcaption><b>Les bornes de recharge</b><span>Puissance, prises et tarif déclaré, compatibilité d’abord.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Classement -->
+    <section id="classement" class="sec dark">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow reveal">03 — Classement</p>
+          <h2 class="reveal">Un classement expliqué, <em>jamais acheté.</em></h2>
+          <p class="reveal" style="--d:1">Le choix « Recommandé » pèse trois choses, toujours les mêmes, pour tout le monde.</p>
+        </div>
+        <div class="panel reveal" style="--d:1">
+          <p class="lbl">Ce qui compte dans « Recommandé »</p>
+          <div class="weights-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <ul class="weights">
+            <li><span class="sw" style="background:#D9EF73" aria-hidden="true"></span><span class="txt">Le prix <span>· compte le plus</span></span><span class="pips" style="color:#D9EF73" aria-hidden="true">●●●</span></li>
+            <li><span class="sw" style="background:#7FAF6E" aria-hidden="true"></span><span class="txt">La distance <span>· à vol d’oiseau</span></span><span class="pips" style="color:#7FAF6E" aria-hidden="true">●●<i>●</i></span></li>
+            <li><span class="sw" style="background:#3F6F5D;box-shadow:inset 0 0 0 1px #6F9A88" aria-hidden="true"></span><span class="txt">La date du prix <span>· compte le moins</span></span><span class="pips" style="color:#9DBFA9" aria-hidden="true">●<i>●●</i></span></li>
+          </ul>
+          <ul class="chips">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#E6EEE9" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Ruptures signalées : écartées</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="#E6EEE9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/></svg>Aucune enseigne ne paie pour être mieux placée</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Vos données -->
+    <section id="confidentialite" class="sec">
+      <div class="wrap">
+        <p class="eyebrow reveal">04 — Vos données</p>
+        <h2 class="manifesto">
+          <span class="reveal">Pas de compte.</span>
+          <span class="reveal" style="--d:1">Pas de publicité.</span>
+          <span class="reveal" style="--d:2">Pas de suivi.</span>
+        </h2>
+        <p class="reveal" style="--d:3">Bonarrêt n’a pas de serveur à lui. Vos réglages restent sur votre téléphone.</p>
+        <div class="ledger">
+          <div class="reveal">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Gardé sur le téléphone</h3>
             <ul><li>Véhicule et carburant</li><li>Favoris</li><li>Lieux récents, Domicile, Travail</li><li>Résultats enregistrés</li></ul>
           </div>
-          <div>
-            <h3>Envoyé pour chercher</h3>
+          <div class="reveal" style="--d:1">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>Envoyé pour chercher</h3>
             <ul><li>Votre position, le temps de la recherche, aux services publics</li><li>Le texte d’une adresse cherchée</li></ul>
-            <h3 style="margin-top:18px">Jamais envoyé</h3>
-            <ul><li>Une identité ou un compte</li><li>Un historique de vos positions</li><li>Quoi que ce soit à des annonceurs</li></ul>
-            <p><a href="confidentialite.html">Lire la notice de confidentialité</a></p>
           </div>
+          <div class="reveal" style="--d:2">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Jamais envoyé</h3>
+            <ul><li>Une identité ou un compte</li><li>Un historique de vos positions</li><li>Quoi que ce soit à des annonceurs</li></ul>
+          </div>
+        </div>
+        <a class="more" href="confidentialite.html">Lire la notice de confidentialité
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 05 — Sources -->
+    <section id="sources" class="sec sources-sec">
+      <div class="wrap">
+        <div class="head">
+          <div>
+            <p class="eyebrow reveal">05 — Sources</p>
+            <h2 class="reveal">Les sources des données.</h2>
+          </div>
+          <p class="reveal" style="--d:1">Bonarrêt est un service indépendant : il n’est ni édité ni approuvé par l’État ou une administration (DGCCRF, IGN…). Il réutilise leurs données publiques ouvertes, sous Licence Ouverte (Etalab 2.0), et n’est affilié à aucune enseigne.</p>
+        </div>
+        <ul class="table">
+          <li class="reveal"><b>Prix, ruptures et horaires</b><span>DGCCRF, flux publié sur <a href="https://data.economie.gouv.fr">data.economie.gouv.fr</a></span><a href="https://www.prix-carburants.gouv.fr">prix-carburants.gouv.fr ↗</a></li>
+          <li class="reveal" style="--d:1"><b>Bornes de recharge</b><span>Base nationale des IRVE</span><a href="https://transport.data.gouv.fr">transport.data.gouv.fr ↗</a></li>
+          <li class="reveal" style="--d:2"><b>Adresses</b><span>Base Adresse Nationale</span><a href="https://adresse.data.gouv.fr">adresse.data.gouv.fr ↗</a></li>
+          <li class="reveal" style="--d:3"><b>Fond de carte</b><span>Plan IGN, Géoplateforme de l’IGN</span><a href="https://geoservices.ign.fr">geoservices.ign.fr ↗</a></li>
+        </ul>
+        <p class="fine">Les prix et disponibilités sont déclarés par les stations et peuvent avoir changé : vérifiez sur place. Les distances sont à vol d’oiseau.</p>
+      </div>
+    </section>
+
+    <!-- 06 — Questions -->
+    <section id="questions" class="sec" aria-labelledby="faq-titre">
+      <div class="wrap">
+        <p class="eyebrow reveal">06 — Questions</p>
+        <h2 id="faq-titre" class="reveal">Questions fréquentes.</h2>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Comment trouver la station essence la moins chère autour de moi ?</summary>
+            <div class="a"><p>Ouvrez Bonarrêt : la station recommandée s’affiche en haut de l’écran, avec le prix, la distance et la date du prix. Vous pouvez aussi trier par « Moins cher » ou « Plus proche », ou parcourir la carte IGN des prix.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>D’où viennent les prix des carburants affichés ?</summary>
+            <div class="a"><p>Des données publiques ouvertes de la DGCCRF (prix-carburants.gouv.fr), déclarées par les stations. Chaque prix est affiché avec sa date ; un prix ancien est signalé, jamais caché. Les prix peuvent avoir changé : vérifiez sur place.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Bonarrêt trouve-t-il les bornes de recharge pour voiture électrique ?</summary>
+            <div class="a"><p>Oui. Bonarrêt s’appuie sur la Base nationale des IRVE et affiche la puissance, les prises et le tarif déclaré. Une borne n’est dite « compatible » que lorsque c’est prouvé pour votre voiture.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Quels carburants sont pris en charge ?</summary>
+            <div class="a"><p>Gazole, SP95-E10, SP95, SP98, E85 (superéthanol) et GPLc, ainsi que la recharge électrique.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Faut-il créer un compte ? Mes données sont-elles revendues ?</summary>
+            <div class="a"><p>Aucun compte. Bonarrêt n’a pas de serveur à lui : vos réglages restent sur votre téléphone, et rien n’est envoyé à des annonceurs.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Bonarrêt est-il gratuit ?</summary>
+            <div class="a"><p>Oui : l’essentiel est gratuit, pour toujours, et sans publicité. L’application arrive bientôt sur Google Play, pour Android 7 et plus.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Bonarrêt fonctionne-t-il sans réseau ?</summary>
+            <div class="a"><p>Les derniers résultats restent affichés hors connexion, avec leur heure, tout comme vos favoris, Domicile et Travail.</p></div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section id="sources" style="padding-top:0">
+    <!-- Appel final -->
+    <section class="dark final" aria-labelledby="final-titre">
       <div class="wrap">
-        <h2>Les sources des données</h2>
-        <p class="disclaimer">Pompio est un service indépendant : il n’est ni édité ni approuvé par l’État ou une administration (DGCCRF, IGN…). Il réutilise leurs données publiques ouvertes, sous Licence Ouverte (Etalab 2.0), et n’est affilié à aucune enseigne.</p>
-        <ul class="sources">
-          <li>Prix, ruptures et horaires des stations : DGCCRF, <a href="https://www.prix-carburants.gouv.fr">prix-carburants.gouv.fr</a>, flux publié sur <a href="https://data.economie.gouv.fr">data.economie.gouv.fr</a></li>
-          <li>Bornes de recharge : Base nationale des IRVE, <a href="https://transport.data.gouv.fr">transport.data.gouv.fr</a></li>
-          <li>Adresses : Base Adresse Nationale, <a href="https://adresse.data.gouv.fr">adresse.data.gouv.fr</a></li>
-          <li>Fond de carte : Plan IGN, Géoplateforme de l’IGN, <a href="https://geoservices.ign.fr">geoservices.ign.fr</a></li>
-        </ul>
-        <p class="note">Les prix et disponibilités sont déclarés par les stations et peuvent avoir changé : vérifiez sur place. Les distances sont à vol d’oiseau.</p>
+        <div class="final-l reveal">
+          <svg viewBox="97 76 206 308" aria-hidden="true"><path d="M200 76c-18 29-103 126-103 205a103 103 0 0 0 206 0C303 202 218 105 200 76Z" fill="#D9EF73"/><path d="M200 157c-8 15-49 69-49 119a49 49 0 0 0 98 0c0-50-41-104-49-119Z" fill="#0E211B"/><path d="M201 201v23m0 22v21" stroke="#D9EF73" stroke-width="9" stroke-linecap="round"/></svg>
+          <h2 id="final-titre">La bonne station,<br><em>dès le lancement.</em></h2>
+        </div>
+        <div class="reveal" style="--d:1">
+          <p class="play"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l14-8.5L5 3.5Z"/></svg>Bientôt sur Google Play</p>
+          <p class="fine">Android 7 et plus · Gratuit · Sans compte</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <p>© 2026 Pompio · Contact : <a href="mailto:moncocondouillet@gmail.com">moncocondouillet@gmail.com</a></p>
+      <p>© 2026 Bonarrêt · Contact : <a href="mailto:moncocondouillet@gmail.com">moncocondouillet@gmail.com</a></p>
       <ul>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="mentions-legales.html">Mentions légales</a></li>
