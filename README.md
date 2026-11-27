@@ -1,6 +1,6 @@
-# Site de Bonarrêt
+# Site de Pompio
 
-Site statique de Bonarrêt, publié par GitHub Pages :
+Site statique de Pompio, publié par GitHub Pages :
 https://moncocondouillet.github.io/pompio-site/
 
 - `index.html` : présentation de l’application.
@@ -21,12 +21,5 @@ contenu. Recopiez-la ici à chaque changement, avec la même date.
 
 Le code de l’application n’est pas dans ce dépôt.
 
-## Nom et adresse
-
-Le service s’appelle désormais **Bonarrêt** (anciennement Pompio, nom déjà pris).
-Le dépôt garde son nom `pompio-site` : le renommer changerait l’adresse
-GitHub Pages, et donc l’URL de la notice de confidentialité déclarée dans la
-Play Console. L’adresse définitive sera `bonarret.fr` : une fois le domaine
-acheté, ajouter un fichier `CNAME` contenant `bonarret.fr`, configurer le DNS
-chez le registraire, puis remplacer l’ancienne adresse dans `index.html`
-(canonical, Open Graph, JSON-LD) et `sitemap.xml`.
+Ne pas renommer ce dépôt : son nom fait partie de l’adresse GitHub Pages, donc
+de l’URL de la notice de confidentialité déclarée dans la Play Console.
