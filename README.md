@@ -4,6 +4,9 @@ Site statique de Pompio, publié par GitHub Pages :
 https://moncocondouillet.github.io/pompio-site/
 
 - `index.html` : présentation de l’application.
+- `partenariats.html` + `partenariats.js` : page Partenariats (catégories, charte d’indépendance, formulaire qui prépare un e-mail ;
+  aucun envoi, aucun service externe). Sa charte et son information RGPD reprennent mot pour mot
+  `LegalTexts` de l’application (vérifié par `test/release/contact_and_legal_sync_test.dart`).
 - `confidentialite.html` : notice de confidentialité (URL déclarée dans la Play Console).
 - `mentions-legales.html` : éditeur, hébergeur, indépendance.
 - `style.css` : styles de toutes les pages (mode clair et sombre).
