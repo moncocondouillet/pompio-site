@@ -25,12 +25,12 @@
     </nav>
   </header>
   <main id="contenu" class="wrap doc"><!-- Copie de Pompio/docs/legal/confidentialite.html (source, vérifiée par les tests) : synchroniser à chaque changement. -->
-    <p class="meta">Pompio · version du 27 novembre 2026</p>
+    <p class="meta">Pompio · version du 15 décembre 2026</p>
     <h1>Confidentialité</h1>
     <p>Éditeur : MZ. Pompio ne crée pas de compte et n’exploite aucun serveur applicatif, publicité ou outil de mesure d’audience. Cette page décrit le traitement effectué par l’application et les services publics qu’elle interroge.</p>
     <p>Pompio est un service indépendant : il n’est ni édité ni approuvé par l’État ou une administration (DGCCRF, IGN…). Il réutilise leurs données publiques ouvertes, dont la source est citée ci-dessous.</p>
     <h2>Données sur votre appareil</h2>
-    <p>Vos préférences, favoris, véhicule, cache de résultats, zone de recherche et, si vous les définissez, les raccourcis « Domicile » et « Travail » (adresse choisie, position arrondie à environ 100 m) sont conservés localement pour faire fonctionner l’application hors connexion. Ils ne sont pas copiés dans les sauvegardes en ligne du téléphone. La position GPS précise sert au calcul des résultats sur le téléphone et est transmise aux services publics concernés lors d’une recherche. Pompio ne la conserve pas comme historique. Les rappels, si vous les activez, sont planifiés par le système de notifications local du téléphone.</p>
+    <p>Vos préférences, favoris, véhicule, cache de résultats, zone de recherche et, si vous les définissez, les raccourcis « Domicile » et « Travail » (adresse choisie, position arrondie à environ 100 m) sont conservés localement pour faire fonctionner l’application hors connexion. Ils ne sont pas copiés dans les sauvegardes en ligne du téléphone. La position GPS précise sert au calcul des résultats sur le téléphone et est transmise aux services publics concernés lors d’une recherche. Pompio ne la conserve pas comme historique. Les rappels, si vous les activez, sont planifiés par le système de notifications local du téléphone. Si vous activez l’alerte de baisse de prix, le dernier prix vu de chaque favori surveillé est aussi conservé sur le téléphone pour la comparaison.</p>
     <p>« Effacer les données locales » dans Réglages supprime les données et le cache enregistrés par Pompio sur cet appareil. La désinstallation peut également supprimer ces données. Cette action ne supprime pas d’éventuels journaux conservés par les services tiers.</p>
     <h2>Requêtes aux services publics</h2>
     <ul>
@@ -38,10 +38,27 @@
       <li>Une recherche de bornes transmet à l’API tabulaire de data.gouv.fr (<code>tabular-api.data.gouv.fr</code>), qui sert la Base nationale des IRVE, une zone de recherche calculée depuis la position précise.</li>
       <li>Une recherche par adresse envoie le texte saisi à la Base Adresse Nationale, sur la Géoplateforme de l’IGN (<code>data.geopf.fr</code>).</li>
       <li>La carte charge les tuiles du Plan IGN depuis la Géoplateforme (<code>data.geopf.fr</code>).</li>
+      <li>Si vous activez « Baisse de prix sur mes favoris », le téléphone interroge la même API de la DGCCRF (<code>data.economie.gouv.fr</code>) environ toutes les 2 heures entre 8 h et 21 h, y compris application fermée, avec les seuls identifiants de vos stations favorites situées près de votre dernière zone de recherche, de « Domicile » ou de « Travail ». Aucune position n’est transmise ; la comparaison des prix est faite sur le téléphone.</li>
     </ul>
     <p>Ces services peuvent recevoir les données techniques ordinaires des requêtes réseau, dont l’adresse IP. Chaque organisme applique ses propres règles de sécurité, journalisation et conservation, sous sa responsabilité. Pompio ne maîtrise pas leurs journaux et ne peut pas les effacer à votre place. Les recherches ne passent pas par une infrastructure exploitée par Pompio.</p>
     <h2>Application GPS</h2>
     <p>« Y aller » transmet seulement les coordonnées de la station à l’application GPS que vous choisissez (Google Maps, Waze, Plans…), qui applique ses propres règles de confidentialité.</p>
+    <h2>Signalements</h2>
+    <p>« Signaler un problème », sur une fiche station ou borne, ouvre la messagerie du téléphone avec un message prérempli : nom, adresse et identifiant de la fiche, carburant et prix affichés, version de l’application. Votre position n’y figure jamais. Pompio n’envoie rien lui-même : vous relisez le message et l’envoyez vous-même à l’adresse de contact ci-dessous, qui reçoit alors votre adresse e-mail et ce que vous avez écrit. Ces messages ne servent qu’à repérer et corriger une erreur et ne sont pas cédés ; ils transitent par les fournisseurs de messagerie de l’expéditeur et de l’éditeur (Google, pour Gmail), qui les traitent techniquement.</p>
+    <h2>Demandes de partenariat</h2>
+    <p>« Proposer un partenariat », dans Réglages › À propos, prépare un message dans la messagerie du téléphone à partir de ce que vous saisissez. Pompio n’envoie rien lui-même et n’ajoute au message ni donnée du véhicule, ni position, ni favoris, ni préférences, ni identifiant technique : vous relisez le message et l’envoyez vous-même.</p>
+    <ul>
+      <li><strong>Responsable du traitement</strong> : MZ, éditeur de Pompio, à titre non professionnel (contact : mazorg77@gmail.com).</li>
+      <li><strong>Finalité</strong> : examiner les propositions de collaboration reçues et y répondre.</li>
+      <li><strong>Base légale</strong> : l’intérêt légitime de Pompio à examiner et à répondre aux propositions qu’on lui adresse (RGPD, art. 6.1.f). Ce traitement est nécessaire, puisqu’on ne peut répondre sans coordonnées, et proportionné : peu de données sont demandées et elles ne servent à aucune prospection.</li>
+      <li><strong>Données obligatoires</strong> : organisation, nom, adresse e-mail, type de partenariat et proposition. Données facultatives : site Internet, zone géographique et tout ce que vous ajoutez dans votre message.</li>
+      <li><strong>Conservation</strong> : 12 mois à compter du dernier échange pour une demande restée sans suite ; pour un partenariat conclu, le temps de la relation, puis seulement ce qu’exigent les obligations légales et un archivage légitime.</li>
+      <li><strong>Destinataires</strong> : l’éditeur seul. Le fournisseur de messagerie qui héberge sa boîte (Google, pour Gmail) et celui de l’expéditeur traitent techniquement les messages ; Pompio n’a aucun serveur et n’envoie rien lui-même.</li>
+      <li><strong>Transferts hors Espace économique européen</strong> : ces fournisseurs peuvent traiter les messages hors de l’Espace économique européen, notamment aux États-Unis ; Google indique s’appuyer sur le cadre de protection des données UE–États-Unis et sur des clauses contractuelles types (policies.google.com/privacy/frameworks).</li>
+      <li><strong>Réutilisation</strong> : vos coordonnées ne servent à aucune autre finalité (ni prospection, ni cession).</li>
+      <li><strong>Vos droits</strong> : accès, rectification, effacement, limitation et opposition, en écrivant à mazorg77@gmail.com. Vous pouvez aussi saisir la CNIL (cnil.fr).</li>
+    </ul>
+    <p>Un partenariat n’influence jamais le classement des stations ou des bornes et aucune donnée d’utilisateur n’est transmise à un partenaire.</p>
     <h2>Permissions</h2>
     <p>La localisation n’est demandée qu’après votre action et peut être refusée ; vous pouvez aussi saisir une adresse. Les notifications sont facultatives et ne sont pas envoyées depuis un serveur Pompio. Aucun compte tiers ni permission de suivi publicitaire n’est requis.</p>
     <h2>Sources des données</h2>
@@ -49,13 +66,14 @@
     <h2>Contact</h2>
     <p id="contact">Pour toute question sur cette notice ou sur l’application, y compris une demande relative à l’affichage d’une marque : <a href="mailto:mazorg77@gmail.com">mazorg77@gmail.com</a>.</p>
     <h2>Évolutions</h2>
-    <p>Cette notice peut être actualisée si les traitements changent. Date de cette version : 27 novembre 2026.</p>
-    </main>
+    <p>Cette notice peut être actualisée si les traitements changent. Date de cette version : 15 décembre 2026.</p>
+  </main>
 
   <footer>
     <div class="wrap">
       <p>© 2026 Pompio · Contact : <a href="mailto:mazorg77@gmail.com">mazorg77@gmail.com</a></p>
       <ul>
+        <li><a href="partenariats.html">Partenariats</a></li>
         <li><a href="confidentialite.html">Confidentialité</a></li>
         <li><a href="mentions-legales.html">Mentions légales</a></li>
       </ul>
