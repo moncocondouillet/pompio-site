@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Disponibilité</title><desc id="d">Réseau de bornes disponibles, indisponibles ou inconnues autour de l’utilisateur.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/><line x1="600" y1="340" x2="230" y2="170" class="outline"/><line x1="600" y1="340" x2="975" y2="170" class="outline"/><line x1="600" y1="340" x2="210" y2="500" class="outline"/><line x1="600" y1="340" x2="900" y2="500" class="outline"/><line x1="600" y1="340" x2="600" y2="105" class="outline"/><g transform="translate(600 340)"><path d="M0 -25 C21.25 -25 25 -3.75 25 11.25
+C25 31.25 0 53.75 0 53.75 C0 53.75 -25 31.25 -25 11.25
+C-25 -3.75 -21.25 -25 0 -25Z" fill="var(--ev-blue)"/><circle cx="0" cy="0" r="10.0" fill="white"/></g><g transform="translate(200 135) scale(0.65)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-green)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-green)" stroke-width="10" stroke-linecap="round"/>
+</g><circle cx="264" cy="145" r="12" class="green"/><g transform="translate(945 135) scale(0.65)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-red)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-red)" stroke-width="10" stroke-linecap="round"/>
+</g><circle cx="1009" cy="145" r="12" class="red"/><g transform="translate(180 465) scale(0.65)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-green)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-green)" stroke-width="10" stroke-linecap="round"/>
+</g><circle cx="244" cy="475" r="12" class="green"/><g transform="translate(870 465) scale(0.65)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-blue)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-blue)" stroke-width="10" stroke-linecap="round"/>
+</g><circle cx="934" cy="475" r="12" class="muted"/><g transform="translate(570 70) scale(0.65)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-green)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-green)" stroke-width="10" stroke-linecap="round"/>
+</g><circle cx="634" cy="80" r="12" class="green"/><g transform="translate(70 80)"><rect class="card" width="260" height="90" rx="26"/><g data-slot="available-count"><rect class="slot" x="30" y="28" width="190" height="18" rx="9.0"/></g></g><g transform="translate(870 80)"><rect class="card" width="260" height="90" rx="26"/><g data-slot="unknown-count"><rect class="slot" x="30" y="28" width="190" height="18" rx="9.0"/></g></g><g transform="translate(455 550)"><rect class="card" width="290" height="72" rx="36"/><g data-slot="nearest-compatible"><rect class="slot" x="36" y="26" width="210" height="18" rx="9.0"/></g></g></svg>

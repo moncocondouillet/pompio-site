@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title>Pompio — Horaires et automate</title><desc>Grand cadran 24 heures avec pompe et carte d’information sur l’accessibilité.</desc>
+<style>
+  :root {
+    --pompio-svg-ink: #17312A;
+    --pompio-svg-muted: #697A73;
+    --pompio-svg-line: #D9E2DD;
+    --pompio-svg-surface: #F5F7F4;
+    --pompio-svg-card: #FFFFFF;
+    --pompio-svg-road: #CBD4CF;
+    --pompio-svg-green: #23745A;
+    --pompio-svg-green-soft: #DDEDE7;
+    --pompio-svg-orange: #D97A31;
+    --pompio-svg-orange-soft: #F6E4D5;
+    --pompio-svg-blue: #46798D;
+    --pompio-svg-blue-soft: #DFEAEE;
+    --pompio-svg-amber: #C89728;
+    --pompio-svg-amber-soft: #F3E9C9;
+    --pompio-svg-red: #B94B4B;
+    --pompio-svg-red-soft: #F2DEDE;
+  }
+  .bg { fill: var(--pompio-svg-surface); }
+  .card { fill: var(--pompio-svg-card); stroke: var(--pompio-svg-line); stroke-width: 2; }
+  .outline { stroke: var(--pompio-svg-line); stroke-width: 2; fill: none; }
+  .ink { fill: var(--pompio-svg-ink); }
+  .muted { fill: var(--pompio-svg-muted); }
+  .line { fill: var(--pompio-svg-line); }
+  .road { stroke: var(--pompio-svg-road); stroke-width: 62; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .road2 { stroke: var(--pompio-svg-road); stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .lane { stroke: var(--pompio-svg-card); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 16 16; fill: none; opacity: .9; }
+  .green { fill: var(--pompio-svg-green); }
+  .green-soft { fill: var(--pompio-svg-green-soft); }
+  .orange { fill: var(--pompio-svg-orange); }
+  .orange-soft { fill: var(--pompio-svg-orange-soft); }
+  .blue { fill: var(--pompio-svg-blue); }
+  .blue-soft { fill: var(--pompio-svg-blue-soft); }
+  .amber { fill: var(--pompio-svg-amber); }
+  .amber-soft { fill: var(--pompio-svg-amber-soft); }
+  .red { fill: var(--pompio-svg-red); }
+  .red-soft { fill: var(--pompio-svg-red-soft); }
+  .small { opacity: .9; }
+  .slot-bg { fill: #EEF2EF; stroke: var(--pompio-svg-line); stroke-width: 1.5; }
+  .slot-line { fill: #D2DCD6; }
+</style>
+<rect class="bg" x="0" y="0" width="1200" height="675" rx="0"/>
+<g transform="translate(110 120)">
+ <circle cx="250" cy="220" r="178" class="card"/>
+ <circle cx="250" cy="220" r="142" class="outline"/>
+ <path d="M250 92 A128 128 0 0 1 378 220" fill="none" stroke="var(--pompio-svg-green)" stroke-width="18" stroke-linecap="round"/>
+ <path d="M250 220 L250 130" stroke="var(--pompio-svg-muted)" stroke-width="10" stroke-linecap="round"/>
+ <path d="M250 220 L326 270" stroke="var(--pompio-svg-blue)" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="250" cy="220" r="16" class="ink"/>
+ <circle cx="250" cy="42" r="24" class="amber-soft"/><path d="M250 26 v14 M250 44 v0 M238 36 h24" stroke="var(--pompio-svg-amber)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M248 392 a26 26 0 1 0 28 0 a18 18 0 1 1 -28 0" class="blue-soft"/>
+</g>
+<g transform="translate(702 145)"><rect class="card" x="0" y="0" width="302" height="362" rx="34"/><rect x="34" y="32" width="110" height="110" rx="24" class="blue-soft"/>
+    <g transform="translate(68,54)">
+      <rect x="0" y="14" width="44" height="54" rx="10" fill="var(--pompio-svg-blue)" opacity=".12"/>
+      <rect x="10" y="0" width="24" height="44" rx="8" fill="var(--pompio-svg-blue)"/>
+      <rect x="16" y="10" width="12" height="14" rx="3" fill="white" opacity=".88"/>
+      <path d="M34 13 C43 16 44 22 44 30 V52" fill="none" stroke="var(--pompio-svg-blue)" stroke-width="6" stroke-linecap="round"/>
+    </g><g data-slot="opening-time"><rect class="slot-line" x="168" y="58" width="100" height="18" rx="9.0"/></g><g data-slot="closing-time"><rect class="slot-line" x="168" y="92" width="100" height="18" rx="9.0"/></g><line x1="34" y1="184" x2="268" y2="184" class="outline"/><g data-slot="is-open-now"><rect class="slot-line" x="36" y="214" width="140" height="18" rx="9.0"/></g><rect x="36" y="254" width="230" height="56" rx="28" class="green-soft"/><g data-slot="has-24h-automat"><rect class="slot-line" x="62" y="274" width="178" height="16" rx="8.0"/></g></g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title>Pompio — Recherche progressive</title><desc>Cercles concentriques autour de l’utilisateur et stations réparties par rayon.</desc>
+<style>
+  :root {
+    --pompio-svg-ink: #17312A;
+    --pompio-svg-muted: #697A73;
+    --pompio-svg-line: #D9E2DD;
+    --pompio-svg-surface: #F5F7F4;
+    --pompio-svg-card: #FFFFFF;
+    --pompio-svg-road: #CBD4CF;
+    --pompio-svg-green: #23745A;
+    --pompio-svg-green-soft: #DDEDE7;
+    --pompio-svg-orange: #D97A31;
+    --pompio-svg-orange-soft: #F6E4D5;
+    --pompio-svg-blue: #46798D;
+    --pompio-svg-blue-soft: #DFEAEE;
+    --pompio-svg-amber: #C89728;
+    --pompio-svg-amber-soft: #F3E9C9;
+    --pompio-svg-red: #B94B4B;
+    --pompio-svg-red-soft: #F2DEDE;
+  }
+  .bg { fill: var(--pompio-svg-surface); }
+  .card { fill: var(--pompio-svg-card); stroke: var(--pompio-svg-line); stroke-width: 2; }
+  .outline { stroke: var(--pompio-svg-line); stroke-width: 2; fill: none; }
+  .ink { fill: var(--pompio-svg-ink); }
+  .muted { fill: var(--pompio-svg-muted); }
+  .line { fill: var(--pompio-svg-line); }
+  .road { stroke: var(--pompio-svg-road); stroke-width: 62; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .road2 { stroke: var(--pompio-svg-road); stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .lane { stroke: var(--pompio-svg-card); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 16 16; fill: none; opacity: .9; }
+  .green { fill: var(--pompio-svg-green); }
+  .green-soft { fill: var(--pompio-svg-green-soft); }
+  .orange { fill: var(--pompio-svg-orange); }
+  .orange-soft { fill: var(--pompio-svg-orange-soft); }
+  .blue { fill: var(--pompio-svg-blue); }
+  .blue-soft { fill: var(--pompio-svg-blue-soft); }
+  .amber { fill: var(--pompio-svg-amber); }
+  .amber-soft { fill: var(--pompio-svg-amber-soft); }
+  .red { fill: var(--pompio-svg-red); }
+  .red-soft { fill: var(--pompio-svg-red-soft); }
+  .small { opacity: .9; }
+  .slot-bg { fill: #EEF2EF; stroke: var(--pompio-svg-line); stroke-width: 1.5; }
+  .slot-line { fill: #D2DCD6; }
+</style>
+<rect class="bg" x="0" y="0" width="1200" height="675" rx="0"/><circle cx="600" cy="337" r="115" fill="none" stroke="var(--pompio-svg-green)" stroke-width="4" opacity=".45"/><circle cx="600" cy="337" r="225" fill="none" stroke="var(--pompio-svg-blue)" stroke-width="4" opacity=".45"/><circle cx="600" cy="337" r="330" fill="none" stroke="var(--pompio-svg-muted)" stroke-width="4" opacity=".45"/><g transform="translate(600,337)"><path d="M0,-26 C22.099999999999998,-26 26,-3.9 26,11.700000000000001 C26,32.5 0,55.9 0,55.9 C0,55.9 -26,32.5 -26,11.700000000000001 C-26,-3.9 -22.099999999999998,-26 0,-26 Z" fill="var(--pompio-svg-blue)"/><circle cx="0" cy="0" r="10.92" fill="white"/></g><circle cx="683" cy="262" r="13" fill="var(--pompio-svg-green)"/><circle cx="738" cy="412" r="13" fill="var(--pompio-svg-red)"/><circle cx="482" cy="452" r="13" fill="var(--pompio-svg-green)"/><circle cx="465" cy="168" r="13" fill="var(--pompio-svg-muted)"/><circle cx="868" cy="292" r="13" fill="var(--pompio-svg-green)"/><circle cx="350" cy="295" r="13" fill="var(--pompio-svg-red)"/><circle cx="265" cy="470" r="13" fill="var(--pompio-svg-green)"/><circle cx="877" cy="518" r="13" fill="var(--pompio-svg-muted)"/><line x1="600" y1="337" x2="683" y2="262" stroke="var(--pompio-svg-green)" stroke-width="4"/><g transform="translate(98 94)"><rect class="card" x="0" y="0" width="216" height="82" rx="24"/><g data-slot="radius-1"><rect class="slot-line" x="26" y="24" width="94" height="16" rx="8.0"/></g><g data-slot="count-radius-1"><rect class="slot-line" x="126" y="24" width="64" height="16" rx="8.0"/></g></g><g transform="translate(98 194)"><rect class="card" x="0" y="0" width="216" height="82" rx="24"/><g data-slot="radius-2"><rect class="slot-line" x="26" y="24" width="94" height="16" rx="8.0"/></g><g data-slot="count-radius-2"><rect class="slot-line" x="126" y="24" width="64" height="16" rx="8.0"/></g></g><g transform="translate(98 294)"><rect class="card" x="0" y="0" width="216" height="82" rx="24"/><g data-slot="radius-3"><rect class="slot-line" x="26" y="24" width="94" height="16" rx="8.0"/></g><g data-slot="count-radius-3"><rect class="slot-line" x="126" y="24" width="64" height="16" rx="8.0"/></g></g><g transform="translate(816 546)"><rect class="card" x="0" y="0" width="280" height="70" rx="35"/><g data-slot="nearest-available-distance"><rect class="slot-line" x="28" y="24" width="200" height="16" rx="8.0"/></g></g></svg>

@@ -1,0 +1,37 @@
+# Publie le conseil de la semaine : chaque lundi peu après minuit (heure de Paris),
+# régénère les pages « Conseils », le bloc de l’accueil et le plan du site, puis
+# enregistre le résultat. Un article n’apparaît jamais avant sa date de publication.
+name: Conseils du lundi
+
+on:
+  schedule:
+    - cron: "12 23 * * 0"   # dimanche 23 h 12 UTC = lundi 0 h 12 (hiver) ou 1 h 12 (été) à Paris
+    - cron: "12 5 * * 1"    # second passage, au cas où le premier aurait été retardé
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conseils
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Générer les pages
+        run: python3 tools/build_conseils.py
+      - name: Enregistrer s’il y a du nouveau
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau cette semaine."
+          else
+            git commit -m "Conseils : publication du $(TZ=Europe/Paris date +%d/%m/%Y)"
+            git push
+          fi

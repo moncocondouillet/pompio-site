@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Recherche progressive</title><desc id="d">Cercles concentriques de recherche de bornes compatibles.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/><circle cx="600" cy="337" r="115" fill="none" stroke="var(--ev-green)" stroke-width="4" opacity=".45"/><circle cx="600" cy="337" r="225" fill="none" stroke="var(--ev-blue)" stroke-width="4" opacity=".45"/><circle cx="600" cy="337" r="330" fill="none" stroke="var(--ev-muted)" stroke-width="4" opacity=".45"/><g transform="translate(600 337)"><path d="M0 -25 C21.25 -25 25 -3.75 25 11.25
+C25 31.25 0 53.75 0 53.75 C0 53.75 -25 31.25 -25 11.25
+C-25 -3.75 -21.25 -25 0 -25Z" fill="var(--ev-blue)"/><circle cx="0" cy="0" r="10.0" fill="white"/></g><circle cx="680" cy="275" r="13" class="green"/><circle cx="740" cy="420" r="13" class="red"/><circle cx="488" cy="445" r="13" class="green"/><circle cx="468" cy="170" r="13" class="muted"/><circle cx="870" cy="295" r="13" class="green"/><circle cx="345" cy="295" r="13" class="red"/><circle cx="265" cy="470" r="13" class="green"/><circle cx="880" cy="520" r="13" class="muted"/><g transform="translate(90 90)"><rect class="card" width="235" height="86" rx="25"/><g data-slot="radius-1"><rect class="slot" x="25" y="25" width="85" height="20" rx="10.0"/></g><g data-slot="count-1"><rect class="slot" x="135" y="25" width="70" height="20" rx="10.0"/></g></g><g transform="translate(90 195)"><rect class="card" width="235" height="86" rx="25"/><g data-slot="radius-2"><rect class="slot" x="25" y="25" width="85" height="20" rx="10.0"/></g><g data-slot="count-2"><rect class="slot" x="135" y="25" width="70" height="20" rx="10.0"/></g></g><g transform="translate(90 300)"><rect class="card" width="235" height="86" rx="25"/><g data-slot="radius-3"><rect class="slot" x="25" y="25" width="85" height="20" rx="10.0"/></g><g data-slot="count-3"><rect class="slot" x="135" y="25" width="70" height="20" rx="10.0"/></g></g><g transform="translate(800 545)"><rect class="card" width="300" height="75" rx="37"/><g data-slot="nearest-compatible"><rect class="slot" x="35" y="27" width="230" height="20" rx="10.0"/></g></g></svg>

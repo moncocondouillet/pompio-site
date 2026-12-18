@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Road trip</title><desc id="d">Trajet électrique avec étapes de recharge et solution de secours.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/>
+<path class="road" d="M120 405 C260 290 380 250 500 300 C615 350 715 420 830 365 C935 315 1015 235 1085 185"/>
+<path class="lane" d="M130 395 C265 290 378 255 498 301 C613 348 712 414 827 365 C932 318 1012 241 1075 195"/>
+<g transform="translate(210 365) scale(0.9)">
+<rect x="14" y="10" width="104" height="44" rx="18" class="ink"/>
+<rect x="31" y="0" width="70" height="20" rx="10" fill="#284740"/>
+<rect x="38" y="12" width="56" height="40" rx="14" fill="#355C52"/>
+<rect x="55" y="22" width="22" height="20" rx="6" fill="var(--ev-lime)"/>
+<circle cx="25" cy="14" r="7" fill="#10221D"/><circle cx="107" cy="14" r="7" fill="#10221D"/>
+<circle cx="25" cy="50" r="7" fill="#10221D"/><circle cx="107" cy="50" r="7" fill="#10221D"/>
+</g>
+<g transform="translate(330 305)"><path d="M0 -18 C15.299999999999999 -18 18 -2.6999999999999997 18 8.1
+C18 22.5 0 38.699999999999996 0 38.699999999999996 C0 38.699999999999996 -18 22.5 -18 8.1
+C-18 -2.6999999999999997 -15.299999999999999 -18 0 -18Z" fill="var(--ev-blue)"/><circle cx="0" cy="0" r="7.2" fill="white"/></g><g transform="translate(660 405)"><path d="M0 -18 C15.299999999999999 -18 18 -2.6999999999999997 18 8.1
+C18 22.5 0 38.699999999999996 0 38.699999999999996 C0 38.699999999999996 -18 22.5 -18 8.1
+C-18 -2.6999999999999997 -15.299999999999999 -18 0 -18Z" fill="var(--ev-green)"/><circle cx="0" cy="0" r="7.2" fill="white"/></g><g transform="translate(950 235)"><path d="M0 -18 C15.299999999999999 -18 18 -2.6999999999999997 18 8.1
+C18 22.5 0 38.699999999999996 0 38.699999999999996 C0 38.699999999999996 -18 22.5 -18 8.1
+C-18 -2.6999999999999997 -15.299999999999999 -18 0 -18Z" fill="var(--ev-orange)"/><circle cx="0" cy="0" r="7.2" fill="white"/></g>
+<g transform="translate(90 95)"><rect class="card" width="295" height="95" rx="26"/><g data-slot="start-soc"><rect class="slot" x="28" y="28" width="110" height="20" rx="10.0"/></g><g data-slot="planned-stops"><rect class="slot" x="165" y="28" width="100" height="20" rx="10.0"/></g></g>
+<g transform="translate(445 500)"><rect class="card" width="320" height="95" rx="26"/><g data-slot="next-stop-distance"><rect class="slot" x="28" y="28" width="180" height="20" rx="10.0"/></g><g data-slot="backup-count"><rect class="slot" x="225" y="28" width="65" height="20" rx="10.0"/></g></g>
+<g transform="translate(850 78)"><rect class="card" width="260" height="95" rx="26"/><g data-slot="compatible-network"><rect class="slot" x="28" y="28" width="190" height="20" rx="10.0"/></g></g>
+</svg>

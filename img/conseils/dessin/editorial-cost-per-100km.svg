@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title>Pompio — Coût réel aux 100 km</title><desc>Trois blocs alignés illustrent le calcul du prix au litre vers le coût aux 100 km.</desc>
+<style>
+  :root {
+    --pompio-svg-ink: #17312A;
+    --pompio-svg-muted: #697A73;
+    --pompio-svg-line: #D9E2DD;
+    --pompio-svg-surface: #F5F7F4;
+    --pompio-svg-card: #FFFFFF;
+    --pompio-svg-road: #CBD4CF;
+    --pompio-svg-green: #23745A;
+    --pompio-svg-green-soft: #DDEDE7;
+    --pompio-svg-orange: #D97A31;
+    --pompio-svg-orange-soft: #F6E4D5;
+    --pompio-svg-blue: #46798D;
+    --pompio-svg-blue-soft: #DFEAEE;
+    --pompio-svg-amber: #C89728;
+    --pompio-svg-amber-soft: #F3E9C9;
+    --pompio-svg-red: #B94B4B;
+    --pompio-svg-red-soft: #F2DEDE;
+  }
+  .bg { fill: var(--pompio-svg-surface); }
+  .card { fill: var(--pompio-svg-card); stroke: var(--pompio-svg-line); stroke-width: 2; }
+  .outline { stroke: var(--pompio-svg-line); stroke-width: 2; fill: none; }
+  .ink { fill: var(--pompio-svg-ink); }
+  .muted { fill: var(--pompio-svg-muted); }
+  .line { fill: var(--pompio-svg-line); }
+  .road { stroke: var(--pompio-svg-road); stroke-width: 62; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .road2 { stroke: var(--pompio-svg-road); stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .lane { stroke: var(--pompio-svg-card); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 16 16; fill: none; opacity: .9; }
+  .green { fill: var(--pompio-svg-green); }
+  .green-soft { fill: var(--pompio-svg-green-soft); }
+  .orange { fill: var(--pompio-svg-orange); }
+  .orange-soft { fill: var(--pompio-svg-orange-soft); }
+  .blue { fill: var(--pompio-svg-blue); }
+  .blue-soft { fill: var(--pompio-svg-blue-soft); }
+  .amber { fill: var(--pompio-svg-amber); }
+  .amber-soft { fill: var(--pompio-svg-amber-soft); }
+  .red { fill: var(--pompio-svg-red); }
+  .red-soft { fill: var(--pompio-svg-red-soft); }
+  .small { opacity: .9; }
+  .slot-bg { fill: #EEF2EF; stroke: var(--pompio-svg-line); stroke-width: 1.5; }
+  .slot-line { fill: #D2DCD6; }
+</style>
+<rect class="bg" x="0" y="0" width="1200" height="675" rx="0"/><g transform="translate(90,120)"><rect class="card" x="0" y="0" width="260" height="280" rx="32"/><rect x="24" y="24" width="104" height="104" rx="24" class="blue-soft"/>
+    <g transform="translate(112,152)">
+      <rect x="0" y="14" width="44" height="54" rx="10" fill="var(--pompio-svg-blue)" opacity=".12"/>
+      <rect x="10" y="0" width="24" height="44" rx="8" fill="var(--pompio-svg-blue)"/>
+      <rect x="16" y="10" width="12" height="14" rx="3" fill="white" opacity=".88"/>
+      <path d="M34 13 C43 16 44 22 44 30 V52" fill="none" stroke="var(--pompio-svg-blue)" stroke-width="6" stroke-linecap="round"/>
+    </g><g data-slot="fuel-price"><rect class="slot-line" x="34" y="186" width="192" height="22" rx="11.0"/></g><rect x="34" y="226" width="150" height="16" rx="8" class="slot-line"/></g><g transform="translate(470,120)"><rect class="card" x="0" y="0" width="260" height="280" rx="32"/><rect x="24" y="24" width="104" height="104" rx="24" class="orange-soft"/><g transform="translate(496 167)"><circle cx="55" cy="55" r="52" class="orange-soft" stroke="var(--pompio-svg-orange)" stroke-width="8"/><path d="M55 26 A29 29 0 1 1 54.9 26" class="outline" style="stroke:var(--pompio-svg-orange);stroke-width:10"/></g><g data-slot="consumption-per-100"><rect class="slot-line" x="34" y="186" width="192" height="22" rx="11.0"/></g><rect x="34" y="226" width="150" height="16" rx="8" class="slot-line"/></g><g transform="translate(850,120)"><rect class="card" x="0" y="0" width="260" height="280" rx="32"/><rect x="24" y="24" width="104" height="104" rx="24" class="green-soft"/><g transform="translate(882 154)"><path class="road2" d="M12 94 C54 24 95 24 138 94"/><circle cx="76" cy="96" r="10" class="green"/></g><g data-slot="cost-per-100"><rect class="slot-line" x="34" y="186" width="192" height="22" rx="11.0"/></g><rect x="34" y="226" width="150" height="16" rx="8" class="slot-line"/></g><path d="M382 258 H438" stroke="var(--pompio-svg-orange)" stroke-width="10" stroke-linecap="round"/><path d="M422 239 L446 258 L422 277" fill="none" stroke="var(--pompio-svg-orange)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M762 258 H818" stroke="var(--pompio-svg-green)" stroke-width="10" stroke-linecap="round"/><path d="M802 239 L826 258 L802 277" fill="none" stroke="var(--pompio-svg-green)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>

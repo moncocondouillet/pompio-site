@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Coût de recharge</title><desc id="d">Calcul visuel du coût d’une session selon énergie et tarification.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/>
+<g transform="translate(115 100)"><rect class="card" width="970" height="440" rx="40"/>
+<g transform="translate(40 40)"><rect class="blueSoft" width="240" height="130" rx="28"/><circle cx="62" cy="65" r="36" class="blue"/>
+<path d="M48 65 H76 M62 51 V79" stroke="white" stroke-width="7" stroke-linecap="round"/><g data-slot="price-per-kwh"><rect class="slot" x="115" y="45" width="95" height="20" rx="10.0"/></g><g data-slot="pricing-mode"><rect class="slot" x="115" y="82" width="95" height="20" rx="10.0"/></g></g>
+<g transform="translate(365 40)"><rect class="orangeSoft" width="240" height="130" rx="28"/><circle cx="62" cy="65" r="36" class="orange"/>
+<rect x="52" y="46" width="20" height="38" rx="5" fill="white"/><g data-slot="energy-added"><rect class="slot" x="115" y="45" width="95" height="20" rx="10.0"/></g><g data-slot="session-fee"><rect class="slot" x="115" y="82" width="95" height="20" rx="10.0"/></g></g>
+<g transform="translate(690 40)"><rect class="greenSoft" width="240" height="130" rx="28"/><circle cx="62" cy="65" r="36" class="green"/>
+<path d="M48 65 H76" stroke="white" stroke-width="7" stroke-linecap="round"/><g data-slot="estimated-cost"><rect class="slot" x="115" y="45" width="95" height="20" rx="10.0"/></g><g data-slot="cost-note"><rect class="slot" x="115" y="82" width="95" height="20" rx="10.0"/></g></g>
+<line x1="80" y1="235" x2="890" y2="235" class="outline"/>
+<g data-slot="tariff-details"><rect class="slot" x="85" y="280" width="340" height="22" rx="11.0"/></g><g data-slot="time-fee"><rect class="slot" x="545" y="280" width="260" height="22" rx="11.0"/></g><g data-slot="warning-label"><rect class="slot" x="85" y="340" width="720" height="20" rx="10.0"/></g>
+</g></svg>
