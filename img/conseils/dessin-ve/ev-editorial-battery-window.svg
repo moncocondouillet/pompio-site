@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Fenêtre de batterie</title><desc id="d">Batterie stylisée montrant trois zones de niveau de charge.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/>
+<g transform="translate(150 185)"><rect class="card" width="900" height="290" rx="46"/>
+<rect x="80" y="95" width="740" height="100" rx="32" fill="#E6ECE8"/>
+<rect x="80" y="95" width="148" height="100" rx="32" class="orangeSoft"/>
+<rect x="228" y="95" width="444" height="100" class="greenSoft"/>
+<rect x="672" y="95" width="148" height="100" rx="32" class="amberSoft"/>
+<rect x="820" y="125" width="34" height="40" rx="8" class="muted"/>
+<g data-slot="low-soc"><rect class="slot" x="105" y="125" width="82" height="18" rx="9.0"/></g><g data-slot="sweet-spot"><rect class="slot" x="350" y="125" width="190" height="18" rx="9.0"/></g><g data-slot="high-soc"><rect class="slot" x="700" y="125" width="82" height="18" rx="9.0"/></g><g data-slot="strategy-label"><rect class="slot" x="290" y="225" width="320" height="22" rx="11.0"/></g>
+</g></svg>

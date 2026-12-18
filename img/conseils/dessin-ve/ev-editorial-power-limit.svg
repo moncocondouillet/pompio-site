@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Limite de puissance</title><desc id="d">Comparaison de la puissance maximale de la borne et du véhicule.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/>
+<g transform="translate(95 120)"><rect class="card" width="390" height="330" rx="36"/>
+<rect class="blueSoft" x="38" y="38" width="130" height="130" rx="28"/><g transform="translate(70 65) scale(1)">
+<rect x="0" y="6" width="64" height="92" rx="16" fill="var(--ev-blue)"/>
+<rect x="14" y="20" width="36" height="28" rx="7" fill="white" opacity=".9"/>
+<circle cx="25" cy="64" r="5" fill="white"/><circle cx="41" cy="64" r="5" fill="white"/>
+<path d="M64 28 C88 31 90 52 78 68 L78 88" fill="none" stroke="var(--ev-blue)" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g data-slot="station-power"><rect class="slot" x="205" y="70" width="130" height="24" rx="12.0"/></g><g data-slot="connector-label"><rect class="slot" x="205" y="112" width="110" height="18" rx="9.0"/></g>
+<rect class="slotBg" x="38" y="220" width="310" height="70" rx="28"/><g data-slot="station-limit-label"><rect class="slot" x="70" y="246" width="230" height="18" rx="9.0"/></g></g>
+<g transform="translate(715 120)"><rect class="card" width="390" height="330" rx="36"/>
+<rect class="greenSoft" x="38" y="38" width="130" height="130" rx="28"/><g transform="translate(45 78) scale(0.75)">
+<rect x="14" y="10" width="104" height="44" rx="18" class="ink"/>
+<rect x="31" y="0" width="70" height="20" rx="10" fill="#284740"/>
+<rect x="38" y="12" width="56" height="40" rx="14" fill="#355C52"/>
+<rect x="55" y="22" width="22" height="20" rx="6" fill="var(--ev-lime)"/>
+<circle cx="25" cy="14" r="7" fill="#10221D"/><circle cx="107" cy="14" r="7" fill="#10221D"/>
+<circle cx="25" cy="50" r="7" fill="#10221D"/><circle cx="107" cy="50" r="7" fill="#10221D"/>
+</g>
+<g data-slot="vehicle-power"><rect class="slot" x="205" y="70" width="130" height="24" rx="12.0"/></g><g data-slot="charging-mode"><rect class="slot" x="205" y="112" width="110" height="18" rx="9.0"/></g>
+<rect class="slotBg" x="38" y="220" width="310" height="70" rx="28"/><g data-slot="vehicle-limit-label"><rect class="slot" x="70" y="246" width="230" height="18" rx="9.0"/></g></g>
+<path d="M515 278 H685" stroke="var(--ev-line)" stroke-width="10" stroke-linecap="round"/>
+<circle cx="600" cy="278" r="36" class="orangeSoft"/><path d="M582 278 H618" stroke="var(--ev-orange)" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(390 505)"><rect class="card" width="420" height="92" rx="46"/><g data-slot="usable-power"><rect class="slot" x="45" y="34" width="330" height="24" rx="12.0"/></g></g>
+</svg>

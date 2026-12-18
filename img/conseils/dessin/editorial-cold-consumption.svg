@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title>Pompio — Froid et consommation</title><desc>Voiture entourée des facteurs hivernaux qui influencent la consommation.</desc>
+<style>
+  :root {
+    --pompio-svg-ink: #17312A;
+    --pompio-svg-muted: #697A73;
+    --pompio-svg-line: #D9E2DD;
+    --pompio-svg-surface: #F5F7F4;
+    --pompio-svg-card: #FFFFFF;
+    --pompio-svg-road: #CBD4CF;
+    --pompio-svg-green: #23745A;
+    --pompio-svg-green-soft: #DDEDE7;
+    --pompio-svg-orange: #D97A31;
+    --pompio-svg-orange-soft: #F6E4D5;
+    --pompio-svg-blue: #46798D;
+    --pompio-svg-blue-soft: #DFEAEE;
+    --pompio-svg-amber: #C89728;
+    --pompio-svg-amber-soft: #F3E9C9;
+    --pompio-svg-red: #B94B4B;
+    --pompio-svg-red-soft: #F2DEDE;
+  }
+  .bg { fill: var(--pompio-svg-surface); }
+  .card { fill: var(--pompio-svg-card); stroke: var(--pompio-svg-line); stroke-width: 2; }
+  .outline { stroke: var(--pompio-svg-line); stroke-width: 2; fill: none; }
+  .ink { fill: var(--pompio-svg-ink); }
+  .muted { fill: var(--pompio-svg-muted); }
+  .line { fill: var(--pompio-svg-line); }
+  .road { stroke: var(--pompio-svg-road); stroke-width: 62; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .road2 { stroke: var(--pompio-svg-road); stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .lane { stroke: var(--pompio-svg-card); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 16 16; fill: none; opacity: .9; }
+  .green { fill: var(--pompio-svg-green); }
+  .green-soft { fill: var(--pompio-svg-green-soft); }
+  .orange { fill: var(--pompio-svg-orange); }
+  .orange-soft { fill: var(--pompio-svg-orange-soft); }
+  .blue { fill: var(--pompio-svg-blue); }
+  .blue-soft { fill: var(--pompio-svg-blue-soft); }
+  .amber { fill: var(--pompio-svg-amber); }
+  .amber-soft { fill: var(--pompio-svg-amber-soft); }
+  .red { fill: var(--pompio-svg-red); }
+  .red-soft { fill: var(--pompio-svg-red-soft); }
+  .small { opacity: .9; }
+  .slot-bg { fill: #EEF2EF; stroke: var(--pompio-svg-line); stroke-width: 1.5; }
+  .slot-line { fill: #D2DCD6; }
+</style>
+<rect class="bg" x="0" y="0" width="1200" height="675" rx="0"/>
+<g transform="translate(88 110)">
+  <rect x="44" y="34" width="42" height="268" rx="21" class="blue-soft" stroke="var(--pompio-svg-blue)" stroke-width="4"/>
+  <circle cx="65" cy="330" r="42" class="blue"/>
+  <rect x="57" y="92" width="16" height="186" rx="8" class="blue"/>
+</g>
+
+    <g transform="translate(525,295) scale(1.15)">
+      <rect x="12" y="10" width="102" height="44" rx="18" fill="var(--pompio-svg-ink)"/>
+      <rect x="28" y="0" width="70" height="20" rx="10" fill="var(--pompio-svg-ink)"/>
+      <rect x="28" y="44" width="70" height="20" rx="10" fill="var(--pompio-svg-ink)"/>
+      <rect x="37" y="8" width="52" height="48" rx="16" fill="#284740" opacity=".55"/>
+      <circle cx="22" cy="15" r="7" fill="#10221D"/><circle cx="104" cy="15" r="7" fill="#10221D"/>
+      <circle cx="22" cy="49" r="7" fill="#10221D"/><circle cx="104" cy="49" r="7" fill="#10221D"/>
+    </g>
+<g transform="translate(260 190)"><rect class="card" x="0" y="0" width="210" height="106" rx="24"/><rect x="20" y="22" width="60" height="60" rx="14" class="orange-soft"/><rect x="32" y="34" width="36" height="36" rx="9" class="orange"/><g data-slot="cold-engine"><rect class="slot-line" x="96" y="34" width="84" height="16" rx="8.0"/></g></g>
+<g transform="translate(745 160)"><rect class="card" x="0" y="0" width="244" height="106" rx="24"/><path class="road2" d="M34 70 C68 18 102 18 132 70"/><circle cx="132" cy="70" r="8" class="blue"/><g data-slot="short-trips"><rect class="slot-line" x="152" y="34" width="68" height="16" rx="8.0"/></g></g>
+<g transform="translate(760 390)"><rect class="card" x="0" y="0" width="260" height="106" rx="24"/><circle cx="56" cy="52" r="26" class="orange-soft"/><path d="M46 52 H66 M56 42 V62" stroke="var(--pompio-svg-orange)" stroke-width="8" stroke-linecap="round"/><g data-slot="heating-defog"><rect class="slot-line" x="94" y="34" width="136" height="16" rx="8.0"/></g></g>
+<line x1="588" y1="327" x2="470" y2="242" class="outline"/>
+<line x1="670" y1="327" x2="745" y2="220" class="outline"/>
+<line x1="670" y1="348" x2="760" y2="442" class="outline"/>
+</svg>

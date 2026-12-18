@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Pompio EV — Froid et batterie</title><desc id="d">Thermomètre, véhicule et blocs expliquant froid et préconditionnement.</desc>
+<style>
+:root {
+ --ev-ink:#17312A; --ev-muted:#697A73; --ev-line:#D9E2DD;
+ --ev-surface:#F5F7F4; --ev-card:#FFFFFF; --ev-road:#CBD4CF;
+ --ev-green:#23745A; --ev-green-soft:#DDEDE7; --ev-lime:#C9F45B;
+ --ev-orange:#D97A31; --ev-orange-soft:#F6E4D5;
+ --ev-blue:#46798D; --ev-blue-soft:#DFEAEE;
+ --ev-amber:#C89728; --ev-amber-soft:#F3E9C9;
+ --ev-red:#B94B4B; --ev-red-soft:#F2DEDE;
+}
+.bg{fill:var(--ev-surface)} .card{fill:var(--ev-card);stroke:var(--ev-line);stroke-width:2}
+.ink{fill:var(--ev-ink)} .muted{fill:var(--ev-muted)} .line{fill:var(--ev-line)}
+.green{fill:var(--ev-green)} .greenSoft{fill:var(--ev-green-soft)}
+.blue{fill:var(--ev-blue)} .blueSoft{fill:var(--ev-blue-soft)}
+.orange{fill:var(--ev-orange)} .orangeSoft{fill:var(--ev-orange-soft)}
+.amber{fill:var(--ev-amber)} .amberSoft{fill:var(--ev-amber-soft)}
+.red{fill:var(--ev-red)} .redSoft{fill:var(--ev-red-soft)}
+.road{stroke:var(--ev-road);stroke-width:58;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.roadThin{stroke:var(--ev-road);stroke-width:32;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.lane{stroke:white;stroke-width:5;stroke-linecap:round;stroke-dasharray:16 15;fill:none;opacity:.95}
+.outline{fill:none;stroke:var(--ev-line);stroke-width:2}
+.slot{fill:#D6DFDA} .slotBg{fill:#EEF2EF;stroke:var(--ev-line);stroke-width:1.5}
+</style>
+
+<rect class="bg" width="1200" height="675"/>
+<g transform="translate(90 115)"><rect x="40" y="30" width="42" height="275" rx="21" class="blueSoft" stroke="var(--ev-blue)" stroke-width="4"/>
+<circle cx="61" cy="330" r="44" class="blue"/><rect x="53" y="105" width="16" height="190" rx="8" class="blue"/></g>
+<g transform="translate(520 300) scale(1.25)">
+<rect x="14" y="10" width="104" height="44" rx="18" class="ink"/>
+<rect x="31" y="0" width="70" height="20" rx="10" fill="#284740"/>
+<rect x="38" y="12" width="56" height="40" rx="14" fill="#355C52"/>
+<rect x="55" y="22" width="22" height="20" rx="6" fill="var(--ev-lime)"/>
+<circle cx="25" cy="14" r="7" fill="#10221D"/><circle cx="107" cy="14" r="7" fill="#10221D"/>
+<circle cx="25" cy="50" r="7" fill="#10221D"/><circle cx="107" cy="50" r="7" fill="#10221D"/>
+</g>
+<g transform="translate(760 155)"><rect class="card" width="300" height="125" rx="28"/>
+<circle cx="58" cy="62" r="38" class="blueSoft"/><path d="M42 62 H74 M58 46 V78" stroke="var(--ev-blue)" stroke-width="8" stroke-linecap="round"/>
+<g data-slot="outside-temp"><rect class="slot" x="120" y="38" width="130" height="20" rx="10.0"/></g><g data-slot="cold-impact"><rect class="slot" x="120" y="76" width="115" height="20" rx="10.0"/></g></g>
+<g transform="translate(745 405)"><rect class="card" width="325" height="125" rx="28"/>
+<circle cx="58" cy="62" r="38" class="orangeSoft"/><path d="M42 72 C48 50 68 50 74 72" fill="none" stroke="var(--ev-orange)" stroke-width="8" stroke-linecap="round"/>
+<g data-slot="preconditioning"><rect class="slot" x="120" y="38" width="160" height="20" rx="10.0"/></g><g data-slot="charging-note"><rect class="slot" x="120" y="76" width="135" height="20" rx="10.0"/></g></g>
+</svg>

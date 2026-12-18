@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title>Pompio — Fraîcheur des données</title><desc>Grand cadran d’horloge connecté à une carte de station et de prix.</desc>
+<style>
+  :root {
+    --pompio-svg-ink: #17312A;
+    --pompio-svg-muted: #697A73;
+    --pompio-svg-line: #D9E2DD;
+    --pompio-svg-surface: #F5F7F4;
+    --pompio-svg-card: #FFFFFF;
+    --pompio-svg-road: #CBD4CF;
+    --pompio-svg-green: #23745A;
+    --pompio-svg-green-soft: #DDEDE7;
+    --pompio-svg-orange: #D97A31;
+    --pompio-svg-orange-soft: #F6E4D5;
+    --pompio-svg-blue: #46798D;
+    --pompio-svg-blue-soft: #DFEAEE;
+    --pompio-svg-amber: #C89728;
+    --pompio-svg-amber-soft: #F3E9C9;
+    --pompio-svg-red: #B94B4B;
+    --pompio-svg-red-soft: #F2DEDE;
+  }
+  .bg { fill: var(--pompio-svg-surface); }
+  .card { fill: var(--pompio-svg-card); stroke: var(--pompio-svg-line); stroke-width: 2; }
+  .outline { stroke: var(--pompio-svg-line); stroke-width: 2; fill: none; }
+  .ink { fill: var(--pompio-svg-ink); }
+  .muted { fill: var(--pompio-svg-muted); }
+  .line { fill: var(--pompio-svg-line); }
+  .road { stroke: var(--pompio-svg-road); stroke-width: 62; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .road2 { stroke: var(--pompio-svg-road); stroke-width: 34; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  .lane { stroke: var(--pompio-svg-card); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 16 16; fill: none; opacity: .9; }
+  .green { fill: var(--pompio-svg-green); }
+  .green-soft { fill: var(--pompio-svg-green-soft); }
+  .orange { fill: var(--pompio-svg-orange); }
+  .orange-soft { fill: var(--pompio-svg-orange-soft); }
+  .blue { fill: var(--pompio-svg-blue); }
+  .blue-soft { fill: var(--pompio-svg-blue-soft); }
+  .amber { fill: var(--pompio-svg-amber); }
+  .amber-soft { fill: var(--pompio-svg-amber-soft); }
+  .red { fill: var(--pompio-svg-red); }
+  .red-soft { fill: var(--pompio-svg-red-soft); }
+  .small { opacity: .9; }
+  .slot-bg { fill: #EEF2EF; stroke: var(--pompio-svg-line); stroke-width: 1.5; }
+  .slot-line { fill: #D2DCD6; }
+</style>
+<rect class="bg" x="0" y="0" width="1200" height="675" rx="0"/>
+<g transform="translate(110 120)">
+ <circle cx="220" cy="220" r="178" class="card"/>
+ <circle cx="220" cy="220" r="142" class="outline"/>
+ <line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(0 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(30 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(60 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(90 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(120 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(150 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(180 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(210 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(240 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(270 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(300 220 220)"/><line x1="220" y1="78" x2="220" y2="60" class="outline" transform="rotate(330 220 220)"/>
+ <line x1="220" y1="220" x2="220" y2="136" stroke="var(--pompio-svg-green)" stroke-width="10" stroke-linecap="round"/>
+ <line x1="220" y1="220" x2="286" y2="248" stroke="var(--pompio-svg-amber)" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="220" cy="220" r="16" class="ink"/>
+ <rect x="118" y="385" width="204" height="52" rx="26" class="green-soft"/><g data-slot="age-minutes"><rect class="slot-line" x="144" y="402" width="152" height="14" rx="7.0"/></g>
+</g>
+<g transform="translate(650 145)"><rect class="card" x="0" y="0" width="420" height="372" rx="34"/><rect x="38" y="40" width="104" height="104" rx="24" class="amber-soft"/>
+    <g transform="translate(70,62)">
+      <rect x="0" y="14" width="44" height="54" rx="10" fill="var(--pompio-svg-amber)" opacity=".12"/>
+      <rect x="10" y="0" width="24" height="44" rx="8" fill="var(--pompio-svg-amber)"/>
+      <rect x="16" y="10" width="12" height="14" rx="3" fill="white" opacity=".88"/>
+      <path d="M34 13 C43 16 44 22 44 30 V52" fill="none" stroke="var(--pompio-svg-amber)" stroke-width="6" stroke-linecap="round"/>
+    </g><g data-slot="price"><rect class="slot-line" x="172" y="56" width="140" height="20" rx="10.0"/></g><g data-slot="fuel-label"><rect class="slot-line" x="172" y="92" width="116" height="18" rx="9.0"/></g><g data-slot="updated-at"><rect class="slot-line" x="172" y="126" width="185" height="18" rx="9.0"/></g><line x1="36" y1="190" x2="384" y2="190" class="outline"/><g data-slot="freshness-label"><rect class="slot-line" x="40" y="220" width="168" height="20" rx="10.0"/></g><g data-slot="station-distance"><rect class="slot-line" x="40" y="256" width="130" height="18" rx="9.0"/></g><g transform="translate(302 210)"><circle cx="50" cy="50" r="48" class="green-soft"/><path d="M50 28 L58 47 L79 49 L63 62 L67 82 L50 71 L33 82 L37 62 L21 49 L42 47 Z" class="green"/></g></g>
+</svg>

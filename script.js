@@ -72,4 +72,27 @@
       });
     }, 900);
   }
+
+  /* Profondeur au défilement : chaque élément [data-parallax] reçoit --p,
+     de -1 (sous l’écran) à 1 (au-dessus), que la feuille de style exploite. */
+  var deep = document.querySelectorAll("[data-parallax]");
+  if (deep.length) {
+    var busy = false;
+    var place = function () {
+      var vh = window.innerHeight;
+      deep.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var p = ((r.top + r.height / 2) - vh / 2) / vh;
+        el.style.setProperty("--p", Math.max(-1, Math.min(1, p)).toFixed(3));
+      });
+      busy = false;
+    };
+    window.addEventListener("scroll", function () {
+      if (busy) return;
+      busy = true;
+      requestAnimationFrame(place);
+    }, { passive: true });
+    place();
+  }
 })();
