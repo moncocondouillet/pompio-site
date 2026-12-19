@@ -33,9 +33,7 @@ Aucun cookie, aucune police ni ressource externe, aucun outil de mesure d’audi
   (`assets/editorial/pompio_articles_2026_2027.json` et `…_ev_2026_2027.json`) :
   les recopier ici quand ils changent. Ce dépôt étant public, les articles à venir
   y sont lisibles dans ces fichiers, même s’ils ne sont pas encore sur le site.
-- `.github/workflows/conseils.yml` lance le script chaque lundi peu après minuit
-  (heure de Paris) et enregistre le résultat. Pour le lancer à la main :
-  `python3 tools/build_conseils.py`, ou `--today 2027-02-16` pour prévisualiser une date.
+- Le workflow `Publier Pompio` génère les pages à chaque déploiement et tous les lundis. Il publie directement son résultat sur GitHub Pages. Pour prévisualiser une date, lancer `python3 tools/build_conseils.py --today 2027-02-16`.
 
 Pour changer l’en-tête, le pied de page ou une page de conseils, modifier `index.html`
 ou le script, puis relancer le script : les pages générées reprennent l’en-tête et le

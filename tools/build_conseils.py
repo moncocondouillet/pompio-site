@@ -33,8 +33,7 @@ JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 # Pages fixes du plan du site : date de leur dernière modification.
-PAGES_FIXES = {"": "2026-12-18", "partenariats.html": "2026-12-18",
-               "confidentialite.html": "2026-12-15", "mentions-legales.html": "2026-12-15"}
+PAGES_FIXES = {"": "2026-12-19", "partenariats.html": "2026-12-19"}
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
@@ -118,8 +117,8 @@ def gabarit() -> tuple[str, str]:
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
     entete = idx[idx.index('  <header class="top">'):idx.index('  <main id="contenu">')]
     pied = idx[idx.index("  <footer>"):idx.index("</body>")]
-    for a, b in [('href="#fonctionnement"', 'href="index.html#fonctionnement"'), ('href="#classement"', 'href="index.html#classement"'),
-                 ('href="#confidentialite"', 'href="index.html#confidentialite"'), ('href="#partenariats"', 'href="index.html#partenariats"')]:
+    for a, b in [('href="#fonctionnement"', 'href="./#fonctionnement"'), ('href="#classement"', 'href="./#classement"'),
+                 ('href="#confidentialite"', 'href="./#confidentialite"'), ('href="#partenariats"', 'href="./#partenariats"')]:
         entete = entete.replace(a, b)
     entete = entete.replace('<a href="conseils.html">Conseils</a>', '<a href="conseils.html" aria-current="page">Conseils</a>')
     return entete, pied
@@ -142,8 +141,9 @@ def prefixer(fragment: str, prefixe: str) -> str:
 
 
 def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, extra_head: str = "",
-         og_image: str = "img/banniere.png") -> str:
+         og_image: str = "img/banniere.png", *, kind: str = "website", indexable: bool = True) -> str:
     entete, pied = gabarit()
+    robots = "index, follow, max-image-preview:large" if indexable else "noindex, follow"
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -152,14 +152,14 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
   <title>{esc(titre)}</title>
   <meta name="description" content="{esc(description)}">
   <link rel="canonical" href="{BASE}{chemin}">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="{robots}">
   <meta name="theme-color" content="#0E211B">
   <script>document.documentElement.classList.add("js");</script>
 
   <link rel="icon" type="image/png" href="{prefixe}img/favicon.png">
   <link rel="apple-touch-icon" href="{prefixe}img/icone-192.png">
   <link rel="stylesheet" href="{prefixe}style.css?v=20261219">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="{kind}">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Pompio">
   <meta property="og:title" content="{esc(titre)}">
@@ -326,7 +326,7 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
     desc = ("Chaque lundi, un conseil pratique pour dépenser moins en carburant : prix, plein, départs en vacances, consommation."
             if rub.cle == "thermique" else
             "Chaque lundi, un conseil pratique pour la voiture électrique : recharge, bornes, autonomie, coût, longs trajets.")
-    return typo_page(page(titre, desc, rub.page, corps, ""))
+    return typo_page(page(titre, desc, rub.page, corps, "", indexable=bool(parus)))
 
 
 def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
@@ -366,7 +366,7 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
           <p class="art-app-t">{appel}</p>
           <p class="art-app-s">Le conseil s’y complète des stations et des bornes autour de vous, avec leurs prix officiels et leur date.</p>
         </div>
-        <a class="btn" href="{prefixe}index.html">Découvrir Pompio
+        <a class="btn" href="{prefixe or './'}">Découvrir Pompio
           {FLECHE}
         </a>
       </aside>{nav}
@@ -401,7 +401,8 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
     if a["slug"] == PREMIER_PLEIN:
         extra += '  <link rel="stylesheet" href="../magazine.css">\n  <script defer src="../plein.js"></script>\n'
     og = img if img.endswith(".webp") else "img/banniere.png"
-    return page(f"{a['title']} | Conseils Pompio", a.get("lead", ""), chemin, corps, prefixe, extra, og)
+    extra += f'  <meta property="article:published_time" content="{a["publishAt"]}">\n'
+    return page(f"{a['title']} | Conseils Pompio", a.get("lead", ""), chemin, corps, prefixe, extra, og, kind="article")
 
 
 def typo_page(doc: str) -> str:
@@ -424,7 +425,9 @@ def plan_du_site(rubriques: list[Rubrique], today: dt.date) -> str:
     lignes = [f"  <url><loc>{BASE}{p}</loc><lastmod>{d}</lastmod></url>" for p, d in PAGES_FIXES.items()]
     for rub in rubriques:
         parus = rub.parus(today)
-        maj = parus[-1]["publishAt"] if parus else PAGES_FIXES[""]
+        if not parus:
+            continue
+        maj = parus[-1]["publishAt"]
         lignes.append(f"  <url><loc>{BASE}{rub.page}</loc><lastmod>{maj}</lastmod></url>")
         lignes += [f"  <url><loc>{BASE}{rub.url(a)}</loc><lastmod>{a['publishAt']}</lastmod></url>" for a in parus]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
