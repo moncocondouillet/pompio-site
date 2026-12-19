@@ -49,7 +49,7 @@
     // Les zones de texte rendent « \n » : tous les sauts de ligne passent en CRLF.
     return lines.join("\n").replace(/\r?\n/g, "\r\n");
   }
-  function subject(r) { return "Partenariat Pompio · " + r.organisation; }
+  function subject(r) { return "[Pompio-web] Partenariat · " + r.organisation; }
   function fullMessage(r) {
     return "À : " + TO + "\r\nObjet : " + subject(r) + "\r\n\r\n" + body(r);
   }
