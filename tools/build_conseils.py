@@ -37,6 +37,7 @@ PAGES_FIXES = {"": "2026-12-19", "partenariats.html": "2026-12-19"}
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
+MISES_A_JOUR = {PREMIER_PLEIN: "2026-12-19"}
 
 # Cette capture ne peut être affichée qu’une fois le conseil paru.
 CAPTURE_SLUG = "route-des-vacances-dhiver-quand-faut-il-faire-le-plein"
@@ -381,11 +382,17 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         corps = modele.substitute(blocs, lead=esc(a["lead"]), jour=date_fr(a["_date"]),
                                   date=a["publishAt"], photo=img, resume=bref, nav=nav, fleche=FLECHE)
     chemin = rub.url(a)
+    titre = a["title"]
+    description = a.get("lead", "")
+    if a["slug"] == PREMIER_PLEIN:
+        titre = "Comment comparer les prix des stations-service ?"
+        description = ("Comparez le prix au litre, la distance et la date du prix. "
+                       "Calculez l’écart sur votre plein pour savoir si la station moins chère vaut le détour.")
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "Article", "headline": typo(a["title"]), "description": typo(a.get("lead", "")),
-             "datePublished": a["publishAt"], "dateModified": a["publishAt"], "inLanguage": "fr-FR",
+            {"@type": "Article", "headline": typo(titre), "description": typo(description),
+             "datePublished": a["publishAt"], "dateModified": MISES_A_JOUR.get(a["slug"], a["publishAt"]), "inLanguage": "fr-FR",
              "articleSection": a.get("category", "Conseil"), "keywords": ", ".join(a.get("tags", [])),
              "image": BASE + img, "mainEntityOfPage": BASE + chemin,
              "author": {"@type": "Organization", "name": "Pompio", "url": BASE},
@@ -402,7 +409,7 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         extra += '  <link rel="stylesheet" href="../magazine.css">\n  <script defer src="../plein.js"></script>\n'
     og = img if img.endswith(".webp") else "img/banniere.png"
     extra += f'  <meta property="article:published_time" content="{a["publishAt"]}">\n'
-    return page(f"{a['title']} | Conseils Pompio", a.get("lead", ""), chemin, corps, prefixe, extra, og, kind="article")
+    return page(f"{titre} | Pompio", description, chemin, corps, prefixe, extra, og, kind="article")
 
 
 def typo_page(doc: str) -> str:
@@ -429,7 +436,7 @@ def plan_du_site(rubriques: list[Rubrique], today: dt.date) -> str:
             continue
         maj = parus[-1]["publishAt"]
         lignes.append(f"  <url><loc>{BASE}{rub.page}</loc><lastmod>{maj}</lastmod></url>")
-        lignes += [f"  <url><loc>{BASE}{rub.url(a)}</loc><lastmod>{a['publishAt']}</lastmod></url>" for a in parus]
+        lignes += [f"  <url><loc>{BASE}{rub.url(a)}</loc><lastmod>{MISES_A_JOUR.get(a['slug'], a['publishAt'])}</lastmod></url>" for a in parus]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(lignes) + "\n</urlset>\n")
 
