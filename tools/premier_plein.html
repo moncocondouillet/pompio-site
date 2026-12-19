@@ -1,0 +1,71 @@
+  <main id="contenu" class="journal">
+    <article>
+      <header class="cover">
+        <img src="../$photo" width="1800" height="1200" fetchpriority="high" alt="Une voiture verte entre deux rangées de pompes à la lumière du soir.">
+        <div class="wrap">
+          <a class="back" href="../conseils.html"><span aria-hidden="true">←</span> Tous les conseils</a>
+          <div class="cover-copy">
+            <p class="rubric">Bien démarrer avec Pompio</p>
+            <h1>Le plein <br><em>au bon endroit</em></h1>
+            <p class="intro">$lead</p>
+            <p class="byline"><time datetime="$date">$jour</time> <span>·</span> 2 min de lecture</p>
+          </div>
+        </div>
+      </header>
+      <nav class="wrap contents" aria-label="Dans cet article">
+        <a href="#carburant"><span>01</span> Le carburant</a>
+        <a href="#prix"><span>02</span> Le prix du plein</a>
+        <a href="#alternative"><span>03</span> Le plan B</a>
+      </nav>
+      <div class="wrap">
+        <p class="opening">Un centime et demi de moins par litre. Est-ce que ça vaut le détour ? Pour le savoir, commencez par regarder ce que l’écart représente <strong>sur votre plein.</strong></p>
+        <section id="carburant" class="story">
+          <figure><img src="../img/conseils/photo/pompes-b7-e10.webp" width="820" height="1458" loading="lazy" alt="Deux pistolets de pompe avec les repères B7 dans un carré et E10 dans un cercle."></figure>
+          <div>
+            <p class="rubric">01 &nbsp; / &nbsp; À la pompe</p>
+            <h2>$title1</h2>
+            <p>$body1</p>
+            <aside class="labels">
+              <div><b>E10</b> Essence</div><div><b>B7</b> Gazole</div>
+            </aside>
+            <p class="fineprint">Sur cette photo, le cercle et le carré permettent de distinguer les deux carburants, même sans se fier à la couleur du pistolet.</p>
+          </div>
+        </section>
+        <section id="prix" class="compare">
+          <div>
+            <p class="rubric">02 &nbsp; / &nbsp; Le calcul</p>
+            <h2>$title2</h2>
+            <p>$body2</p>
+            <p>À Yerres, la station la moins chère de notre exemple est à <strong>1,1 km de plus à vol d’oiseau</strong> que la recommandation. Pour 50 L de SP95-E10, la différence à la pompe est de <strong>75 centimes</strong>.</p>
+            <a class="more" href="../img/pourquoi.webp">Voir le détail dans la capture $fleche</a>
+          </div>
+          <div class="calculator">
+            <p class="rubric">Exemple à Yerres · SP95-E10</p>
+            <div class="quote"><span>Station recommandée</span><strong>1,859 €/L</strong></div>
+            <div class="quote"><span>Station la moins chère</span><strong>1,844 €/L</strong></div>
+            <div class="volume" hidden>
+              <label for="litres">Votre plein <b id="quantity">50 L</b></label>
+              <input type="range" min="10" max="80" step="5" value="50" id="litres" aria-valuetext="50 litres">
+            </div>
+            <p class="result"><output for="litres" id="delta">0,75 €</output> <span id="saving">de moins sur 50 L</span></p>
+            <p class="fineprint">Prix relevés pour cette illustration. L’écart exclut le coût du trajet. La distance à vol d’oiseau ne mesure pas le détour par la route.</p>
+          </div>
+        </section>
+        <section id="alternative" class="story reverse">
+          <div>
+            <p class="rubric">03 &nbsp; / &nbsp; Avant de partir</p>
+            <h2>$title3</h2>
+            <p>$body3</p>
+            <p>Sur la carte, cherchez une autre station sur votre trajet. Vérifiez ses horaires et ajoutez-la à vos favoris pour la retrouver facilement.</p>
+          </div>
+          <figure><img src="../img/conseils/photo/station-nuit.webp" width="1800" height="1200" loading="lazy" alt="Une petite station-service éclairée dans la nuit."></figure>
+        </section>
+        <aside class="memo">
+          <h2>À retenir</h2><ul>$resume</ul>
+          <a class="btn" href="../index.html#ecrans">Découvrir Pompio $fleche</a>
+        </aside>
+$nav
+        <p class="credits">Photographies sur Unsplash par <a href="https://unsplash.com/photos/a-green-car-parked-at-a-gas-station-at-sunset-ZvKaQ0g0Fw0">Nils Limp</a>, <a href="https://unsplash.com/photos/fuel-pumps-dispensing-diesel-and-petrol-S3kgSuSMH2Q">Raymond Okoro</a> et <a href="https://unsplash.com/photos/a-gas-station-at-night-with-no-people-around-OnmOFmwTlP0">Hans Eiskonen</a>. <a href="https://unsplash.com/license">Licence Unsplash</a>.</p>
+      </div>
+    </article>
+  </main>

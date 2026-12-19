@@ -5,7 +5,7 @@
     python3 tools/build_conseils.py --today 2027-02-16   # pour prévisualiser
 
 Règles :
-- un article n'apparaît qu'à partir de sa date de publication (`publishAt`),
+- un article apparaît à sa date de publication web,
   jamais avant ;
 - « à la une » : le dernier conseil qui porte un rappel avant départ (les
   conseils mensuels notifiés dans l'application), sinon le dernier conseil paru ;
@@ -35,8 +35,11 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
 # Pages fixes du plan du site : date de leur dernière modification.
 PAGES_FIXES = {"": "2026-12-18", "partenariats.html": "2026-12-18",
                "confidentialite.html": "2026-12-15", "mentions-legales.html": "2026-12-15"}
-# La capture « un conseil dans l'application » montre cet article : elle n'est
-# affichée qu'une fois l'article paru.
+# Le premier conseil a été avancé sur le site uniquement.
+PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
+DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
+
+# Cette capture ne peut être affichée qu’une fois le conseil paru.
 CAPTURE_SLUG = "route-des-vacances-dhiver-quand-faut-il-faire-le-plein"
 
 FLECHE = ('<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -73,6 +76,9 @@ class Rubrique:
         self.articles = []
         for a in data.get("articles", []):
             try:
+                a["publishAt"] = DATES_WEB.get(a["slug"], a["publishAt"])
+                if a["slug"] == PREMIER_PLEIN:
+                    a["readTimeMinutes"] = 2  # version enrichie sur le web
                 a["_date"] = dt.date.fromisoformat(a["publishAt"])
                 a["_rub"] = self
                 if a.get("slug") and a.get("title") and a.get("sections"):
@@ -86,6 +92,8 @@ class Rubrique:
 
     def image(self, a: dict) -> str:
         """Chemin de l'illustration, depuis la racine du site."""
+        if a["slug"] == PREMIER_PLEIN:
+            return "img/conseils/photo/arrivee-station.webp"
         v = a.get("visual") or {}
         p = self.photo.get(v.get("photoMaster") or "")
         if p and (ROOT / "img/conseils/photo" / p).exists():
@@ -110,8 +118,8 @@ def gabarit() -> tuple[str, str]:
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
     entete = idx[idx.index('  <header class="top">'):idx.index('  <main id="contenu">')]
     pied = idx[idx.index("  <footer>"):idx.index("</body>")]
-    for a, b in [('href="#fonctionnement"', 'href="./#fonctionnement"'), ('href="#classement"', 'href="./#classement"'),
-                 ('href="#confidentialite"', 'href="./#confidentialite"'), ('href="#partenariats"', 'href="./#partenariats"')]:
+    for a, b in [('href="#fonctionnement"', 'href="index.html#fonctionnement"'), ('href="#classement"', 'href="index.html#classement"'),
+                 ('href="#confidentialite"', 'href="index.html#confidentialite"'), ('href="#partenariats"', 'href="index.html#partenariats"')]:
         entete = entete.replace(a, b)
     entete = entete.replace('<a href="conseils.html">Conseils</a>', '<a href="conseils.html" aria-current="page">Conseils</a>')
     return entete, pied
@@ -147,10 +155,10 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0E211B">
   <script>document.documentElement.classList.add("js");</script>
-  <link rel="preload" href="{prefixe}fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+
   <link rel="icon" type="image/png" href="{prefixe}img/favicon.png">
   <link rel="apple-touch-icon" href="{prefixe}img/icone-192.png">
-  <link rel="stylesheet" href="{prefixe}style.css">
+  <link rel="stylesheet" href="{prefixe}style.css?v=20261218">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Pompio">
@@ -277,7 +285,7 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
         </div>
       </div>"""
         groupes: dict[tuple[int, int], list[dict]] = {}
-        for a in reversed(parus):
+        for a in reversed(parus) if len(parus) > 1 else []:
             groupes.setdefault((a["_date"].year, a["_date"].month), []).append(a)
         mois_html = ""
         for (an, mo), arts in groupes.items():
@@ -358,13 +366,20 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
           <p class="art-app-t">{appel}</p>
           <p class="art-app-s">Le conseil s’y complète des stations et des bornes autour de vous, avec leurs prix officiels et leur date.</p>
         </div>
-        <a class="btn" href="{prefixe}./">Découvrir Pompio
+        <a class="btn" href="{prefixe}index.html">Découvrir Pompio
           {FLECHE}
         </a>
       </aside>{nav}
     </article>
   </main>
 """
+    if a["slug"] == PREMIER_PLEIN:
+        from string import Template
+        modele = Template((ROOT / "tools" / "premier_plein.html").read_text(encoding="utf-8"))
+        blocs = {f"{champ}{n}": esc(section[champ])
+                 for n, section in enumerate(a["sections"], 1) for champ in ("title", "body")}
+        corps = modele.substitute(blocs, lead=esc(a["lead"]), jour=date_fr(a["_date"]),
+                                  date=a["publishAt"], photo=img, resume=bref, nav=nav, fleche=FLECHE)
     chemin = rub.url(a)
     ld = {
         "@context": "https://schema.org",
@@ -383,6 +398,8 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         ],
     }
     extra = '  <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
+    if a["slug"] == PREMIER_PLEIN:
+        extra += '  <link rel="stylesheet" href="../magazine.css">\n  <script defer src="../plein.js"></script>\n'
     og = img if img.endswith(".webp") else "img/banniere.png"
     return page(f"{a['title']} | Conseils Pompio", a.get("lead", ""), chemin, corps, prefixe, extra, og)
 

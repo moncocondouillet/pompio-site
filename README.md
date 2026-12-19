@@ -25,7 +25,7 @@ Aucun cookie, aucune police ni ressource externe, aucun outil de mesure d’audi
 `tools/build_conseils.py` génère les pages des conseils, le bloc « Conseils » de l’accueil
 (entre `<!-- conseils:debut -->` et `<!-- conseils:fin -->` dans `index.html`) et `sitemap.xml`.
 
-- Un article ne paraît qu’à partir de sa date (`publishAt`), jamais avant.
+- Le calendrier suit `publishAt`. Seul le premier conseil thermique est avancé au 18 décembre 2026 sur le site, via `DATES_WEB`. Sa mise en page est dans `tools/premier_plein.html` et `magazine.css`. Les crédits et la licence des trois photographies figurent dans l’article.
 - « À la une » : le dernier conseil qui porte un rappel avant départ dans l’application,
   sinon le dernier conseil paru.
 - Illustration : la photo de l’article quand il en a une, sinon son dessin (`img/conseils/`).

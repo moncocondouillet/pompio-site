@@ -127,7 +127,7 @@
   });
 
   document.getElementById("copy-address").addEventListener("click", function () {
-    copy(TO, function (ok) { say(ok ? "Adresse copiée : " + TO : "Copie impossible : l’adresse est " + TO); });
+    copy(TO, function (ok) { say(ok ? "Adresse copiée." : "Copie impossible. Utilisez le lien Contact en bas de page."); });
   });
   document.getElementById("copy-message").addEventListener("click", function () {
     if (!validate(false)) { say("Complétez les champs obligatoires pour copier le message."); return; }

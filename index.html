@@ -10,11 +10,11 @@
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0E211B">
   <script>document.documentElement.classList.add("js");</script>
-  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+
+
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icone-192.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261218">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -102,7 +102,7 @@
 
   <header class="top">
     <nav class="wrap" aria-label="Navigation principale">
-      <a class="brand" href="./" aria-label="Pompio, accueil">
+      <a class="brand" href="index.html" aria-label="Pompio, accueil">
         <svg viewBox="97 76 206 308" aria-hidden="true"><path d="M200 76c-18 29-103 126-103 205a103 103 0 0 0 206 0C303 202 218 105 200 76Z" fill="#D9EF73"/><path d="M200 157c-8 15-49 69-49 119a49 49 0 0 0 98 0c0-50-41-104-49-119Z" fill="#0E211B"/><path d="M201 201v23m0 22v21" stroke="#D9EF73" stroke-width="9" stroke-linecap="round"/></svg>
         pompio
       </a>
@@ -111,7 +111,7 @@
         <li class="opt"><a href="#classement">Classement</a></li>
         <li class="opt"><a href="#confidentialite">Vos données</a></li>
         <li><a href="conseils.html">Conseils</a></li>
-        <li><a class="pro" href="#partenariats">Partenariats</a></li>
+        <li><a class="pro" href="partenariats.html">Partenariats<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></li>
         <li><p class="status"><span class="dot" aria-hidden="true"></span>Bientôt sur Google Play</p></li>
       </ul>
     </nav>
@@ -122,16 +122,16 @@
       <div class="wrap hero-grid">
         <div class="copy">
           <h1>
-            <span class="kicker">Prix des carburants · Bornes de recharge</span>
+            <span class="kicker">Carburant et recharge en France</span>
             <span class="line"><span>La bonne station.</span></span>
             <span class="line"><span><em>Maintenant.</em></span></span>
           </h1>
-          <p class="lead">Pompio répond à une seule question : où faire le plein ou recharger, tout de suite ? Une réponse claire, avec les prix officiels et leur date.</p>
+          <p class="lead">Comparez les prix à la pompe et trouvez une borne compatible près de vous.</p>
           <div class="actions">
-            <a class="btn" href="#fonctionnement">Découvrir Pompio
+            <a class="btn" href="#ecrans">Découvrir Pompio
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <p class="soon">Bientôt sur Google Play <span>· Android 7 et plus</span></p>
+            <p class="soon">Bientôt sur Google Play <span>Android 7 et plus</span></p>
           </div>
           <ul class="facts">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans inscription</li>
@@ -140,19 +140,13 @@
           </ul>
         </div>
 
-        <div class="visual">
-          <div class="v-back"><div class="device"><img src="img/recharge.webp" width="540" height="1170" decoding="async" alt="Recharge : une borne compatible avec la prise CCS, jusqu’à 180 kW, à 2,6 km."></div></div>
-          <div class="v-main"><div class="device"><img src="img/accueil.webp" width="540" height="1170" fetchpriority="high" alt="Accueil de Pompio : la station recommandée en SP95-E10 à 1,859 € le litre, à 3,8 km, sans rupture signalée, 2e prix sur 11 autour de vous, avec le bouton « Y aller »."></div></div>
-          <div class="totem" aria-hidden="true">
-            <p class="lbl">SP95-E10 · Recommandé</p>
-            <p class="price" data-count="1859"><span class="big">1,85</span><sup>9</sup><span class="unit">€/L</span></p>
-            <p class="meta-row"><span>Déclaré hier 10 h 33</span><span>3,8 km</span></p>
-          </div>
-          <div class="why" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18342C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.5V14M12 17h.01"/></svg>
-            <div><p>Pourquoi ce choix ?</p><p>−8,9 cts vs moyenne alentour</p></div>
-          </div>
-        </div>
+        <div class="duo" data-active="0">
+<svg class="terrain" aria-hidden="true" viewBox="-530 -570 1060 1140" stroke="#92bb87" stroke-opacity=".22" fill="none">
+<defs><path id="curve" d="M-110-255C-35-286 166-278 178-165S317-39 298 97S264 308 107 277S-106 312-186 219S-200 62-264-51S-221-194-110-255Z"/></defs>
+<use href="#curve" transform="rotate(0) scale(0.840)" stroke-width=".66"/><use href="#curve" transform="rotate(1.35) scale(0.873)" stroke-width=".66"/><use href="#curve" transform="rotate(2.7) scale(0.906)" stroke-width=".66"/><use href="#curve" transform="rotate(4.050000000000001) scale(0.939)" stroke-width=".66"/><use href="#curve" transform="rotate(5.4) scale(0.972)" stroke-width=".66"/><use href="#curve" transform="rotate(6.75) scale(1.005)" stroke-width=".66"/><use href="#curve" transform="rotate(8.100000000000001) scale(1.038)" stroke-width=".66"/><use href="#curve" transform="rotate(9.450000000000001) scale(1.071)" stroke-width=".66"/><use href="#curve" transform="rotate(10.8) scale(1.104)" stroke-width=".66"/><use href="#curve" transform="rotate(12.15) scale(1.137)" stroke-width=".66"/><use href="#curve" transform="rotate(13.5) scale(1.170)" stroke-width=".66"/><use href="#curve" transform="rotate(14.850000000000001) scale(1.203)" stroke-width=".66"/><use href="#curve" transform="rotate(16.200000000000003) scale(1.236)" stroke-width=".66"/><use href="#curve" transform="rotate(17.55) scale(1.269)" stroke-width=".66"/><use href="#curve" transform="rotate(18.900000000000002) scale(1.302)" stroke-width=".66"/><use href="#curve" transform="rotate(20.25) scale(1.335)" stroke-width=".66"/><use href="#curve" transform="rotate(21.6) scale(1.368)" stroke-width=".66"/><use href="#curve" transform="rotate(22.950000000000003) scale(1.401)" stroke-width=".66"/><use href="#curve" transform="rotate(24.3) scale(1.434)" stroke-width=".66"/><use href="#curve" transform="rotate(25.650000000000002) scale(1.467)" stroke-width=".66"/><use href="#curve" transform="rotate(27) scale(1.500)" stroke-width=".66"/><use href="#curve" transform="rotate(28.35) scale(1.533)" stroke-width=".66"/><use href="#curve" transform="rotate(29.700000000000003) scale(1.566)" stroke-width=".66"/><use href="#curve" transform="rotate(31.05) scale(1.599)" stroke-width=".66"/><use href="#curve" transform="rotate(32.400000000000006) scale(1.632)" stroke-width=".66"/><use href="#curve" transform="rotate(33.75) scale(1.665)" stroke-width=".66"/><use href="#curve" transform="rotate(35.1) scale(1.698)" stroke-width=".66"/><use href="#curve" transform="rotate(36.45) scale(1.731)" stroke-width=".66"/><use href="#curve" transform="rotate(37.800000000000004) scale(1.764)" stroke-width=".66"/><use href="#curve" transform="rotate(39.150000000000006) scale(1.797)" stroke-width=".66"/>
+</svg>
+<div class="phones"><button class="phone" type="button" aria-label="Agrandir l’écran Carburant" data-title="Carburant"><span class="glass"><span><img src="img/accueil.webp" width="810" height="1755" fetchpriority="high" alt="Exemple à Yerres, la station recommandée en SP95-E10 à 1,859 €/L est à 3,8 km à vol d’oiseau."></span></span></button><button class="phone" type="button" aria-label="Agrandir l’écran Recharge" data-title="Recharge"><span class="glass"><span><img src="img/recharge.webp" width="810" height="1755" fetchpriority="high" alt="Exemple à Yerres, une borne compatible CCS jusqu’à 150 kW à 520 mètres."></span></span></button></div>
+<div class="switcher" role="group" aria-label="Écran au premier plan"><button type="button" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h12m-10 0V4q0-2 2-2h5q2 0 2 2v17M5 10h9m0 3h1q2 0 2 2v2a2 2 0 0 0 4 0V7l-4-4m4 7h-3V5"/></svg>Carburant</button><button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></svg>Recharge</button></div></div>
       </div>
 
       <div class="proof">
@@ -187,7 +181,7 @@
         </div>
         <div class="feat">
           <div class="stage reveal">
-            <div class="device"><img src="img/fiche.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Fiche d’une station : le prix, la règle des prix alentour, tous les carburants, et « Y aller » sous le pouce."></div>
+            <div class="device"><img src="img/fiche.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Fiche d’une station : le prix, la règle des prix alentour, tous les carburants, et « Y aller » sous le pouce."></div>
           </div>
           <ol class="rows">
             <li class="row reveal">
@@ -221,23 +215,23 @@
         <p class="eyebrow reveal">02 — Écrans</p>
         <div class="head">
           <h2 id="ecrans" class="reveal">Chaque écran<br>va droit au but.</h2>
-          <p class="reveal" style="--d:1">Quatre écrans, et vous savez où aller : la fiche d’une station, la carte des prix, la raison du choix et les bornes de recharge.</p>
+          <p class="reveal" style="--d:1">Explorez les captures de l’application à Yerres. Les prix et les horaires correspondent au moment de la capture.</p>
         </div>
         <div class="showcase" data-parallax tabindex="0" aria-label="Captures d’écran de l’application">
           <figure class="reveal">
-            <div class="device"><img src="img/fiche.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Fiche d’une station : le prix, la règle des prix alentour, tous les carburants, et « Y aller » sous le pouce."></div>
+            <div class="device"><img src="img/fiche.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Fiche d’une station : le prix, la règle des prix alentour, tous les carburants, et « Y aller » sous le pouce."></div>
             <figcaption><span class="n">01</span><b>La fiche station</b><span>Tous les carburants, les horaires, les services.</span></figcaption>
           </figure>
           <figure class="reveal" style="--d:1">
-            <div class="device"><img src="img/carte.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Carte IGN avec les prix des stations, marqués d’une flèche vers le bas, un tiret ou une flèche vers le haut."></div>
+            <div class="device"><img src="img/carte.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Carte IGN avec les prix des stations, marqués d’une flèche vers le bas, un tiret ou une flèche vers le haut."></div>
             <figcaption><span class="n">02</span><b>La carte des prix</b><span>Bas, moyen ou élevé : une flèche le dit, pas seulement une couleur.</span></figcaption>
           </figure>
           <figure class="reveal" style="--d:2">
-            <div class="device"><img src="img/pourquoi.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Explication du classement : écart à la moyenne, distance à vol d’oiseau et date du prix."></div>
-            <figcaption><span class="n">03</span><b>« Pourquoi ? »</b><span>Le choix est toujours expliqué.</span></figcaption>
+            <div class="device"><img src="img/pourquoi.webp" width="810" height="1755" loading="lazy" decoding="async" alt="La station recommandée est 1,1 km plus proche à vol d’oiseau et coûte 0,75 € de plus sur 50 L."></div>
+            <figcaption><span class="n">03</span><b>« Pourquoi ? »</b><span>Ici, 1,1 km plus près à vol d’oiseau pour 0,75 € de plus sur 50 L.</span></figcaption>
           </figure>
           <figure class="reveal" style="--d:3">
-            <div class="device"><img src="img/recharge.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Recharge : la borne recommandée, compatible avec la prise CCS, jusqu’à 180 kW, puis la liste des bornes."></div>
+            <div class="device"><img src="img/recharge.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Recharge : la borne recommandée, compatible avec la prise CCS, jusqu’à 150 kW à 520 m, avec deux points compatibles."></div>
             <figcaption><span class="n">04</span><b>La recharge</b><span>Puissance, prises, tarif déclaré : la compatibilité d’abord.</span></figcaption>
           </figure>
         </div>
@@ -361,17 +355,15 @@
         </div>
         <!-- conseils:debut -->
         <div class="tips solo">
-          <div class="tip-soon reveal">
-          <span class="ph"><img src="img/conseils/photo/road-general.webp" width="960" height="540" loading="lazy" decoding="async" alt=""></span>
-          <div>
-            <p class="tip-head">Rendez-vous lundi</p>
-            <h3>Premier conseil le lundi 21 décembre 2026.</h3>
-            <p>Puis un nouveau chaque lundi : comprendre les prix, préparer un départ, recharger au bon moment. Les mêmes conseils que dans l’application, lisibles ici.</p>
-            <a class="more" href="conseils.html">La page Conseils
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-        </div>
+          <a class="tip-une reveal" href="conseils/bien-demarrer-avec-pompio-le-plein-au-bon-endroit.html">
+          <span class="ph"><img src="img/conseils/photo/arrivee-station.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><span class="flag">Le conseil de la semaine</span></span>
+          <span class="tip-meta">Prix · 18 décembre 2026 · 2 min</span>
+          <h3>Bien démarrer avec Pompio : le plein au bon endroit</h3>
+          <span class="lede">Pompio aide à comparer les stations et à repérer des solutions de repli adaptées à votre carburant.</span>
+          <span class="more">Lire le conseil
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
         </div>
         <!-- conseils:fin -->
       </div>
@@ -394,8 +386,8 @@
             </div>
           </div>
           <div class="pro-visual reveal" style="--d:1">
-            <div class="device back"><img src="img/partenariat-types.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Dans l’application : neuf types de partenariat à choisir."></div>
-            <div class="device"><img src="img/partenariat.webp" width="540" height="1170" loading="lazy" decoding="async" alt="Dans l’application : « Proposer un partenariat » et la charte d’indépendance."></div>
+            <div class="device back"><img src="img/partenariat-types.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Dans l’application : neuf types de partenariat à choisir."></div>
+            <div class="device"><img src="img/partenariat.webp" width="810" height="1755" loading="lazy" decoding="async" alt="Dans l’application : « Proposer un partenariat » et la charte d’indépendance."></div>
             <div class="seal">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#18342C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
               <div><p>Le classement ne s’achète pas</p><p>Charte d’indépendance</p></div>
@@ -407,7 +399,7 @@
             <li class="reveal" style="--d:1"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
               <div><h3>Des conducteurs en pleine décision</h3><p>On ouvre Pompio pour une raison : faire le plein ou recharger, maintenant.</p></div></li>
             <li class="reveal" style="--d:2"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#D9EF73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/></svg></span>
-              <div><h3>La confiance d’un service indépendant</h3><p>Ni publicité, ni classement acheté : ce qui s’affiche est cru.</p></div></li>
+              <div><h3>La confiance d’un service indépendant</h3><p>Aucun partenaire ne peut acheter une meilleure place dans les résultats.</p></div></li>
           </ul>
         </div>
       </div>
@@ -502,9 +494,10 @@
     </section>
   </main>
 
+  <dialog class="zoom" aria-label="Captures de Pompio"><img alt=""><div class="zoom-bar"><button class="prev" aria-label="Capture précédente">‹</button><strong aria-live="polite"></strong><button class="next" aria-label="Capture suivante">›</button><button class="close" autofocus>Fermer</button></div></dialog><script src="duo.js" defer></script>
   <footer>
     <div class="wrap">
-      <p>© 2026 Pompio · Contact : <a href="mailto:mazorg77@gmail.com">mazorg77@gmail.com</a></p>
+      <p>© 2026 Pompio · <a href="mailto:mazorg77@gmail.com">Contact</a></p>
       <ul>
         <li><a href="conseils.html">Conseils</a></li>
         <li><a href="partenariats.html">Partenariats</a></li>
