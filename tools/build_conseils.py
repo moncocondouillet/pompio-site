@@ -158,7 +158,7 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
 
   <link rel="icon" type="image/png" href="{prefixe}img/favicon.png">
   <link rel="apple-touch-icon" href="{prefixe}img/icone-192.png">
-  <link rel="stylesheet" href="{prefixe}style.css?v=20261218">
+  <link rel="stylesheet" href="{prefixe}style.css?v=20261219">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Pompio">

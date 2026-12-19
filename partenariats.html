@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/icone-192.png">
   <script>document.documentElement.classList.add("js");</script>
-  <link rel="stylesheet" href="style.css?v=20261218">
+  <link rel="stylesheet" href="style.css?v=20261219">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Pompio">
@@ -169,18 +169,14 @@
     <section id="contact" class="sec" aria-labelledby="contact-titre">
       <div class="wrap write">
         <div class="write-side">
-          <p class="eyebrow reveal">04 — Nous écrire</p>
-          <h2 id="contact-titre" class="reveal">Trois étapes,<br>et c’est prêt.</h2>
-          <ol class="steps">
-            <li class="reveal"><span class="n">01</span><div><h3>Présentez-vous</h3><p>Votre organisation, votre nom, une adresse e-mail. Gmail, Outlook ou autre.</p></div></li>
-            <li class="reveal" style="--d:1"><span class="n">02</span><div><h3>Choisissez un type</h3><p>Celui qui se rapproche le plus de votre idée.</p></div></li>
-            <li class="reveal" style="--d:2"><span class="n">03</span><div><h3>Décrivez votre proposition</h3><p>Ce que vous proposez, ce que les automobilistes y gagnent, où et quand.</p></div></li>
-          </ol>
-          <p class="write-note reveal">Ce formulaire prépare un e-mail dans votre messagerie : <strong>rien n’est envoyé depuis ce site</strong>, qui n’a ni serveur de collecte, ni cookie, ni outil de mesure. C’est vous qui envoyez le message.</p>
+          <h2 id="contact-titre">Proposer<br> un partenariat.</h2>
+          <p class="write-note">Présentez votre idée et ce qu’elle peut apporter aux automobilistes. Vous pourrez relire le brouillon dans votre messagerie avant de l’envoyer.</p>
         </div>
-        <div class="form-card reveal" style="--d:1">
-          <p class="note" style="margin:0 0 20px">Les champs marqués d’une étoile sont obligatoires.</p>
+        <div class="form-card">
+          <p class="form-required">* Champs obligatoires</p>
           <form id="partenariat" tabindex="-1" aria-label="Écrire ma proposition" class="pform" novalidate data-to="mazorg77@gmail.com">
+      <section class="form-group" aria-labelledby="identite-titre">
+        <h3 id="identite-titre">Vos coordonnées</h3>
       <div class="field">
         <label for="organisation">Entreprise ou organisation <span aria-hidden="true">*</span></label>
         <input id="organisation" name="organisation" type="text" maxlength="120" autocomplete="organization" required aria-required="true" aria-describedby="e-organisation">
@@ -196,10 +192,9 @@
         <input id="email" name="email" type="email" maxlength="254" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="e-email">
         <p class="err" id="e-email" role="alert"></p>
       </div>
-      <div class="field">
-        <label for="website">Site Internet <span class="opt-note">(facultatif)</span></label>
-        <input id="website" name="website" type="url" maxlength="200" autocomplete="url" inputmode="url">
-      </div>
+      </section>
+      <section class="form-group" aria-labelledby="proposition-titre">
+        <h3 id="proposition-titre">Votre projet</h3>
       <div class="field">
         <label for="type">Type de partenariat <span aria-hidden="true">*</span></label>
         <select id="type" name="type" required aria-required="true" aria-describedby="e-type">
@@ -216,23 +211,37 @@
         </select>
         <p class="err" id="e-type" role="alert"></p>
       </div>
-      <fieldset class="field zone">
-        <legend>Zone géographique <span class="opt-note">(facultatif)</span></legend>
-        <label><input type="radio" name="zone" value="" checked> Non précisée</label>
-        <label><input type="radio" name="zone" value="Locale"> Locale</label>
-        <label><input type="radio" name="zone" value="Régionale"> Régionale</label>
-        <label><input type="radio" name="zone" value="Nationale"> Nationale</label>
-        <label><input type="radio" name="zone" value="Internationale"> Internationale</label>
-      </fieldset>
       <div class="field">
         <label for="proposal">Votre proposition <span aria-hidden="true">*</span></label>
-        <textarea id="proposal" name="proposal" rows="6" maxlength="1200" required aria-required="true" aria-describedby="e-proposal count"></textarea>
+        <textarea id="proposal" name="proposal" rows="4" maxlength="1200" required aria-required="true" aria-describedby="e-proposal count"></textarea>
         <p class="count" id="count" aria-live="off">0 / 1200 caractères</p>
         <p class="err" id="e-proposal" role="alert"></p>
       </div>
 
-      <details class="rgpd">
+      </section>
+      <details class="form-disclosure optional">
+        <summary>Préciser le site ou la zone <span>Facultatif</span></summary>
+        <div class="disclosure-body">
+      <div class="field">
+        <label for="website">Site Internet</label>
+        <input id="website" name="website" type="url" maxlength="200" autocomplete="url" inputmode="url">
+      </div>
+          <div class="field">
+            <label for="zone">Zone géographique</label>
+            <select id="zone" name="zone">
+              <option value="">Non précisée</option>
+              <option>Locale</option>
+              <option>Régionale</option>
+              <option>Nationale</option>
+              <option>Internationale</option>
+            </select>
+          </div>
+        </div>
+      </details>
+
+      <details class="form-disclosure rgpd">
         <summary>Traitement de vos coordonnées</summary>
+        <div class="disclosure-body">
         <ul>
           <li><strong>Responsable du traitement</strong> : MZ, éditeur de Pompio, à titre non professionnel (contact : <a class="legal-mail" href="mailto:mazorg77@gmail.com?subject=%5BPompio-web%5D%20Confidentialit%C3%A9" aria-label="Pompio" data-end=")."><span>mazorg77@gmail.com).</span></a></li>
           <li><strong>Finalité</strong> : examiner les propositions de collaboration reçues et y répondre.</li>
@@ -245,6 +254,7 @@
           <li><strong>Vos droits</strong> : accès, rectification, effacement, limitation et opposition, en écrivant à <a class="legal-mail" href="mailto:mazorg77@gmail.com?subject=%5BPompio-web%5D%20Confidentialit%C3%A9" aria-label="Pompio" data-end="."><span>mazorg77@gmail.com.</span></a> Vous pouvez aussi saisir la CNIL (cnil.fr).</li>
         </ul>
         <p>Voir aussi la <a href="confidentialite.html">notice de confidentialité</a>.</p>
+        </div>
       </details>
 
       <div class="field check">
@@ -252,16 +262,20 @@
         <p class="err" id="e-ack" role="alert"></p>
       </div>
 
-      <button type="submit" class="pbtn" id="open">Ouvrir mon message</button>
-      <p class="note">Votre messagerie s’ouvre avec le message prérempli. Ce site ne peut pas savoir si vous l’envoyez.</p>
+      <button type="submit" class="pbtn" id="open" disabled>Ouvrir le brouillon <span aria-hidden="true">↗</span></button>
+      <p class="note">Le brouillon s’ouvre dans votre messagerie. Vous l’envoyez vous-même.</p>
       <p class="status" id="status" role="status" aria-live="polite"></p>
 
-      <h3 class="alt">Autres solutions</h3>
-      <p class="note">Si votre messagerie ne s’ouvre pas, copiez l’adresse ou le message, puis collez-les dans votre service de courrier.</p>
+      <details class="form-disclosure fallback">
+        <summary>Autres solutions</summary>
+        <div class="disclosure-body">
+          <p class="note">Copiez l’adresse ou le message pour l’utiliser dans votre service de courrier.</p>
       <div class="alt-actions">
         <button type="button" class="pbtn ghost" id="copy-address">Copier l’adresse</button>
         <button type="button" class="pbtn ghost" id="copy-message">Copier le message</button>
       </div>
+        </div>
+      </details>
       <noscript><p class="note">Sans JavaScript, écrivez directement à <a href="mailto:mazorg77@gmail.com?subject=%5BPompio-web%5D%20Partenariat">Pompio</a> en indiquant votre organisation, votre nom, le type de partenariat et votre proposition.</p></noscript>
     </form>
         </div>
@@ -280,6 +294,6 @@
       </ul>
     </div>
   </footer>
-  <script src="partenariats.js" defer></script>
+  <script src="partenariats.js?v=20261219" defer></script>
 <dialog class="zoom" aria-label="Captures de Pompio"><img alt=""><div class="zoom-bar"><button class="prev" aria-label="Capture précédente">‹</button><strong aria-live="polite"></strong><button class="next" aria-label="Capture suivante">›</button><button class="close" autofocus>Fermer</button></div></dialog><script src="duo.js" defer></script></body>
 </html>

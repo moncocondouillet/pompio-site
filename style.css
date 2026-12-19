@@ -880,3 +880,76 @@ footer p a[href^="mailto:"] { padding:10px 0; display:inline-block }
  .hero .actions .btn { font-size:13px; padding-inline:10px; gap:6px }
  .hero .actions { gap:8px }
 }
+/* Saisie des propositions */
+.form-required { margin: 0 0 22px; color: var(--ink-2); font-size: .88rem; }
+.pform { scroll-margin-top: 16px; }
+.pform .form-group { margin: 0 0 22px; padding: 0; min-width: 0; }
+.pform .form-group + .form-group { padding-top: 20px; border-top: 1px solid var(--line); }
+.pform .form-group h3 { margin: 0 0 14px; font-size: 1.16rem; }
+.pform .form-group .field { margin-bottom: 14px; }
+.pform .form-group .field:last-child { margin-bottom: 0; }
+.pform :is(input, select, textarea) { scroll-margin-top: 12px; }
+.pform :is(input:not([type="checkbox"]), select, textarea) {
+  font-size: 16px;
+  min-height: 50px;
+  background: var(--bg);
+}
+.pform select { text-overflow: ellipsis; }
+.pform textarea { min-height: 116px; }
+.pform .count { text-align: end; }
+.pform label:has(+ [aria-invalid="true"]) { color: var(--err); }
+.pform :is(input, select, textarea, summary, button):focus-visible {
+  outline: 2px solid var(--accent-ink);
+  outline-offset: 3px;
+}
+.form-disclosure { margin: 0 0 10px; padding: 0; border: 1px solid var(--line); border-radius: 14px; overflow-wrap: anywhere; }
+.form-disclosure summary {
+  display: flex; align-items: center; gap: 8px; padding: 10px 12px; min-height: 46px;
+  cursor: pointer; list-style: none; font-size: .93rem; font-weight: 600;
+}
+.form-disclosure summary::-webkit-details-marker { display: none; }
+.form-disclosure summary::after {
+  content: ""; flex: 0 0 7px; height: 7px; margin-inline-start: auto; margin-inline-end: 4px;
+  border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg;
+}
+.form-disclosure[open] summary::after { rotate: 225deg; }
+.form-disclosure summary span { color: var(--ink-3); font-weight: 400; font-size: .82rem; }
+.form-disclosure .disclosure-body { padding: 0 12px 14px; }
+.form-disclosure .field:last-child { margin-bottom: 0; }
+.pform .rgpd { background: transparent; }
+.pform .check { margin: 16px 0 18px; padding: 10px 12px; background: var(--panel); border-radius: 14px; }
+.pform .check label { padding: 0; font-size: .92rem; }
+.pform .check input { margin-top: 1px; }
+.pform #open { gap: 10px; width: 100%; }
+.pform #open:disabled { opacity: .6; cursor: default; }
+.pform .status:empty { min-height: 0; margin: 0; }
+.pform .status:not(:empty) { padding: 10px 12px; background: var(--panel); border-radius: 12px; }
+.pform .fallback { margin-top: 14px; }
+.pform .alt-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
+.pform .alt-actions button { min-height: 44px; padding: 7px 10px; }
+@media (max-width: 720px) {
+  .write { gap: 20px; }
+  .write-side h2 br { display: none; }
+  .write-note { margin-top: 12px; }
+  .form-card { padding: 16px; border-radius: 22px; }
+  .pp #contact { padding-block: 48px; }
+}
+
+/* Les transitions donnent un retour au toucher et lors d'un changement d'état. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal { transition-duration: .42s; transition-delay: calc(var(--d, 0) * 55ms); }
+  .btn, .pbtn, .switcher button, .tabs a {
+    transition: scale .16s ease, background-color .18s ease, color .18s ease, box-shadow .18s ease;
+  }
+  :is(.btn, .pbtn, .switcher button, .tabs a):active { scale: .97; }
+  .form-disclosure summary::after { transition: rotate .18s ease; }
+  .form-disclosure[open] .disclosure-body, .faq details[open] .a, .pform .status:not(:empty) {
+    animation: content-in .22s ease-out both;
+  }
+  .pform :is(input, select, textarea) { transition: background-color .18s ease, border-color .18s ease; }
+  .pform :is(input, select, textarea):focus { background-color: var(--bg-2); }
+  @keyframes content-in {
+    from { opacity: .5; translate: 0 5px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+}

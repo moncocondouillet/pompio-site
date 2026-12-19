@@ -9,6 +9,7 @@
   var TO = form.getAttribute("data-to");
   var handedOver = false;
   var busy = false;
+  var submitButton = document.getElementById("open");
 
   function field(name) { return form.elements[name]; }
   function value(name) { return (field(name).value || "").trim(); }
@@ -29,7 +30,7 @@
       email: value("email"),
       website: value("website"),
       type: value("type"),
-      zone: (form.querySelector('input[name="zone"]:checked') || {}).value || "",
+      zone: value("zone"),
       proposal: value("proposal")
     };
   }
@@ -118,12 +119,11 @@
     e.preventDefault();
     if (busy || !validate(true)) return;
     busy = true;
-    var btn = document.getElementById("open");
-    btn.setAttribute("aria-disabled", "true");
+    submitButton.setAttribute("aria-disabled", "true");
     window.location.href = mailto(request());
     handedOver = true;
     say("Votre messagerie devrait s’ouvrir avec le message. Relisez-le puis envoyez-le vous-même : ce site ne peut pas savoir s’il a été envoyé. Si rien ne s’ouvre, utilisez « Autres solutions » ci-dessous.");
-    window.setTimeout(function () { busy = false; btn.removeAttribute("aria-disabled"); }, 1500);
+    window.setTimeout(function () { busy = false; submitButton.removeAttribute("aria-disabled"); }, 1500);
   });
 
   document.getElementById("copy-address").addEventListener("click", function () {
@@ -135,6 +135,8 @@
       say(ok ? "Message copié, à coller dans votre messagerie." : "Copie impossible : sélectionnez et copiez le texte à la main.");
     });
   });
+
+  submitButton.disabled = false;
 
   /* Quitter avec une saisie non transmise à la messagerie : demander confirmation. */
   window.addEventListener("beforeunload", function (e) {
