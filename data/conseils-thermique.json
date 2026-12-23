@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "bundleId": "pompio-editorial-fr-2026-2028",
+  "bundleId": "etclac-editorial-fr-2026-2028",
   "locale": "fr-FR",
   "period": {
     "start": "2026-12-21",
@@ -814,7 +814,7 @@
         "schedule": "2027-02-04T18:00:00+01:00",
         "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Repérez vos stations avant les routes de montagne.",
-        "deepLink": "pompio://articles/article-19"
+        "deepLink": "etclac://articles/article-19"
       }
     },
     {
@@ -1190,7 +1190,7 @@
         "schedule": "2027-04-01T18:00:00+02:00",
         "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Choisissez deux stations de repli avant le départ.",
-        "deepLink": "pompio://articles/article-28"
+        "deepLink": "etclac://articles/article-28"
       }
     },
     {
@@ -1384,7 +1384,7 @@
         "schedule": "2027-05-04T18:00:00+02:00",
         "title": "Pont de l’Ascension : le conseil Et Clac",
         "body": "Comparez les stations avant de partir.",
-        "deepLink": "pompio://articles/article-31"
+        "deepLink": "etclac://articles/article-31"
       }
     },
     {
@@ -1621,7 +1621,7 @@
         "schedule": "2027-06-03T18:00:00+02:00",
         "title": "Avant les vacances : le conseil Et Clac",
         "body": "Gardez une marge de carburant pour le trajet.",
-        "deepLink": "pompio://articles/article-36"
+        "deepLink": "etclac://articles/article-36"
       }
     },
     {
@@ -1763,7 +1763,7 @@
         "schedule": "2027-06-24T18:00:00+02:00",
         "title": "Grand départ : le conseil Et Clac",
         "body": "Repérez des stations avant de rejoindre l’autoroute.",
-        "deepLink": "pompio://articles/article-39"
+        "deepLink": "etclac://articles/article-39"
       }
     },
     {
@@ -1916,7 +1916,7 @@
         "schedule": "2027-07-15T18:00:00+02:00",
         "title": "En terrain inconnu : le conseil Et Clac",
         "body": "Vérifiez prix, accès et disponibilité avant le plein.",
-        "deepLink": "pompio://articles/article-42"
+        "deepLink": "etclac://articles/article-42"
       }
     },
     {
@@ -2012,7 +2012,7 @@
         "schedule": "2027-07-29T18:00:00+02:00",
         "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Préparez des pauses et une marge de carburant.",
-        "deepLink": "pompio://articles/article-44"
+        "deepLink": "etclac://articles/article-44"
       }
     },
     {
@@ -2157,7 +2157,7 @@
         "schedule": "2027-08-19T18:00:00+02:00",
         "title": "Retour de vacances : le conseil Et Clac",
         "body": "Un appoint bien placé peut suffire pour rentrer.",
-        "deepLink": "pompio://articles/article-47"
+        "deepLink": "etclac://articles/article-47"
       }
     },
     {
@@ -2254,7 +2254,7 @@
         "schedule": "2027-09-02T18:00:00+02:00",
         "title": "Rentrée : le conseil Et Clac",
         "body": "Comparez les stations de vos trajets habituels.",
-        "deepLink": "pompio://articles/article-49"
+        "deepLink": "etclac://articles/article-49"
       }
     },
     {
@@ -2550,7 +2550,7 @@
         "schedule": "2027-10-21T18:00:00+02:00",
         "title": "Toussaint : le conseil Et Clac",
         "body": "Gardez deux options de plein avant le départ.",
-        "deepLink": "pompio://articles/article-02"
+        "deepLink": "etclac://articles/article-02"
       }
     },
     {
@@ -2834,7 +2834,7 @@
         "schedule": "2027-11-25T18:00:00+01:00",
         "title": "Nuits plus longues : le conseil Et Clac",
         "body": "Vérifiez l’accès à la pompe avant de vous déplacer.",
-        "deepLink": "pompio://articles/article-25"
+        "deepLink": "etclac://articles/article-25"
       }
     },
     {
@@ -2990,7 +2990,7 @@
         "schedule": "2027-12-16T18:00:00+01:00",
         "title": "Noël sur la route : le conseil Et Clac",
         "body": "Cinq vérifications avant de partir.",
-        "deepLink": "pompio://articles/article-11"
+        "deepLink": "etclac://articles/article-11"
       }
     },
     {
@@ -3316,7 +3316,7 @@
         "schedule": "2028-02-03T18:00:00+01:00",
         "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Repérez une station de repli avant le col.",
-        "deepLink": "pompio://articles/article-58"
+        "deepLink": "etclac://articles/article-58"
       }
     },
     {
@@ -3725,7 +3725,7 @@
         "schedule": "2028-04-06T18:00:00+02:00",
         "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Préparez le plein de l’aller et du retour.",
-        "deepLink": "pompio://articles/article-66"
+        "deepLink": "etclac://articles/article-66"
       }
     },
     {
@@ -3864,7 +3864,7 @@
         "schedule": "2028-04-27T18:00:00+02:00",
         "title": "Ponts du printemps : le conseil Et Clac",
         "body": "Vérifiez les horaires et accès avant de partir.",
-        "deepLink": "pompio://articles/article-69"
+        "deepLink": "etclac://articles/article-69"
       }
     },
     {
@@ -4093,7 +4093,7 @@
         "schedule": "2028-06-01T18:00:00+02:00",
         "title": "Départ avec une remorque : le conseil Et Clac",
         "body": "Anticipez la consommation et les accès.",
-        "deepLink": "pompio://articles/article-74"
+        "deepLink": "etclac://articles/article-74"
       }
     },
     {
@@ -4277,7 +4277,7 @@
         "schedule": "2028-06-29T18:00:00+02:00",
         "title": "Grand départ : le conseil Et Clac",
         "body": "Choisissez un plein et un plan B avant la route.",
-        "deepLink": "pompio://articles/article-78"
+        "deepLink": "etclac://articles/article-78"
       }
     },
     {
@@ -4371,7 +4371,7 @@
         "schedule": "2028-07-13T18:00:00+02:00",
         "title": "Trafic estival : le conseil Et Clac",
         "body": "Gardez une marge avant les zones chargées.",
-        "deepLink": "pompio://articles/article-80"
+        "deepLink": "etclac://articles/article-80"
       }
     },
     {
@@ -4510,7 +4510,7 @@
         "schedule": "2028-08-03T18:00:00+02:00",
         "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Prévoyez des pauses, de l’eau et du carburant.",
-        "deepLink": "pompio://articles/article-83"
+        "deepLink": "etclac://articles/article-83"
       }
     },
     {
@@ -4604,7 +4604,7 @@
         "schedule": "2028-08-17T18:00:00+02:00",
         "title": "Retour de vacances : le conseil Et Clac",
         "body": "Pensez aux trajets du lendemain avant le dernier plein.",
-        "deepLink": "pompio://articles/article-85"
+        "deepLink": "etclac://articles/article-85"
       }
     },
     {
@@ -4698,7 +4698,7 @@
         "schedule": "2028-08-31T18:00:00+02:00",
         "title": "Rentrée : le conseil Et Clac",
         "body": "Identifiez deux stations sur vos vrais trajets.",
-        "deepLink": "pompio://articles/article-87"
+        "deepLink": "etclac://articles/article-87"
       }
     },
     {
@@ -5017,7 +5017,7 @@
         "schedule": "2028-10-19T18:00:00+02:00",
         "title": "Toussaint : le conseil Et Clac",
         "body": "Préparez vos arrêts sur le trajet de retour.",
-        "deepLink": "pompio://articles/article-93"
+        "deepLink": "etclac://articles/article-93"
       }
     },
     {
@@ -5066,7 +5066,7 @@
         "schedule": "2028-10-26T18:00:00+02:00",
         "title": "Premiers gels : le conseil Et Clac",
         "body": "Vérifiez pneus, visibilité et réserve.",
-        "deepLink": "pompio://articles/article-95"
+        "deepLink": "etclac://articles/article-95"
       }
     },
     {
@@ -5385,7 +5385,7 @@
         "schedule": "2028-12-14T18:00:00+01:00",
         "title": "Noël sur la route : le conseil Et Clac",
         "body": "Vérifiez les horaires des stations avant le départ.",
-        "deepLink": "pompio://articles/article-100"
+        "deepLink": "etclac://articles/article-100"
       }
     },
     {

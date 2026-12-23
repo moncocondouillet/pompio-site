@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "bundleId": "pompio-editorial-ev-fr-2026-2028",
+  "bundleId": "etclac-editorial-ev-fr-2026-2028",
   "locale": "fr-FR",
   "audience": "electric",
   "period": {
@@ -271,14 +271,14 @@
   },
   "notifications": {
     "type": "local-only",
-    "namespace": "pompio-editorial-ev-",
+    "namespace": "etclac-editorial-ev-",
     "enabledCount": 24,
     "vehicleFilter": "BEV or relevant PHEV",
     "dedupeWithThermalForPHEV": true,
     "permissionPolicy": "Do not ask at first launch without context; reuse existing editorial notification preference."
   },
   "deepLinks": {
-    "pattern": "pompio://articles/electric/:articleId"
+    "pattern": "etclac://articles/electric/:articleId"
   },
   "articles": [
     {
@@ -628,7 +628,7 @@
         "schedule": "2027-02-04T18:00:00+01:00",
         "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Préparez vos recharges et une solution de repli.",
-        "deepLink": "pompio://articles/electric/ev-article-19",
+        "deepLink": "etclac://articles/electric/ev-article-19",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -1039,7 +1039,7 @@
         "schedule": "2027-04-01T18:00:00+02:00",
         "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Repérez vos recharges sur le trajet.",
-        "deepLink": "pompio://articles/electric/ev-article-28",
+        "deepLink": "etclac://articles/electric/ev-article-28",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -1253,7 +1253,7 @@
         "schedule": "2027-05-04T18:00:00+02:00",
         "title": "Pont de l’Ascension : le conseil Et Clac",
         "body": "Choisissez une borne adaptée avant le départ.",
-        "deepLink": "pompio://articles/electric/ev-article-31",
+        "deepLink": "etclac://articles/electric/ev-article-31",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -1509,7 +1509,7 @@
         "schedule": "2027-06-03T18:00:00+02:00",
         "title": "Avant les vacances : le conseil Et Clac",
         "body": "Évaluez votre autonomie avant un long trajet.",
-        "deepLink": "pompio://articles/electric/ev-article-36",
+        "deepLink": "etclac://articles/electric/ev-article-36",
         "eligiblePropulsions": [
           "BEV"
         ],
@@ -1668,7 +1668,7 @@
         "schedule": "2027-06-24T18:00:00+02:00",
         "title": "Grand départ : le conseil Et Clac",
         "body": "Préparez vos arrêts recharge avant la route.",
-        "deepLink": "pompio://articles/electric/ev-article-39",
+        "deepLink": "etclac://articles/electric/ev-article-39",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -1827,7 +1827,7 @@
         "schedule": "2027-07-15T18:00:00+02:00",
         "title": "En terrain inconnu : le conseil Et Clac",
         "body": "Repérez une borne compatible près de votre trajet.",
-        "deepLink": "pompio://articles/electric/ev-article-42",
+        "deepLink": "etclac://articles/electric/ev-article-42",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -1933,7 +1933,7 @@
         "schedule": "2027-07-29T18:00:00+02:00",
         "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Adaptez votre recharge et vos pauses à la chaleur.",
-        "deepLink": "pompio://articles/electric/ev-article-44",
+        "deepLink": "etclac://articles/electric/ev-article-44",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -2091,7 +2091,7 @@
         "schedule": "2027-08-19T18:00:00+02:00",
         "title": "Retour de vacances : le conseil Et Clac",
         "body": "Vérifiez si une dernière recharge est utile.",
-        "deepLink": "pompio://articles/electric/ev-article-47",
+        "deepLink": "etclac://articles/electric/ev-article-47",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -2201,7 +2201,7 @@
         "schedule": "2027-09-02T18:00:00+02:00",
         "title": "Rentrée : le conseil Et Clac",
         "body": "Réévaluez vos habitudes de recharge.",
-        "deepLink": "pompio://articles/electric/ev-article-49",
+        "deepLink": "etclac://articles/electric/ev-article-49",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -2522,7 +2522,7 @@
         "schedule": "2027-10-21T18:00:00+02:00",
         "title": "Toussaint : le conseil Et Clac",
         "body": "Repérez deux options de recharge avant le départ.",
-        "deepLink": "pompio://articles/electric/ev-article-02",
+        "deepLink": "etclac://articles/electric/ev-article-02",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -2833,7 +2833,7 @@
         "schedule": "2027-11-25T18:00:00+01:00",
         "title": "Nuits plus longues : le conseil Et Clac",
         "body": "Vérifiez les horaires du site de recharge.",
-        "deepLink": "pompio://articles/electric/ev-article-25",
+        "deepLink": "etclac://articles/electric/ev-article-25",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -2991,7 +2991,7 @@
         "schedule": "2027-12-16T18:00:00+01:00",
         "title": "Noël sur la route : le conseil Et Clac",
         "body": "Préparez batterie, recharge et solution de repli.",
-        "deepLink": "pompio://articles/electric/ev-article-11",
+        "deepLink": "etclac://articles/electric/ev-article-11",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -3331,7 +3331,7 @@
         "schedule": "2028-02-03T18:00:00+01:00",
         "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Gardez une recharge de repli avant le col.",
-        "deepLink": "pompio://articles/electric/ev-article-58",
+        "deepLink": "etclac://articles/electric/ev-article-58",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -3766,7 +3766,7 @@
         "schedule": "2028-04-06T18:00:00+02:00",
         "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Repérez une recharge accessible à destination.",
-        "deepLink": "pompio://articles/electric/ev-article-66",
+        "deepLink": "etclac://articles/electric/ev-article-66",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -3916,7 +3916,7 @@
         "schedule": "2028-04-27T18:00:00+02:00",
         "title": "Ponts du printemps : le conseil Et Clac",
         "body": "Vérifiez les horaires et l’accès au parking.",
-        "deepLink": "pompio://articles/electric/ev-article-69",
+        "deepLink": "etclac://articles/electric/ev-article-69",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -4163,7 +4163,7 @@
         "schedule": "2028-06-01T18:00:00+02:00",
         "title": "Départ avec une remorque : le conseil Et Clac",
         "body": "Vérifiez la marge et la place aux bornes.",
-        "deepLink": "pompio://articles/electric/ev-article-74",
+        "deepLink": "etclac://articles/electric/ev-article-74",
         "eligiblePropulsions": [
           "BEV"
         ],
@@ -4359,7 +4359,7 @@
         "schedule": "2028-06-29T18:00:00+02:00",
         "title": "Grand départ : le conseil Et Clac",
         "body": "Préparez vos arrêts recharge et un plan B.",
-        "deepLink": "pompio://articles/electric/ev-article-78",
+        "deepLink": "etclac://articles/electric/ev-article-78",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -4462,7 +4462,7 @@
         "schedule": "2028-07-13T18:00:00+02:00",
         "title": "Trafic estival : le conseil Et Clac",
         "body": "Préservez une marge de batterie avant les bouchons.",
-        "deepLink": "pompio://articles/electric/ev-article-80",
+        "deepLink": "etclac://articles/electric/ev-article-80",
         "eligiblePropulsions": [
           "BEV"
         ],
@@ -4611,7 +4611,7 @@
         "schedule": "2028-08-03T18:00:00+02:00",
         "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Respectez les indications de gestion thermique.",
-        "deepLink": "pompio://articles/electric/ev-article-83",
+        "deepLink": "etclac://articles/electric/ev-article-83",
         "eligiblePropulsions": [
           "BEV"
         ],
@@ -4713,7 +4713,7 @@
         "schedule": "2028-08-17T18:00:00+02:00",
         "title": "Retour de vacances : le conseil Et Clac",
         "body": "Prévoyez la prochaine recharge après l’arrivée.",
-        "deepLink": "pompio://articles/electric/ev-article-85",
+        "deepLink": "etclac://articles/electric/ev-article-85",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -4819,7 +4819,7 @@
         "schedule": "2028-08-31T18:00:00+02:00",
         "title": "Rentrée : le conseil Et Clac",
         "body": "Repérez deux recharges AC sur vos trajets.",
-        "deepLink": "pompio://articles/electric/ev-article-87",
+        "deepLink": "etclac://articles/electric/ev-article-87",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -5157,7 +5157,7 @@
         "schedule": "2028-10-19T18:00:00+02:00",
         "title": "Toussaint : le conseil Et Clac",
         "body": "Préparez les arrêts recharge de nuit.",
-        "deepLink": "pompio://articles/electric/ev-article-93",
+        "deepLink": "etclac://articles/electric/ev-article-93",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -5213,7 +5213,7 @@
         "schedule": "2028-10-26T18:00:00+02:00",
         "title": "Premiers gels : le conseil Et Clac",
         "body": "Vérifiez pneus, recharge et équipements.",
-        "deepLink": "pompio://articles/electric/ev-article-95",
+        "deepLink": "etclac://articles/electric/ev-article-95",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
@@ -5554,7 +5554,7 @@
         "schedule": "2028-12-14T18:00:00+01:00",
         "title": "Noël sur la route : le conseil Et Clac",
         "body": "Vérifiez l’accès aux bornes avant le trajet.",
-        "deepLink": "pompio://articles/electric/ev-article-100",
+        "deepLink": "etclac://articles/electric/ev-article-100",
         "eligiblePropulsions": [
           "BEV",
           "PHEV"
