@@ -33,7 +33,7 @@ JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 # Pages fixes du plan du site : date de leur dernière modification.
-PAGES_FIXES = {"": "2026-12-19", "partenariats.html": "2026-12-19"}
+PAGES_FIXES = {"": "2026-12-23", "partenariats.html": "2026-12-23"}
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
@@ -162,7 +162,7 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
   <link rel="stylesheet" href="{prefixe}style.css?v=20261219">
   <meta property="og:type" content="{kind}">
   <meta property="og:locale" content="fr_FR">
-  <meta property="og:site_name" content="Pompio">
+  <meta property="og:site_name" content="Et Clac">
   <meta property="og:title" content="{esc(titre)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:image" content="{BASE}{og_image}">
@@ -303,7 +303,7 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
              'alt="Un conseil dans l’application : « En bref », puis les stations autour de vous."></div>\n        </div>\n        ') if capture else ""
     corps = f"""  <main id="contenu" class="tips-page">
     <div class="wrap tips-top">
-      <p class="meta">Pompio · conseils</p>
+      <p class="meta">Et Clac · conseils</p>
       <h1>Un conseil<br>chaque lundi.</h1>
       <p class="lead-doc">Carburant ou recharge : chaque semaine, un conseil clair pour dépenser moins et rouler l’esprit tranquille. Avant chaque grand départ, le conseil du moment passe à la une.</p>
       {onglets}
@@ -323,7 +323,7 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
   </main>
 """
     sujet = "carburant" if rub.cle == "thermique" else "recharge électrique"
-    titre = (f"Conseils {sujet} : payer moins et mieux rouler, chaque lundi | Pompio")
+    titre = (f"Conseils {sujet} : payer moins et mieux rouler, chaque lundi | Et Clac")
     desc = ("Chaque lundi, un conseil pratique pour dépenser moins en carburant : prix, plein, départs en vacances, consommation."
             if rub.cle == "thermique" else
             "Chaque lundi, un conseil pratique pour la voiture électrique : recharge, bornes, autonomie, coût, longs trajets.")
@@ -363,11 +363,11 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
       </div>
       <aside class="art-app reveal">
         <div>
-          <p class="eyebrow">Dans l’application Pompio</p>
+          <p class="eyebrow">Dans l’application Et Clac</p>
           <p class="art-app-t">{appel}</p>
           <p class="art-app-s">Le conseil s’y complète des stations et des bornes autour de vous, avec leurs prix officiels et leur date.</p>
         </div>
-        <a class="btn" href="{prefixe or './'}">Découvrir Pompio
+        <a class="btn" href="{prefixe or './'}">Découvrir Et Clac
           {FLECHE}
         </a>
       </aside>{nav}
@@ -395,11 +395,11 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
              "datePublished": a["publishAt"], "dateModified": MISES_A_JOUR.get(a["slug"], a["publishAt"]), "inLanguage": "fr-FR",
              "articleSection": a.get("category", "Conseil"), "keywords": ", ".join(a.get("tags", [])),
              "image": BASE + img, "mainEntityOfPage": BASE + chemin,
-             "author": {"@type": "Organization", "name": "Pompio", "url": BASE},
-             "publisher": {"@type": "Organization", "name": "Pompio", "url": BASE,
+             "author": {"@type": "Organization", "name": "Et Clac", "url": BASE},
+             "publisher": {"@type": "Organization", "name": "Et Clac", "url": BASE,
                            "logo": {"@type": "ImageObject", "url": BASE + "img/icone-512.png"}}},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Pompio", "item": BASE},
+                {"@type": "ListItem", "position": 1, "name": "Et Clac", "item": BASE},
                 {"@type": "ListItem", "position": 2, "name": f"Conseils {rub.nom.lower()}", "item": BASE + rub.page},
                 {"@type": "ListItem", "position": 3, "name": typo(a["title"]), "item": BASE + chemin}]},
         ],
@@ -409,7 +409,7 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         extra += '  <link rel="stylesheet" href="../magazine.css">\n  <script defer src="../plein.js"></script>\n'
     og = img if img.endswith(".webp") else "img/banniere.png"
     extra += f'  <meta property="article:published_time" content="{a["publishAt"]}">\n'
-    return page(f"{titre} | Pompio", description, chemin, corps, prefixe, extra, og, kind="article")
+    return page(f"{titre} | Et Clac", description, chemin, corps, prefixe, extra, og, kind="article")
 
 
 def typo_page(doc: str) -> str:

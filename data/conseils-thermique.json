@@ -12,7 +12,7 @@
     "requiresPompioBackend": false,
     "requiresCms": false,
     "remoteEditorialFetch": false,
-    "dynamicDataPolicy": "Only use data already fetched by Pompio or local calculations. Editorial rendering must never trigger a new network request.",
+    "dynamicDataPolicy": "Only use data already fetched by Et Clac or local calculations. Editorial rendering must never trigger a new network request.",
     "photoFallback": "If the optional level-2 banner asset is absent, render the master SVG only."
   },
   "visualSystem": {
@@ -89,7 +89,7 @@
         },
         "A18": {
           "file": "articles/article-18.svg",
-          "name": "Comment Pompio sait qu’un carburant est disponible ?"
+          "name": "Comment Et Clac sait qu’un carburant est disponible ?"
         },
         "A19": {
           "file": "articles/article-19.svg",
@@ -225,7 +225,7 @@
         },
         "A52": {
           "file": "articles/article-52.svg",
-          "name": "Un an de bons réflexes : la méthode Pompio pour choisir où faire le plein"
+          "name": "Un an de bons réflexes : la méthod’Et Clac pour choisir où faire le plein"
         },
         "V28-availability-network": {
           "file": "editorial-availability-network.svg",
@@ -488,8 +488,8 @@
       "slug": "bien-demarrer-avec-pompio-le-plein-au-bon-endroit",
       "publishAt": "2026-12-21",
       "category": "Prix",
-      "title": "Bien démarrer avec Pompio : le plein au bon endroit",
-      "lead": "Pompio aide à comparer les stations et à repérer des solutions de repli adaptées à votre carburant.",
+      "title": "Bien démarrer avec Et Clac : le plein au bon endroit",
+      "lead": "Et Clac aide à comparer les stations et à repérer des solutions de repli adaptées à votre carburant.",
       "summary": [
         "Sélectionnez le carburant autorisé",
         "Comparez prix, accès et distance",
@@ -505,7 +505,7 @@
       "sections": [
         {
           "title": "Choisissez votre carburant",
-          "body": "Dans Réglages, indiquez le carburant de votre véhicule : le manuel ou la trappe précise ce qui est autorisé. Pompio masque alors les stations qui ne le proposent pas et ne compare que des prix qui vous concernent."
+          "body": "Dans Réglages, indiquez le carburant de votre véhicule : le manuel ou la trappe précise ce qui est autorisé. Et Clac masque alors les stations qui ne le proposent pas et ne compare que des prix qui vous concernent."
         },
         {
           "title": "Comparez prix, distance et date",
@@ -552,7 +552,7 @@
       "sections": [
         {
           "title": "Quatre informations valent mieux qu’un classement",
-          "body": "Classer uniquement par prix peut pousser vers une station lointaine. Classer uniquement par distance peut vous faire ignorer un écart de prix important. Pompio affiche ces critères ensemble pour que vous compariez d’un coup d’œil."
+          "body": "Classer uniquement par prix peut pousser vers une station lointaine. Classer uniquement par distance peut vous faire ignorer un écart de prix important. Et Clac affiche ces critères ensemble pour que vous compariez d’un coup d’œil."
         },
         {
           "title": "Adaptez la décision au plein",
@@ -751,7 +751,7 @@
         },
         {
           "title": "Le temps a aussi une valeur",
-          "body": "Deux stations peuvent produire la même économie mais demander des durées très différentes. C’est à vous de trancher selon votre situation : Pompio affiche le prix et la distance côte à côte pour vous y aider."
+          "body": "Deux stations peuvent produire la même économie mais demander des durées très différentes. C’est à vous de trancher selon votre situation : Et Clac affiche le prix et la distance côte à côte pour vous y aider."
         }
       ],
       "cta": {
@@ -812,7 +812,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-02-04T18:00:00+01:00",
-        "title": "Vacances d’hiver : le conseil Pompio",
+        "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Repérez vos stations avant les routes de montagne.",
         "deepLink": "pompio://articles/article-19"
       }
@@ -844,7 +844,7 @@
         },
         {
           "title": "Le relief change le trajet",
-          "body": "Une station proche à vol d’oiseau peut demander une route nettement plus longue. Pompio affiche la distance à vol d’oiseau : pour connaître le trajet réel, ouvrez l’itinéraire avec « Y aller » dans votre application GPS."
+          "body": "Une station proche à vol d’oiseau peut demander une route nettement plus longue. Et Clac affiche la distance à vol d’oiseau : pour connaître le trajet réel, ouvrez l’itinéraire avec « Y aller » dans votre application GPS."
         },
         {
           "title": "Prix et tranquillité",
@@ -966,7 +966,7 @@
       "summary": [
         "Suivez toujours les indications du constructeur.",
         "E10, E85, SP98, gazole et GPL ne sont pas interchangeables librement.",
-        "Enregistrez le bon carburant dans Pompio pour éviter les résultats inutiles."
+        "Enregistrez le bon carburant dans Et Clac pour éviter les résultats inutiles."
       ],
       "readTimeMinutes": 3,
       "visual": {
@@ -987,7 +987,7 @@
         },
         {
           "title": "Simplifiez vos recherches",
-          "body": "Une fois votre carburant correctement enregistré, Pompio peut masquer les stations qui ne le proposent pas et concentrer la comparaison sur les prix réellement pertinents pour vous."
+          "body": "Une fois votre carburant correctement enregistré, Et Clac peut masquer les stations qui ne le proposent pas et concentrer la comparaison sur les prix réellement pertinents pour vous."
         }
       ],
       "cta": {
@@ -1082,7 +1082,7 @@
         },
         {
           "title": "Ne choisissez pas sur le prix seul",
-          "body": "La compatibilité et les recommandations du constructeur restent prioritaires. Pompio peut vous aider à trouver où acheter le carburant sélectionné ; il ne remplace pas la documentation du véhicule."
+          "body": "La compatibilité et les recommandations du constructeur restent prioritaires. Et Clac peut vous aider à trouver où acheter le carburant sélectionné ; il ne remplace pas la documentation du véhicule."
         }
       ],
       "cta": {
@@ -1188,7 +1188,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-04-01T18:00:00+02:00",
-        "title": "Vacances de printemps : le conseil Pompio",
+        "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Choisissez deux stations de repli avant le départ.",
         "deepLink": "pompio://articles/article-28"
       }
@@ -1322,7 +1322,7 @@
         },
         {
           "title": "Et le temps ?",
-          "body": "Le carburant n’est qu’une partie du coût. Dix minutes de plus pour 2 € peuvent être acceptables un samedi et pas un matin de semaine. Pompio affiche le prix et la distance côte à côte pour que vous décidiez selon votre situation."
+          "body": "Le carburant n’est qu’une partie du coût. Dix minutes de plus pour 2 € peuvent être acceptables un samedi et pas un matin de semaine. Et Clac affiche le prix et la distance côte à côte pour que vous décidiez selon votre situation."
         }
       ],
       "cta": {
@@ -1382,7 +1382,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-05-04T18:00:00+02:00",
-        "title": "Pont de l’Ascension : le conseil Pompio",
+        "title": "Pont de l’Ascension : le conseil Et Clac",
         "body": "Comparez les stations avant de partir.",
         "deepLink": "pompio://articles/article-31"
       }
@@ -1464,7 +1464,7 @@
         },
         {
           "title": "Un repère pour comparer",
-          "body": "Dans l’onglet Favoris, Pompio compare vos stations enregistrées pour un plein de 50 litres. C’est un repère commun pour juger l’écart, que vous fassiez ensuite un plein ou un appoint."
+          "body": "Dans l’onglet Favoris, Et Clac compare vos stations enregistrées pour un plein de 50 litres. C’est un repère commun pour juger l’écart, que vous fassiez ensuite un plein ou un appoint."
         }
       ],
       "cta": {
@@ -1554,7 +1554,7 @@
         },
         {
           "title": "Lire la bonne mention",
-          "body": "Pompio distingue une « rupture temporaire » d’une « rupture définitive » lorsque la station la déclare, et indique quand un carburant n’est pas proposé du tout."
+          "body": "Et Clac distingue une « rupture temporaire » d’une « rupture définitive » lorsque la station la déclare, et indique quand un carburant n’est pas proposé du tout."
         },
         {
           "title": "Que faire",
@@ -1619,7 +1619,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-06-03T18:00:00+02:00",
-        "title": "Avant les vacances : le conseil Pompio",
+        "title": "Avant les vacances : le conseil Et Clac",
         "body": "Gardez une marge de carburant pour le trajet.",
         "deepLink": "pompio://articles/article-36"
       }
@@ -1647,7 +1647,7 @@
       "sections": [
         {
           "title": "Deux moments différents",
-          "body": "Un prix est déclaré à un instant donné, puis affiché dans Pompio. Si la station le modifie ensuite, un décalage temporaire peut apparaître."
+          "body": "Un prix est déclaré à un instant donné, puis affiché dans Et Clac. Si la station le modifie ensuite, un décalage temporaire peut apparaître."
         },
         {
           "title": "Pourquoi l’horodatage est essentiel",
@@ -1761,7 +1761,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-06-24T18:00:00+02:00",
-        "title": "Grand départ : le conseil Pompio",
+        "title": "Grand départ : le conseil Et Clac",
         "body": "Repérez des stations avant de rejoindre l’autoroute.",
         "deepLink": "pompio://articles/article-39"
       }
@@ -1914,7 +1914,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-07-15T18:00:00+02:00",
-        "title": "En terrain inconnu : le conseil Pompio",
+        "title": "En terrain inconnu : le conseil Et Clac",
         "body": "Vérifiez prix, accès et disponibilité avant le plein.",
         "deepLink": "pompio://articles/article-42"
       }
@@ -2010,7 +2010,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-07-29T18:00:00+02:00",
-        "title": "Fortes chaleurs : le conseil Pompio",
+        "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Préparez des pauses et une marge de carburant.",
         "deepLink": "pompio://articles/article-44"
       }
@@ -2043,7 +2043,7 @@
         },
         {
           "title": "Chercher dans un rayon raisonnable",
-          "body": "Pompio commence à 5 km, puis élargit à 15 et 30 km si peu de stations sont trouvées. Regardez le prix, la date et la distance : une station à 8 km sur votre route peut économiser plusieurs euros."
+          "body": "Et Clac commence à 5 km, puis élargit à 15 et 30 km si peu de stations sont trouvées. Regardez le prix, la date et la distance : une station à 8 km sur votre route peut économiser plusieurs euros."
         },
         {
           "title": "Autonomie d’abord",
@@ -2094,7 +2094,7 @@
         },
         {
           "title": "Adaptez à l’autonomie",
-          "body": "Plus votre marge diminue, plus la sécurité d’une station accessible compte. Le tri « Distance » de Pompio affiche d’abord les stations les plus proches, parmi celles qui n’ont pas signalé de rupture."
+          "body": "Plus votre marge diminue, plus la sécurité d’une station accessible compte. Le tri « Distance » d’Et Clac affiche d’abord les stations les plus proches, parmi celles qui n’ont pas signalé de rupture."
         }
       ],
       "cta": {
@@ -2155,7 +2155,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-08-19T18:00:00+02:00",
-        "title": "Retour de vacances : le conseil Pompio",
+        "title": "Retour de vacances : le conseil Et Clac",
         "body": "Un appoint bien placé peut suffire pour rentrer.",
         "deepLink": "pompio://articles/article-47"
       }
@@ -2252,7 +2252,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-09-02T18:00:00+02:00",
-        "title": "Rentrée : le conseil Pompio",
+        "title": "Rentrée : le conseil Et Clac",
         "body": "Comparez les stations de vos trajets habituels.",
         "deepLink": "pompio://articles/article-49"
       }
@@ -2327,11 +2327,11 @@
       "sections": [
         {
           "title": "La distance seule est imparfaite",
-          "body": "Pompio affiche la distance à vol d’oiseau. Une station située à 3 km peut demander dix minutes et plusieurs intersections, tandis qu’une station à 5 km se trouve directement sur votre axe : « Y aller » ouvre l’itinéraire dans votre application GPS."
+          "body": "Et Clac affiche la distance à vol d’oiseau. Une station située à 3 km peut demander dix minutes et plusieurs intersections, tandis qu’une station à 5 km se trouve directement sur votre axe : « Y aller » ouvre l’itinéraire dans votre application GPS."
         },
         {
           "title": "Commencez par un petit rayon",
-          "body": "Pompio cherche d’abord dans un rayon de 5 km, puis élargit à 15 et 30 km s’il trouve trop peu de stations. Vous commencez ainsi par les options les plus proches, sans être submergé."
+          "body": "Et Clac cherche d’abord dans un rayon de 5 km, puis élargit à 15 et 30 km s’il trouve trop peu de stations. Vous commencez ainsi par les options les plus proches, sans être submergé."
         },
         {
           "title": "Adaptez au contexte",
@@ -2380,7 +2380,7 @@
           "body": "Il est tentant de penser qu’une marque, une grande surface ou une station d’autoroute est toujours plus ou moins chère. En pratique, le classement peut changer selon la commune, le carburant et le moment. Le bon réflexe consiste donc à comparer les prix disponibles autour de votre position plutôt qu’à appliquer une règle générale."
         },
         {
-          "title": "Le bon usage de Pompio",
+          "title": "Le bon usage d’Et Clac",
           "body": "Regardez d’abord les stations réellement accessibles qui proposent votre carburant. Comparez ensuite le prix, la distance et la date de mise à jour du prix. Quelques centimes d’écart peuvent compter sur un plein important, beaucoup moins si le détour est long."
         }
       ],
@@ -2433,7 +2433,7 @@
         },
         {
           "title": "La bonne question",
-          "body": "Ne demandez pas seulement « quelle station affiche le prix le plus bas ? ». Demandez plutôt « quelle station offre le meilleur compromis pour ce plein, maintenant ? ». Pompio peut présenter côte à côte prix, distance et disponibilité pour rendre cet arbitrage rapide."
+          "body": "Ne demandez pas seulement « quelle station affiche le prix le plus bas ? ». Demandez plutôt « quelle station offre le meilleur compromis pour ce plein, maintenant ? ». Et Clac peut présenter côte à côte prix, distance et disponibilité pour rendre cet arbitrage rapide."
         }
       ],
       "cta": {
@@ -2476,7 +2476,7 @@
       "sections": [
         {
           "title": "Pourquoi l’heure compte",
-          "body": "Les prix affichés dans Pompio proviennent du site officiel prix-carburants.gouv.fr, sur lequel les stations déclarent leurs tarifs. Les stations y déclarent leurs prix ; entre deux déclarations, un tarif peut toutefois avoir changé. La date et l’heure affichées vous disent donc de quand date le prix."
+          "body": "Les prix affichés dans Et Clac proviennent du site officiel prix-carburants.gouv.fr, sur lequel les stations déclarent leurs tarifs. Les stations y déclarent leurs prix ; entre deux déclarations, un tarif peut toutefois avoir changé. La date et l’heure affichées vous disent donc de quand date le prix."
         },
         {
           "title": "Comment l’interpréter",
@@ -2484,7 +2484,7 @@
         },
         {
           "title": "Ne confondez pas précision et garantie",
-          "body": "Pompio affiche l’information déclarée, mais ne vérifie pas le panneau de la station. Pour un déplacement important, regardez ensemble le prix, sa date et la disponibilité plutôt qu’un seul chiffre."
+          "body": "Et Clac affiche l’information déclarée, mais ne vérifie pas le panneau de la station. Pour un déplacement important, regardez ensemble le prix, sa date et la disponibilité plutôt qu’un seul chiffre."
         }
       ],
       "cta": {
@@ -2548,7 +2548,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-10-21T18:00:00+02:00",
-        "title": "Toussaint : le conseil Pompio",
+        "title": "Toussaint : le conseil Et Clac",
         "body": "Gardez deux options de plein avant le départ.",
         "deepLink": "pompio://articles/article-02"
       }
@@ -2671,7 +2671,7 @@
       "sections": [
         {
           "title": "Le classement est une photographie",
-          "body": "Quand Pompio affiche les prix disponibles, il montre une situation à un moment donné. Dès qu’une station met à jour son tarif, l’ordre peut changer."
+          "body": "Quand Et Clac affiche les prix disponibles, il montre une situation à un moment donné. Dès qu’une station met à jour son tarif, l’ordre peut changer."
         },
         {
           "title": "Votre carburant compte",
@@ -2699,8 +2699,8 @@
       "slug": "comment-pompio-sait-quun-carburant-est-disponible",
       "publishAt": "2027-11-08",
       "category": "Données",
-      "title": "Comment Pompio sait qu’un carburant est disponible ?",
-      "lead": "Pompio n’observe pas les pompes. L’application reprend les informations que les stations déclarent sur le site officiel prix-carburants.gouv.fr, avec leur date.",
+      "title": "Comment Et Clac sait qu’un carburant est disponible ?",
+      "lead": "Et Clac n’observe pas les pompes. L’application reprend les informations que les stations déclarent sur le site officiel prix-carburants.gouv.fr, avec leur date.",
       "summary": [
         "Une station peut distribuer plusieurs carburants avec des états différents.",
         "Disponibilité et ouverture sont deux notions distinctes.",
@@ -2718,7 +2718,7 @@
       "sections": [
         {
           "title": "Une information déclarée",
-          "body": "Les stations déclarent les carburants qu’elles distribuent, leurs prix et leurs ruptures, temporaires ou définitives. Pompio présente ces informations de façon lisible, sans prétendre vérifier chaque pompe."
+          "body": "Les stations déclarent les carburants qu’elles distribuent, leurs prix et leurs ruptures, temporaires ou définitives. Et Clac présente ces informations de façon lisible, sans prétendre vérifier chaque pompe."
         },
         {
           "title": "Pourquoi une différence peut apparaître",
@@ -2726,7 +2726,7 @@
         },
         {
           "title": "La transparence compte",
-          "body": "C’est pourquoi Pompio indique toujours la date de mise à jour du prix et n’affiche jamais « disponible » comme une garantie. L’application vous informe, sans masquer l’incertitude."
+          "body": "C’est pourquoi Et Clac indique toujours la date de mise à jour du prix et n’affiche jamais « disponible » comme une garantie. L’application vous informe, sans masquer l’incertitude."
         }
       ],
       "cta": {
@@ -2771,8 +2771,8 @@
           "body": "Pour une station située à 500 mètres, un tarif un peu ancien peut rester acceptable à vérifier sur place. Pour un détour de plusieurs kilomètres, mieux vaut accorder davantage de poids à une donnée récente."
         },
         {
-          "title": "Pompio affiche toujours la date",
-          "body": "Pompio ne cache jamais la date d’un prix pour le rendre plus rassurant. Vous avez les deux informations et vous décidez."
+          "title": "Et Clac affiche toujours la date",
+          "body": "Et Clac ne cache jamais la date d’un prix pour le rendre plus rassurant. Vous avez les deux informations et vous décidez."
         }
       ],
       "cta": {
@@ -2818,7 +2818,7 @@
         },
         {
           "title": "Les services ne suivent pas toujours la pompe",
-          "body": "Gonflage, lavage ou boutique peuvent être indisponibles alors que vous pouvez acheter du carburant. Dans Pompio, la fiche station présente séparément les horaires et les services déclarés."
+          "body": "Gonflage, lavage ou boutique peuvent être indisponibles alors que vous pouvez acheter du carburant. Dans Et Clac, la fiche station présente séparément les horaires et les services déclarés."
         }
       ],
       "cta": {
@@ -2832,7 +2832,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-11-25T18:00:00+01:00",
-        "title": "Nuits plus longues : le conseil Pompio",
+        "title": "Nuits plus longues : le conseil Et Clac",
         "body": "Vérifiez l’accès à la pompe avant de vous déplacer.",
         "deepLink": "pompio://articles/article-25"
       }
@@ -2846,7 +2846,7 @@
       "lead": "Deux ou trois stations choisies sur vos vrais trajets suffisent pour comparer vite, sans refaire une recherche complète à chaque plein.",
       "summary": [
         "Choisissez deux ou trois stations sur vos trajets habituels.",
-        "Enregistrez-les en favoris dans Pompio.",
+        "Enregistrez-les en favoris dans Et Clac.",
         "Revoyez-les avant un gros plein, pas à chaque passage."
       ],
       "readTimeMinutes": 3,
@@ -2865,7 +2865,7 @@
         },
         {
           "title": "Retrouvez-les dans Favoris",
-          "body": "L’onglet Favoris de Pompio affiche le prix du carburant choisi pour chaque station enregistrée, avec sa date. Quand les prix sont récents, il indique aussi l’écart sur un plein de 50 litres entre la moins chère et les autres, trajet non compris."
+          "body": "L’onglet Favoris d’Et Clac affiche le prix du carburant choisi pour chaque station enregistrée, avec sa date. Quand les prix sont récents, il indique aussi l’écart sur un plein de 50 litres entre la moins chère et les autres, trajet non compris."
         },
         {
           "title": "Revoyez-les à bon escient",
@@ -2916,7 +2916,7 @@
         },
         {
           "title": "Quand rester sur l’axe",
-          "body": "Si votre autonomie devient faible, si la circulation locale est dense ou si le gain est minime, la station directement accessible peut être le choix le plus raisonnable. Pompio vous montre l’arbitrage, sans vous imposer de station."
+          "body": "Si votre autonomie devient faible, si la circulation locale est dense ou si le gain est minime, la station directement accessible peut être le choix le plus raisonnable. Et Clac vous montre l’arbitrage, sans vous imposer de station."
         }
       ],
       "cta": {
@@ -2941,7 +2941,7 @@
       "lead": "Un départ de fin d’année est plus agréable lorsque le carburant n’est pas une préoccupation de dernière minute. Cinq contrôles rapides suffisent.",
       "summary": [
         "Niveau de carburant.",
-        "Carburant enregistré dans Pompio.",
+        "Carburant enregistré dans Et Clac.",
         "Deux stations alternatives.",
         "État général du véhicule.",
         "Marge supplémentaire pour les imprévus."
@@ -2988,7 +2988,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2027-12-16T18:00:00+01:00",
-        "title": "Noël sur la route : le conseil Pompio",
+        "title": "Noël sur la route : le conseil Et Clac",
         "body": "Cinq vérifications avant de partir.",
         "deepLink": "pompio://articles/article-11"
       }
@@ -2997,8 +2997,8 @@
       "id": "article-52",
       "slug": "un-an-de-bons-reflexes-la-methode-pompio-pour-choisir-ou-faire-le-plein",
       "publishAt": "2027-12-20",
-      "category": "Pompio",
-      "title": "Un an de bons réflexes : la méthode Pompio pour choisir où faire le plein",
+      "category": "Et Clac",
+      "title": "Un an de bons réflexes : la méthod’Et Clac pour choisir où faire le plein",
       "lead": "Après un an de conseils, la méthode tient en quatre questions simples : est-ce le bon carburant, est-il disponible, le prix est-il suffisamment récent et le détour vaut-il l’économie ?",
       "summary": [
         "1. Le bon carburant.",
@@ -3030,7 +3030,7 @@
         },
         {
           "title": "Gardez le dernier mot",
-          "body": "Pompio n’a pas à choisir à votre place. Une station plus chère mais sur votre route peut être parfaite aujourd’hui ; une autre plus éloignée mais nettement moins chère peut convenir demain. Le contexte fait la décision."
+          "body": "Et Clac n’a pas à choisir à votre place. Une station plus chère mais sur votre route peut être parfaite aujourd’hui ; une autre plus éloignée mais nettement moins chère peut convenir demain. Le contexte fait la décision."
         }
       ],
       "cta": {
@@ -3314,7 +3314,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-02-03T18:00:00+01:00",
-        "title": "Vacances d’hiver : le conseil Pompio",
+        "title": "Vacances d’hiver : le conseil Et Clac",
         "body": "Repérez une station de repli avant le col.",
         "deepLink": "pompio://articles/article-58"
       }
@@ -3344,8 +3344,8 @@
           "body": "Sur la trappe de la voiture prêtée figure souvent le carburant autorisé (gazole, essence, E10). En cas de doute, le manuel tranche. Une voiture diesel et une voiture essence ont des pistolets différents, mais l’erreur reste possible, surtout dans l’urgence."
         },
         {
-          "title": "Régler Pompio sur ce véhicule",
-          "body": "Avant de comparer les prix, choisissez dans Pompio le carburant de la voiture empruntée : les stations qui ne le proposent pas disparaissent des résultats, et vous évitez de comparer des prix qui ne vous concernent pas."
+          "title": "Régler Et Clac sur ce véhicule",
+          "body": "Avant de comparer les prix, choisissez dans Et Clac le carburant de la voiture empruntée : les stations qui ne le proposent pas disparaissent des résultats, et vous évitez de comparer des prix qui ne vous concernent pas."
         },
         {
           "title": "Si l’erreur est faite",
@@ -3660,7 +3660,7 @@
         },
         {
           "title": "Prix et disponibilité sont distincts",
-          "body": "Une station peut avoir un prix sans signaler son état de disponibilité, ou l’inverse. Pompio affiche ce qui est déclaré et écrit « Prix non renseigné » plutôt que d’inventer une valeur."
+          "body": "Une station peut avoir un prix sans signaler son état de disponibilité, ou l’inverse. Et Clac affiche ce qui est déclaré et écrit « Prix non renseigné » plutôt que d’inventer une valeur."
         },
         {
           "title": "Confirmer avant de vous engager",
@@ -3723,7 +3723,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-04-06T18:00:00+02:00",
-        "title": "Vacances de printemps : le conseil Pompio",
+        "title": "Vacances de printemps : le conseil Et Clac",
         "body": "Préparez le plein de l’aller et du retour.",
         "deepLink": "pompio://articles/article-66"
       }
@@ -3840,7 +3840,7 @@
       "sections": [
         {
           "title": "La boutique n’est pas la pompe",
-          "body": "Les jours fériés, la boutique ferme souvent alors que la pompe reste utilisable avec un automate de paiement par carte. Dans la fiche d’une station, Pompio distingue les horaires de la boutique de l’accès à la pompe quand l’information est déclarée."
+          "body": "Les jours fériés, la boutique ferme souvent alors que la pompe reste utilisable avec un automate de paiement par carte. Dans la fiche d’une station, Et Clac distingue les horaires de la boutique de l’accès à la pompe quand l’information est déclarée."
         },
         {
           "title": "Prévoir une alternative",
@@ -3862,7 +3862,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-04-27T18:00:00+02:00",
-        "title": "Ponts du printemps : le conseil Pompio",
+        "title": "Ponts du printemps : le conseil Et Clac",
         "body": "Vérifiez les horaires et accès avant de partir.",
         "deepLink": "pompio://articles/article-69"
       }
@@ -4028,7 +4028,7 @@
         },
         {
           "title": "Élargir avec méthode",
-          "body": "Regardez d’abord les stations d’autres enseignes dans le même rayon, puis élargissez par étapes (5, 15 puis 30 km avec Pompio), en tenant compte de votre autonomie et des routes accessibles. Vérifiez aussi la date de chaque information."
+          "body": "Regardez d’abord les stations d’autres enseignes dans le même rayon, puis élargissez par étapes (5, 15 puis 30 km avec Et Clac), en tenant compte de votre autonomie et des routes accessibles. Vérifiez aussi la date de chaque information."
         },
         {
           "title": "Pas de stock inutile",
@@ -4091,7 +4091,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-06-01T18:00:00+02:00",
-        "title": "Départ avec une remorque : le conseil Pompio",
+        "title": "Départ avec une remorque : le conseil Et Clac",
         "body": "Anticipez la consommation et les accès.",
         "deepLink": "pompio://articles/article-74"
       }
@@ -4171,7 +4171,7 @@
         },
         {
           "title": "Pendant le plein",
-          "body": "Si les consignes de la station interdisent de consulter l’écran, attendez d’avoir terminé. Pompio sert à préparer l’arrêt, pas à occuper l’attente à côté d’un pistolet."
+          "body": "Si les consignes de la station interdisent de consulter l’écran, attendez d’avoir terminé. Et Clac sert à préparer l’arrêt, pas à occuper l’attente à côté d’un pistolet."
         }
       ],
       "cta": {
@@ -4275,7 +4275,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-06-29T18:00:00+02:00",
-        "title": "Grand départ : le conseil Pompio",
+        "title": "Grand départ : le conseil Et Clac",
         "body": "Choisissez un plein et un plan B avant la route.",
         "deepLink": "pompio://articles/article-78"
       }
@@ -4369,7 +4369,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-07-13T18:00:00+02:00",
-        "title": "Trafic estival : le conseil Pompio",
+        "title": "Trafic estival : le conseil Et Clac",
         "body": "Gardez une marge avant les zones chargées.",
         "deepLink": "pompio://articles/article-80"
       }
@@ -4508,7 +4508,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-08-03T18:00:00+02:00",
-        "title": "Fortes chaleurs : le conseil Pompio",
+        "title": "Fortes chaleurs : le conseil Et Clac",
         "body": "Prévoyez des pauses, de l’eau et du carburant.",
         "deepLink": "pompio://articles/article-83"
       }
@@ -4535,7 +4535,7 @@
       "sections": [
         {
           "title": "Le trajet réel",
-          "body": "Une station peut être de l’autre côté d’une route à deux sens séparés, sans demi-tour possible avant plusieurs kilomètres. Pompio affiche la distance à vol d’oiseau : vérifiez le sens de circulation et l’accès légal avant de vous décider."
+          "body": "Une station peut être de l’autre côté d’une route à deux sens séparés, sans demi-tour possible avant plusieurs kilomètres. Et Clac affiche la distance à vol d’oiseau : vérifiez le sens de circulation et l’accès légal avant de vous décider."
         },
         {
           "title": "Comptez le retour",
@@ -4602,7 +4602,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-08-17T18:00:00+02:00",
-        "title": "Retour de vacances : le conseil Pompio",
+        "title": "Retour de vacances : le conseil Et Clac",
         "body": "Pensez aux trajets du lendemain avant le dernier plein.",
         "deepLink": "pompio://articles/article-85"
       }
@@ -4678,7 +4678,7 @@
         },
         {
           "title": "Comparer ponctuellement",
-          "body": "Comparez ces deux stations avant un plein important : prix, date du prix, accès. Pompio garde vos stations favorites à portée de main et indique l’écart quand les prix sont récents."
+          "body": "Comparez ces deux stations avant un plein important : prix, date du prix, accès. Et Clac garde vos stations favorites à portée de main et indique l’écart quand les prix sont récents."
         },
         {
           "title": "Un plan B",
@@ -4696,7 +4696,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-08-31T18:00:00+02:00",
-        "title": "Rentrée : le conseil Pompio",
+        "title": "Rentrée : le conseil Et Clac",
         "body": "Identifiez deux stations sur vos vrais trajets.",
         "deepLink": "pompio://articles/article-87"
       }
@@ -4858,7 +4858,7 @@
       "sections": [
         {
           "title": "La route réelle",
-          "body": "À la campagne, une station peut sembler proche à vol d’oiseau mais exiger de longs détours : cours d’eau, routes interdites, accès à sens unique. Pompio affiche la distance à vol d’oiseau ; consultez l’itinéraire avec « Y aller »."
+          "body": "À la campagne, une station peut sembler proche à vol d’oiseau mais exiger de longs détours : cours d’eau, routes interdites, accès à sens unique. Et Clac affiche la distance à vol d’oiseau ; consultez l’itinéraire avec « Y aller »."
         },
         {
           "title": "Un repli sur un axe principal",
@@ -5015,7 +5015,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-10-19T18:00:00+02:00",
-        "title": "Toussaint : le conseil Pompio",
+        "title": "Toussaint : le conseil Et Clac",
         "body": "Préparez vos arrêts sur le trajet de retour.",
         "deepLink": "pompio://articles/article-93"
       }
@@ -5064,7 +5064,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-10-26T18:00:00+02:00",
-        "title": "Premiers gels : le conseil Pompio",
+        "title": "Premiers gels : le conseil Et Clac",
         "body": "Vérifiez pneus, visibilité et réserve.",
         "deepLink": "pompio://articles/article-95"
       }
@@ -5144,7 +5144,7 @@
         },
         {
           "title": "Chercher ailleurs",
-          "body": "Consultez Pompio pour repérer une autre station qui annonce votre carburant, en gardant en tête que l’état affiché ne garantit pas la disponibilité sur place."
+          "body": "Consultez Et Clac pour repérer une autre station qui annonce votre carburant, en gardant en tête que l’état affiché ne garantit pas la disponibilité sur place."
         }
       ],
       "cta": {
@@ -5271,7 +5271,7 @@
       "sections": [
         {
           "title": "Une absence ne prouve rien",
-          "body": "Quand une station ne renseigne pas ses horaires, elle peut être ouverte, fermée ou accessible seulement par automate. Pompio écrit « Horaires non renseignés » plutôt que de deviner."
+          "body": "Quand une station ne renseigne pas ses horaires, elle peut être ouverte, fermée ou accessible seulement par automate. Et Clac écrit « Horaires non renseignés » plutôt que de deviner."
         },
         {
           "title": "Confirmer si le déplacement est indispensable",
@@ -5383,7 +5383,7 @@
       "localNotification": {
         "enabled": true,
         "schedule": "2028-12-14T18:00:00+01:00",
-        "title": "Noël sur la route : le conseil Pompio",
+        "title": "Noël sur la route : le conseil Et Clac",
         "body": "Vérifiez les horaires des stations avant le départ.",
         "deepLink": "pompio://articles/article-100"
       }

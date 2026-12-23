@@ -1,4 +1,4 @@
-/* Pompio — formulaire de partenariat.
+/* Et Clac — formulaire de partenariat.
    Prépare un e-mail (lien mailto:) : rien n'est envoyé depuis ce site, aucune
    requête réseau, aucun cookie, aucun stockage. La saisie reste en mémoire
    dans la page et disparaît à sa fermeture. */
@@ -38,7 +38,7 @@
   function body(r) {
     var lines = [
       "Bonjour,", "",
-      "Je vous écris au sujet d’un partenariat avec Pompio.", "",
+      "Je vous écris au sujet d’un partenariat avec Et Clac.", "",
       "Organisation : " + r.organisation,
       "Contact : " + r.name,
       "E-mail : " + r.email
@@ -50,7 +50,7 @@
     // Les zones de texte rendent « \n » : tous les sauts de ligne passent en CRLF.
     return lines.join("\n").replace(/\r?\n/g, "\r\n");
   }
-  function subject(r) { return "[Pompio-web] Partenariat · " + r.organisation; }
+  function subject(r) { return "[Et Clac] Partenariat · " + r.organisation; }
   function fullMessage(r) {
     return "À : " + TO + "\r\nObjet : " + subject(r) + "\r\n\r\n" + body(r);
   }

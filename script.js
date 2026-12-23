@@ -1,4 +1,4 @@
-/* Pompio — petites animations. Aucun cookie, aucune requête externe.
+/* Et Clac — petites animations. Aucun cookie, aucune requête externe.
    Tout reste lisible sans JavaScript ; le mouvement est coupé si le
    système demande de réduire les animations. */
 (function () {
