@@ -11,7 +11,7 @@
   "notificationCount": 24,
   "architecture": {
     "mode": "offline-first",
-    "requiresPompioBackend": false,
+    "requiresOwnBackend": false,
     "requiresCms": false,
     "remoteEditorialFetch": false,
     "remoteImageFetch": false,
@@ -142,16 +142,8 @@
     "level2": {
       "type": "shared-bundled-webp",
       "catalog": {
-        "P01": {
-          "file": "assets/editorial/photography/road-general.webp",
-          "sharedFromThermalBundle": true
-        },
         "P02": {
           "file": "assets/editorial/photography/motorway.webp",
-          "sharedFromThermalBundle": true
-        },
-        "P03": {
-          "file": "assets/editorial/photography/dashboard.webp",
           "sharedFromThermalBundle": true
         },
         "P05": {
@@ -162,9 +154,49 @@
           "file": "assets/editorial/photography/holiday-roadtrip.webp",
           "sharedFromThermalBundle": true
         },
-        "P08": {
-          "file": "assets/editorial/photography/night-station.webp",
+        "P07": {
+          "file": "assets/editorial/photography/tyre-detail.webp",
           "sharedFromThermalBundle": true
+        },
+        "P11": {
+          "file": "assets/editorial/photography/budget.webp",
+          "sharedFromThermalBundle": true
+        },
+        "P12": {
+          "file": "assets/editorial/photography/savings.webp",
+          "sharedFromThermalBundle": true
+        },
+        "P13": {
+          "file": "assets/editorial/photography/traffic.webp",
+          "sharedFromThermalBundle": true
+        },
+        "P14": {
+          "file": "assets/editorial/photography/summer-road.webp",
+          "sharedFromThermalBundle": true
+        },
+        "P15": {
+          "file": "assets/editorial/photography/ev-station.webp",
+          "name": "Station de recharge rapide, sans enseigne"
+        },
+        "P16": {
+          "file": "assets/editorial/photography/ev-plug.webp",
+          "name": "Prise de recharge branchée sur la voiture"
+        },
+        "P17": {
+          "file": "assets/editorial/photography/ev-connector.webp",
+          "name": "Connecteur de borne rapide"
+        },
+        "P18": {
+          "file": "assets/editorial/photography/ev-home.webp",
+          "name": "Recharge à domicile"
+        },
+        "P19": {
+          "file": "assets/editorial/photography/ev-road.webp",
+          "name": "Voiture électrique sur la route"
+        },
+        "P20": {
+          "file": "assets/editorial/photography/ev-dashboard.webp",
+          "name": "Tableau de bord d’une voiture électrique"
         }
       }
     },
@@ -295,7 +327,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV03"
+        "masterSvg": "EVV03",
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
@@ -345,7 +378,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": null
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -394,7 +427,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": null
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -442,7 +475,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV10",
-        "photoMaster": null
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -544,7 +577,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV07",
-        "photoMaster": "P05"
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -653,7 +686,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P05"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -702,7 +735,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV07",
-        "photoMaster": "P05"
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -751,7 +784,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": null
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -799,7 +832,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV03",
-        "photoMaster": null
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
@@ -852,7 +885,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV04",
-        "photoMaster": "P03"
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evChargingCurve"
@@ -907,7 +940,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV02",
-        "photoMaster": null
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -958,7 +991,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV07",
-        "photoMaster": "P01"
+        "photoMaster": "P13"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -1006,7 +1039,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P06"
+        "photoMaster": "P02"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -1064,7 +1097,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": "P02"
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -1113,7 +1146,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV01",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -1168,7 +1201,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV08",
-        "photoMaster": "P02"
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -1220,7 +1253,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV01",
-        "photoMaster": "P02"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -1281,7 +1314,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": "P03"
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -1329,7 +1362,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV10",
-        "photoMaster": null
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -1377,7 +1410,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV11",
-        "photoMaster": "P08"
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -1426,7 +1459,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV04",
-        "photoMaster": null
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evChargingCurve"
@@ -1477,7 +1510,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": "P03"
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -1533,7 +1566,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV10",
-        "photoMaster": null
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -1586,7 +1619,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": "P01"
+        "photoMaster": "P14"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -1635,7 +1668,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P02"
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -1693,7 +1726,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P06"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -1794,7 +1827,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV12",
-        "photoMaster": "P01"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evSearchRadius"
@@ -1900,7 +1933,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV05",
-        "photoMaster": "P01"
+        "photoMaster": "P14"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -1958,7 +1991,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV02",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -2009,7 +2042,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV12",
-        "photoMaster": "P01"
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evSearchRadius"
@@ -2058,7 +2091,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P02"
+        "photoMaster": "P06"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -2116,7 +2149,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV02",
-        "photoMaster": "P01"
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -2168,7 +2201,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV10",
-        "photoMaster": "P01"
+        "photoMaster": "P02"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -2226,7 +2259,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV01",
-        "photoMaster": "P01"
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -2278,7 +2311,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV12",
-        "photoMaster": "P01"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evSearchRadius"
@@ -2331,7 +2364,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV01",
-        "photoMaster": "P01"
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -2382,7 +2415,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV02",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -2437,7 +2470,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV02",
-        "photoMaster": null
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -2489,7 +2522,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P06"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -2547,7 +2580,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV06",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAvailabilityAlternatives"
@@ -2596,7 +2629,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV06",
-        "photoMaster": "P08"
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evAvailabilityAlternatives"
@@ -2648,7 +2681,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV04",
-        "photoMaster": null
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evChargingCurve"
@@ -2703,14 +2736,14 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV03",
-        "photoMaster": null
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
       ],
       "sections": [
         {
-          "title": "Ce que Et Clac compare",
+          "title": "Ce qu’Et Clac compare",
           "body": "Les prises déclarées par la borne dans la base nationale et celles de votre voiture, que vous indiquez dans Réglages → Mon véhicule : Type 2, Combo CCS ou CHAdeMO."
         },
         {
@@ -2727,7 +2760,7 @@
         "action": "open_ev_charger_search"
       },
       "tags": [
-        "pompio",
+        "et-clac",
         "électrique"
       ],
       "localNotification": {
@@ -2751,7 +2784,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV06",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAvailabilityAlternatives"
@@ -2800,7 +2833,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV11",
-        "photoMaster": "P08"
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -2858,7 +2891,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV01",
-        "photoMaster": "P01"
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -2910,7 +2943,7 @@
       "phevRelevance": "medium",
       "visual": {
         "masterSvg": "EVV04",
-        "photoMaster": null
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evEstimatedChargeTime"
@@ -2958,7 +2991,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P06"
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -3016,7 +3049,7 @@
       "phevRelevance": "high",
       "visual": {
         "masterSvg": "EVV09",
-        "photoMaster": "P01"
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -3062,7 +3095,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV21"
+        "masterSvg": "EVV21",
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -3109,7 +3143,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV10"
+        "masterSvg": "EVV10",
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -3156,7 +3191,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV07"
+        "masterSvg": "EVV07",
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -3203,7 +3239,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV20"
+        "masterSvg": "EVV20",
+        "photoMaster": "P07"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -3250,7 +3287,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV13"
+        "masterSvg": "EVV13",
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -3297,7 +3335,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -3353,7 +3392,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV14"
+        "masterSvg": "EVV14",
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
@@ -3400,7 +3440,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV07"
+        "masterSvg": "EVV07",
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -3447,7 +3488,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV02"
+        "masterSvg": "EVV02",
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -3497,7 +3539,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV22"
+        "masterSvg": "EVV22",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -3544,7 +3587,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV15"
+        "masterSvg": "EVV15",
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -3591,7 +3635,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV16"
+        "masterSvg": "EVV16",
+        "photoMaster": "P13"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -3638,7 +3683,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV20"
+        "masterSvg": "EVV20",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -3685,7 +3731,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV06"
+        "masterSvg": "EVV06",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAvailabilityAlternatives"
@@ -3732,7 +3779,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P02"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -3788,7 +3836,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV15"
+        "masterSvg": "EVV15",
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -3835,7 +3884,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV17"
+        "masterSvg": "EVV17",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -3882,7 +3932,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV18"
+        "masterSvg": "EVV18",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -3938,7 +3989,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV14"
+        "masterSvg": "EVV14",
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
@@ -3988,7 +4040,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV15"
+        "masterSvg": "EVV15",
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4035,7 +4088,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV05"
+        "masterSvg": "EVV05",
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -4082,7 +4136,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV06"
+        "masterSvg": "EVV06",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAvailabilityAlternatives"
@@ -4129,7 +4184,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -4184,7 +4240,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV10"
+        "masterSvg": "EVV10",
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4231,7 +4288,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV11"
+        "masterSvg": "EVV11",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -4278,7 +4336,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV19"
+        "masterSvg": "EVV19",
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -4325,7 +4384,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P02"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -4381,7 +4441,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV08"
+        "masterSvg": "EVV08",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evMotorwayVsExit"
@@ -4428,7 +4489,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P13"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -4483,7 +4545,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV13"
+        "masterSvg": "EVV13",
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evSearchRadius"
@@ -4530,7 +4593,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV21"
+        "masterSvg": "EVV21",
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4577,7 +4641,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV19"
+        "masterSvg": "EVV19",
+        "photoMaster": "P14"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -4632,7 +4697,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV18"
+        "masterSvg": "EVV18",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -4679,7 +4745,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV09"
+        "masterSvg": "EVV09",
+        "photoMaster": "P06"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -4735,7 +4802,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV21"
+        "masterSvg": "EVV21",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4782,7 +4850,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV01"
+        "masterSvg": "EVV01",
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evFastestVsClosest"
@@ -4841,7 +4910,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV20"
+        "masterSvg": "EVV20",
+        "photoMaster": "P07"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -4888,7 +4958,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV10"
+        "masterSvg": "EVV10",
+        "photoMaster": "P16"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4935,7 +5006,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV15"
+        "masterSvg": "EVV15",
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -4982,7 +5054,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV12"
+        "masterSvg": "EVV12",
+        "photoMaster": "P02"
       },
       "dynamicBlocks": [
         "evSearchRadius"
@@ -5029,7 +5102,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV17"
+        "masterSvg": "EVV17",
+        "photoMaster": "P13"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -5076,7 +5150,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV11"
+        "masterSvg": "EVV11",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -5123,7 +5198,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV22"
+        "masterSvg": "EVV22",
+        "photoMaster": "P19"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -5179,7 +5255,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV07"
+        "masterSvg": "EVV07",
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evColdBattery"
@@ -5235,7 +5312,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV21"
+        "masterSvg": "EVV21",
+        "photoMaster": "P12"
       },
       "dynamicBlocks": [
         "evChargingCost"
@@ -5282,7 +5360,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV14"
+        "masterSvg": "EVV14",
+        "photoMaster": "P17"
       },
       "dynamicBlocks": [
         "evConnectorCompatibility"
@@ -5329,7 +5408,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV17"
+        "masterSvg": "EVV17",
+        "photoMaster": "P20"
       },
       "dynamicBlocks": [
         "evEnergyUse"
@@ -5376,7 +5456,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV13"
+        "masterSvg": "EVV13",
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evPowerCompatibility"
@@ -5426,7 +5507,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV11"
+        "masterSvg": "EVV11",
+        "photoMaster": "P15"
       },
       "dynamicBlocks": [
         "evAccessRestrictions"
@@ -5473,7 +5555,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV05"
+        "masterSvg": "EVV05",
+        "photoMaster": "P18"
       },
       "dynamicBlocks": [
         "evBatteryWindow"
@@ -5520,7 +5603,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV18"
+        "masterSvg": "EVV18",
+        "photoMaster": "P05"
       },
       "dynamicBlocks": [
         "evRoadtripPlan"
@@ -5576,7 +5660,8 @@
       ],
       "readTimeMinutes": 1,
       "visual": {
-        "masterSvg": "EVV21"
+        "masterSvg": "EVV21",
+        "photoMaster": "P11"
       },
       "dynamicBlocks": [
         "evChargingCost"

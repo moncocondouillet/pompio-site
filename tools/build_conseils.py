@@ -33,7 +33,7 @@ JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 # Pages fixes du plan du site : date de leur dernière modification.
-PAGES_FIXES = {"": "2026-12-23", "partenariats.html": "2026-12-23"}
+PAGES_FIXES = {"": "2026-12-24", "partenariats.html": "2026-12-24"}
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
