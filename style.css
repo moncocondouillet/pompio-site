@@ -104,9 +104,12 @@ p { text-wrap: pretty; }
   box-shadow: 0 1px 0 rgba(230, 238, 233, .08);
 }
 .top nav { display: flex; align-items: center; justify-content: space-between; gap: 12px 32px; padding-block: 18px; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 10px; color: var(--lime); text-decoration: none; font-weight: 700; font-size: 1.4rem; letter-spacing: -.03em; }
-.brand svg { width: 24px; height: 36px; transition: transform .5s var(--ease); }
-.brand:hover svg { transform: translateY(-2px) rotate(-6deg); }
+.brand { display: flex; align-items: center; gap: 10px; color: #f6f8f3; text-decoration: none; font-weight: 700; font-size: 1.4rem; letter-spacing: -.02em; }
+.brand svg.mark { width: 34px; height: 28px; flex: none; transition: transform .5s var(--ease); }
+.brand:hover svg.mark { transform: translateY(-2px) rotate(-4deg); }
+.brand .word { display: inline-flex; align-items: baseline; white-space: nowrap; }
+.brand .et { color: #c3cbc4; font-weight: 600; margin-right: .22em; }
+.brand svg.bang { width: .44em; height: .94em; margin-left: .06em; margin-bottom: -.06em; flex: none; }
 .top nav ul { display: flex; align-items: center; gap: 4px 28px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
 .top nav ul a { position: relative; display: inline-block; padding: 10px 0; color: #c9d4cd; text-decoration: none; font-weight: 500; font-size: .92rem; transition: color .2s; }
 .top nav ul a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 1px; background: var(--lime); transform: scaleX(0); transform-origin: right; transition: transform .35s var(--ease); }
@@ -309,7 +312,7 @@ h2 { margin: 0; font-size: clamp(2.3rem, 4.6vw, 4rem); line-height: 1.02; letter
 /* Appel final */
 .final .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding-block: clamp(80px, 10vw, 136px); }
 .final-l { display: flex; align-items: center; gap: clamp(20px, 3vw, 36px); flex: 1 1 520px; }
-.final-l svg { width: 64px; height: 96px; flex: none; }
+.final-l svg { width: 96px; height: 78px; flex: none; }
 .final h2 { font-size: clamp(2.1rem, 4.4vw, 3.75rem); letter-spacing: -.045em; }
 .play {
   display: inline-flex; align-items: center; gap: 12px; margin: 0;
@@ -550,7 +553,7 @@ footer ul a:hover { color: #fff; text-decoration: underline; }
 .perk p { margin: 10px 0 0; color: var(--ink-2); }
 .notif { width: 100%; max-width: 340px; display: grid; grid-template-columns: 40px 1fr; gap: 12px; padding: 16px 18px; border-radius: 22px; background: #f4f3ee; color: #13261f; box-shadow: 0 30px 50px -24px rgba(0, 0, 0, .65); transition: transform .7s var(--ease); }
 .notif .ic { width: 40px; height: 40px; border-radius: 12px; background: var(--night-2); display: grid; place-items: center; }
-.notif .ic svg { width: 14px; height: 21px; }
+.notif .ic svg { width: 22px; height: 18px; }
 .notif small { display: block; font: 11px/1.3 var(--mono); letter-spacing: .04em; color: #4a524d; }
 .notif b { display: block; margin-top: 3px; font-size: .98rem; font-weight: 600; }
 .notif .t { display: block; margin-top: 3px; font-size: .9rem; line-height: 1.4; color: #4a524d; }
@@ -746,7 +749,7 @@ footer ul a:hover { color: #fff; text-decoration: underline; }
 :root{--wrap:1330px}
 .top{background:#0d251e;border-bottom:1px solid #e8ffe717}
 .top nav{padding-block:15px;flex-wrap:nowrap}
-.top .brand{font:700 29px Bricolage,var(--sans);letter-spacing:-.04em}
+.top .brand{font:700 28px Bricolage,var(--sans);letter-spacing:-.02em}
 .top nav ul{gap:32px}
 .top nav ul a{font-size:.96rem;color:#deebe4}
 .top nav ul a.pro{border:1px solid #d9ef7390;border-radius:100px;color:var(--lime);padding:10px 19px;font-weight:600;display:inline-flex;align-items:center;gap:12px}
@@ -754,7 +757,7 @@ footer ul a:hover { color: #fff; text-decoration: underline; }
 .top nav ul a.pro:hover,.top nav ul a.pro[aria-current]{background:var(--lime);color:#11251c}
 .top nav ul .status{display:none}
 .top nav li:has(.status){display:none}
-.top .brand svg{height:34px;width:23px}
+.top .brand svg.mark{height:28px;width:35px}
 html{scroll-padding-top:90px}
 .hero{background:#0d251e;position:relative;isolation:isolate}
 .hero-grid{display:grid;grid-template-columns:46% 52%;gap:2%;padding-block:clamp(30px,3.8vw,60px);align-items:center}
@@ -821,7 +824,7 @@ body:has(.zoom[open]){overflow:hidden}
 .switcher{margin-top:5%}
 }
 @media(max-width:560px){
-.top .brand{font-size:22px;gap:6px}.top .brand svg{width:19px;height:29px}
+.top .brand{font-size:21px;gap:7px}.top .brand svg.mark{width:27px;height:22px}
 .top nav ul{gap:14px}.top nav ul a,.top nav ul a.pro{font-size:14px}.top nav ul a.pro{padding:10px 12px;gap:6px}.top nav{gap:6px}
 .hero-grid{padding-top:22px}.hero .lead{font-size:16px;line-height:1.42;max-width:365px}
 .hero h1 .kicker{font-size:10px}.hero .actions .btn{font-size:15px;min-height:48px}
@@ -829,7 +832,7 @@ body:has(.zoom[open]){overflow:hidden}
 .hero .soon{font-size:13px}
 }
 @media(max-width:374px){
-.top nav ul{gap:9px}.top nav ul a,.top nav ul a.pro{font-size:12px}.top nav ul a.pro{padding:11px 9px}.top nav ul a.pro svg{display:none}.top .brand{font-size:20px}.top .brand svg{width:16px}
+.top nav ul{gap:9px}.top nav ul a,.top nav ul a.pro{font-size:12px}.top nav ul a.pro{padding:11px 9px}.top nav ul a.pro svg{display:none}.top .brand{font-size:19px}.top .brand svg.mark{width:24px;height:19px}
 .hero .actions{gap:10px}.hero .actions .btn{padding-inline:14px;font-size:14px}.hero .soon{font-size:12px}.switcher button{padding-inline:12px}
 }
 @media(prefers-reduced-motion:reduce){.phone{transition:none}}
