@@ -33,7 +33,7 @@ JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 # Pages fixes du plan du site : date de leur dernière modification.
-PAGES_FIXES = {"": "2026-12-24", "partenariats.html": "2026-12-24"}
+PAGES_FIXES = {"": "2026-12-25", "partenariats.html": "2026-12-25"}
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
@@ -222,7 +222,7 @@ def bientot(rub: Rubrique, lien: bool = False) -> str:
           <div>
             <p class="tip-head">Rendez-vous lundi</p>
             <h3>Premier conseil {quand}.</h3>
-            <p>Puis un nouveau chaque lundi : comprendre les prix, préparer un départ, recharger au bon moment. Les mêmes conseils que dans l’application, lisibles ici.</p>{suite}
+            <p>Puis un nouveau conseil chaque lundi : comprendre les prix, préparer un départ, recharger au bon moment. Les mêmes conseils que dans l’application, lisibles ici.</p>{suite}
           </div>
         </div>"""
 
@@ -277,7 +277,7 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
           """
         if bref:
             marge = ' style="margin-top:40px"' if cote else ""
-            cote += f"""<p class="tip-head"{marge}>En bref, à la une</p>
+            cote += f"""<p class="tip-head"{marge}>À retenir, à la une</p>
           <ul class="brief">{bref}</ul>"""
         haut = f"""<div class="tips">
         {bloc_une(une, rub, "À la une · avant le départ" if notifie else "Le conseil de la semaine", eager=True)}
@@ -314,8 +314,8 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
       <section class="feat tips-app{'' if capture else ' solo'}" aria-labelledby="app-titre">
         {scene}<div class="reveal" style="--d:1">
           <p class="eyebrow">Dans l’application</p>
-          <h2 id="app-titre">Le conseil regarde autour de vous.</h2>
-          <p>Chaque conseil s’y complète de vos options de plein ou de recharge : les stations proches, leur prix et leur distance, calculés sur votre téléphone. Les rappels avant les départs ne sont envoyés que si vous les demandez.</p>
+          <h2 id="app-titre">Des conseils adaptés à ce qui vous entoure.</h2>
+          <p>Dans l’application, chaque article s’accompagne directement de vos options de plein ou de recharge : stations proches, prix et distances calculés sur votre téléphone. Les rappels avant les grands départs ne sont envoyés que si vous les activez.</p>
           <p class="soon-ink">Bientôt sur Google Play · Android 7 et plus</p>
         </div>
       </section>
@@ -365,7 +365,7 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         <div>
           <p class="eyebrow">Dans l’application Et Clac</p>
           <p class="art-app-t">{appel}</p>
-          <p class="art-app-s">Le conseil s’y complète des stations et des bornes autour de vous, avec leurs prix officiels et leur date.</p>
+          <p class="art-app-s">Retrouvez dans l’application les stations et bornes proches de vous, avec leurs prix officiels et leur date de mise à jour.</p>
         </div>
         <a class="btn" href="{prefixe or './'}">Découvrir Et Clac
           {FLECHE}

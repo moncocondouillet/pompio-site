@@ -122,7 +122,7 @@
     submitButton.setAttribute("aria-disabled", "true");
     window.location.href = mailto(request());
     handedOver = true;
-    say("Votre messagerie devrait s’ouvrir avec le message. Relisez-le puis envoyez-le vous-même : ce site ne peut pas savoir s’il a été envoyé. Si rien ne s’ouvre, utilisez « Autres solutions » ci-dessous.");
+    say("Votre messagerie devrait s’ouvrir avec le brouillon prêt à être relu puis envoyé. Ce site n’envoie rien lui-même. Si rien ne s’ouvre, utilisez « Autres solutions » ci-dessous.");
     window.setTimeout(function () { busy = false; submitButton.removeAttribute("aria-disabled"); }, 1500);
   });
 
