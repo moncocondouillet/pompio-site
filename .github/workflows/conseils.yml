@@ -28,7 +28,7 @@ jobs:
       - name: Préparer les fichiers publics
         run: |
           mkdir -p _site
-          cp -r .nojekyll *.html *.css *.js sitemap.xml img fonts conseils _site/
+          cp -r .nojekyll robots.txt site.webmanifest feed.xml *.html *.css *.js sitemap.xml img fonts conseils _site/
           python3 tools/check_public.py _site
       - uses: actions/upload-pages-artifact@v3
         with:

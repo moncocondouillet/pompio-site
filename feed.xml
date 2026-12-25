@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Conseils Et Clac — Carburant et recharge électrique</title>
+    <link>https://moncocondouillet.github.io/pompio-site/conseils.html</link>
+    <atom:link href="https://moncocondouillet.github.io/pompio-site/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Chaque lundi, un conseil pratique pour payer votre carburant moins cher et trouver des bornes de recharge compatibles en France.</description>
+    <language>fr-fr</language>
+    <lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Comment trouver une borne de recharge compatible ?</title>
+      <link>https://moncocondouillet.github.io/pompio-site/conseils/electrique/bien-demarrer-avec-pompio-trouvez-une-recharge-adaptee.html</link>
+      <guid isPermaLink="true">https://moncocondouillet.github.io/pompio-site/conseils/electrique/bien-demarrer-avec-pompio-trouvez-une-recharge-adaptee.html</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Recharge</category>
+      <description>Renseignez vos prises (Type 2, Combo CCS, CHAdeMO) et la puissance de votre voiture électrique pour comparer les bornes compatibles autour de vous.</description>
+    </item>
+    <item>
+      <title>Comment comparer les prix des stations-service ?</title>
+      <link>https://moncocondouillet.github.io/pompio-site/conseils/bien-demarrer-avec-pompio-le-plein-au-bon-endroit.html</link>
+      <guid isPermaLink="true">https://moncocondouillet.github.io/pompio-site/conseils/bien-demarrer-avec-pompio-le-plein-au-bon-endroit.html</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Prix</category>
+      <description>Comparez le prix au litre, la distance et la date du prix. Calculez l’écart sur votre plein pour savoir si la station moins chère vaut le détour.</description>
+    </item>
+  </channel>
+</rss>

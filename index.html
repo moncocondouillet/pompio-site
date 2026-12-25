@@ -3,10 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Prix des carburants et bornes de recharge | Et Clac</title>
-  <meta name="description" content="Comparez les prix datés des stations-service près de vous et trouvez une borne de recharge compatible en France. Application Android gratuite et sans compte.">
+  <title>Comparateur prix carburant et bornes de recharge | Et Clac</title>
+  <meta name="description" content="Comparez les prix officiels des carburants (Gazole, SP95-E10, E85…) et trouvez une borne de recharge compatible en France. Gratuit, sans pub ni compte.">
+  <meta name="keywords" content="prix des carburants, comparateur prix carburant, station-service moins chère, station essence autour de moi, prix gazole, prix diesel, SP95-E10, SP98, superéthanol E85, GPLc, rupture carburant, borne de recharge voiture électrique, IRVE, Combo CCS, Type 2, carte IGN, application carburant sans pub, Et Clac">
   <link rel="canonical" href="https://moncocondouillet.github.io/pompio-site/">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="alternate" hreflang="fr-FR" href="https://moncocondouillet.github.io/pompio-site/">
+  <link rel="alternate" hreflang="x-default" href="https://moncocondouillet.github.io/pompio-site/">
+  <link rel="alternate" type="application/rss+xml" title="Conseils Et Clac — Carburant et recharge" href="https://moncocondouillet.github.io/pompio-site/feed.xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0E211B">
   <script>document.documentElement.classList.add("js");</script>
 
@@ -18,27 +23,60 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="Et Clac">
-  <meta property="og:title" content="Et Clac — La bonne station, au bon prix. Carburant et recharge.">
-  <meta property="og:description" content="Prix officiels des carburants et bornes de recharge autour de vous. Gratuit, sans compte, sans publicité.">
+  <meta property="og:title" content="Et Clac — Comparateur prix carburant et bornes de recharge">
+  <meta property="og:description" content="Station-service la moins chère autour de vous (Gazole, SP95-E10, E85…) et bornes de recharge compatibles en France. Gratuit, sans compte ni publicité.">
   <meta property="og:image" content="https://moncocondouillet.github.io/pompio-site/img/banniere.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Et Clac, la bonne station. Maintenant. Carburant et recharge, prix officiels, sans compte.">
   <meta property="og:url" content="https://moncocondouillet.github.io/pompio-site/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Et Clac — Prix des carburants et bornes de recharge">
+  <meta name="twitter:description" content="Station-service la moins chère autour de vous et bornes de recharge compatibles en France. Prix officiels datés, gratuit, sans pub ni compte.">
+  <meta name="twitter:image" content="https://moncocondouillet.github.io/pompio-site/img/banniere.png">
+  <meta name="twitter:image:alt" content="Et Clac, la bonne station. Maintenant. Carburant et recharge, prix officiels, sans compte.">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "MobileApplication",
+        "@type": "Organization",
+        "@id": "https://moncocondouillet.github.io/pompio-site/#organization",
         "name": "Et Clac",
+        "alternateName": [
+          "Et Clac!",
+          "Et Clac – Carburant & recharge"
+        ],
         "url": "https://moncocondouillet.github.io/pompio-site/",
-        "description": "Et Clac compare les prix officiels datés des stations-service et vous aide à trouver une borne compatible avec votre véhicule. Sans compte, sans publicité.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://moncocondouillet.github.io/pompio-site/img/icone-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Application indépendante de comparaison des prix officiels des carburants et de recherche de bornes de recharge compatibles en France.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "France"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://moncocondouillet.github.io/pompio-site/#app",
+        "name": "Et Clac",
+        "alternateName": "Et Clac – Carburant & recharge",
+        "url": "https://moncocondouillet.github.io/pompio-site/",
+        "description": "Et Clac compare les prix officiels datés des stations-service (Gazole, SP95-E10, SP95, SP98, E85, GPLc) et vous aide à trouver une borne de recharge compatible (Type 2, Combo CCS, CHAdeMO) en France. Sans compte, sans publicité.",
         "operatingSystem": "Android 7.0 ou plus",
+        "availableOnDevice": "Android",
         "applicationCategory": "TravelApplication",
+        "applicationSubCategory": "Comparateur prix carburants et bornes de recharge",
+        "countriesSupported": "FR",
         "inLanguage": "fr-FR",
+        "isAccessibleForFree": true,
+        "softwareVersion": "1.0.0",
+        "keywords": "prix carburants, station essence moins chère, comparateur carburant, gazole, diesel, SP95-E10, SP98, E85 superéthanol, GPLc, rupture carburant, borne de recharge voiture électrique, IRVE, Combo CCS, Type 2, carte IGN",
         "image": "https://moncocondouillet.github.io/pompio-site/img/icone-512.png",
         "screenshot": [
           "https://moncocondouillet.github.io/pompio-site/img/accueil.webp",
@@ -50,23 +88,28 @@
         ],
         "featureList": [
           "Prix des carburants officiels et datés (Gazole, SP95-E10, SP95, SP98, E85, GPLc)",
-          "Bornes de recharge compatibles avec votre véhicule",
-          "Carte IGN des prix",
+          "Stations déclarées en rupture écartées automatiquement des recommandations",
+          "Bornes de recharge IRVE compatibles avec votre véhicule (Type 2, Combo CCS, CHAdeMO)",
+          "Carte IGN des prix des carburants",
           "Alerte de baisse de prix sur les stations favorites",
-          "Un conseil chaque lundi",
-          "Classement expliqué : prix, distance, date du prix",
-          "Fonctionne hors connexion",
+          "Un conseil pratique chaque lundi",
+          "Classement expliqué : prix, distance à vol d’oiseau, date du prix",
+          "Mode conduite et consultation hors connexion",
           "Sans compte, sans publicité, sans suivi"
         ],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-        "author": { "@type": "Person", "name": "MZ" }
+        "author": { "@type": "Person", "name": "MZ" },
+        "publisher": { "@id": "https://moncocondouillet.github.io/pompio-site/#organization" }
       },
       {
         "@type": "WebSite",
+        "@id": "https://moncocondouillet.github.io/pompio-site/#website",
         "name": "Et Clac",
+        "alternateName": "Et Clac – Carburant & recharge",
         "url": "https://moncocondouillet.github.io/pompio-site/",
         "inLanguage": "fr-FR",
-        "description": "Prix des carburants et bornes de recharge autour de vous, en France."
+        "publisher": { "@id": "https://moncocondouillet.github.io/pompio-site/#organization" },
+        "description": "Comparateur des prix officiels des carburants et des bornes de recharge autour de vous, en France."
       },
       {
         "@type": "FAQPage",
@@ -75,12 +118,18 @@
             "acceptedAnswer": { "@type": "Answer", "text": "Ouvrez Et Clac : la station recommandée s’affiche en haut de l’écran, avec le prix, la distance et la date du prix. Vous pouvez aussi trier par « Moins cher » ou « Plus proche », ou parcourir la carte IGN des prix." } },
           { "@type": "Question", "name": "D’où viennent les prix des carburants affichés ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Des données publiques ouvertes de la DGCCRF (prix-carburants.gouv.fr), déclarées par les stations. Chaque prix est affiché avec sa date ; un prix ancien est signalé, jamais caché. Les prix peuvent avoir changé : vérifiez sur place." } },
+          { "@type": "Question", "name": "Comment éviter les stations-service en rupture de carburant ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Et Clac reprend les ruptures temporaires ou définitives déclarées par les stations dans le flux officiel de la DGCCRF et les écarte automatiquement des recommandations pour votre carburant. Les données étant déclaratives, pensez à garder une seconde station en solution de repli." } },
           { "@type": "Question", "name": "Comment être prévenu quand un prix baisse ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Ajoutez vos stations en favoris, puis activez « Baisse de prix sur mes favoris » dans Réglages › Notifications. Et Clac vous prévient dès 2 centimes de baisse, entre 8 h et 21 h. La comparaison est faite sur votre téléphone." } },
+          { "@type": "Question", "name": "Un prix est faux ou une station est fermée : que faire ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Depuis la fiche de la station ou de la borne, touchez « Signaler un problème ». Et Clac prépare un e-mail que vous envoyez vous-même, sans votre position." } },
           { "@type": "Question", "name": "Et Clac trouve-t-il les bornes de recharge pour voiture électrique ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Oui. Et Clac s’appuie sur la Base nationale des IRVE et affiche la puissance, les prises et le tarif déclaré. Une borne n’est indiquée « compatible » que lorsque ses prises correspondent réellement à votre véhicule." } },
           { "@type": "Question", "name": "Où trouver le gazole le moins cher près de chez moi ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Choisissez « Gazole » dans Et Clac : les stations autour de vous sont classées, la moins chère est signalée, et chaque prix porte sa date. Le tri « Moins cher » et la carte des prix montrent le reste." } },
+          { "@type": "Question", "name": "Comment trouver les stations E85 (superéthanol) ou GPLc les moins chères ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sélectionnez « E85 » ou « GPLc » dans Et Clac : seules les stations qui distribuent ce carburant apparaissent, triées par recommandation, prix ou distance. Lorsque les stations sont rares autour de vous, le rayon de recherche s’élargit automatiquement jusqu’à 30 km." } },
           { "@type": "Question", "name": "Quelle application pour comparer les prix des carburants ?",
             "acceptedAnswer": { "@type": "Answer", "text": "Et Clac compare les prix officiels des carburants et vous aide à trouver des bornes de recharge autour de vous, partout en France. L’essentiel est gratuit, sans compte et sans publicité. L’application arrive bientôt sur Google Play." } },
           { "@type": "Question", "name": "Quels carburants sont pris en charge ?",
@@ -146,7 +195,7 @@
 <defs><path id="curve" d="M-110-255C-35-286 166-278 178-165S317-39 298 97S264 308 107 277S-106 312-186 219S-200 62-264-51S-221-194-110-255Z"/></defs>
 <use href="#curve" transform="rotate(0) scale(0.840)" stroke-width=".66"/><use href="#curve" transform="rotate(1.35) scale(0.873)" stroke-width=".66"/><use href="#curve" transform="rotate(2.7) scale(0.906)" stroke-width=".66"/><use href="#curve" transform="rotate(4.050000000000001) scale(0.939)" stroke-width=".66"/><use href="#curve" transform="rotate(5.4) scale(0.972)" stroke-width=".66"/><use href="#curve" transform="rotate(6.75) scale(1.005)" stroke-width=".66"/><use href="#curve" transform="rotate(8.100000000000001) scale(1.038)" stroke-width=".66"/><use href="#curve" transform="rotate(9.450000000000001) scale(1.071)" stroke-width=".66"/><use href="#curve" transform="rotate(10.8) scale(1.104)" stroke-width=".66"/><use href="#curve" transform="rotate(12.15) scale(1.137)" stroke-width=".66"/><use href="#curve" transform="rotate(13.5) scale(1.170)" stroke-width=".66"/><use href="#curve" transform="rotate(14.850000000000001) scale(1.203)" stroke-width=".66"/><use href="#curve" transform="rotate(16.200000000000003) scale(1.236)" stroke-width=".66"/><use href="#curve" transform="rotate(17.55) scale(1.269)" stroke-width=".66"/><use href="#curve" transform="rotate(18.900000000000002) scale(1.302)" stroke-width=".66"/><use href="#curve" transform="rotate(20.25) scale(1.335)" stroke-width=".66"/><use href="#curve" transform="rotate(21.6) scale(1.368)" stroke-width=".66"/><use href="#curve" transform="rotate(22.950000000000003) scale(1.401)" stroke-width=".66"/><use href="#curve" transform="rotate(24.3) scale(1.434)" stroke-width=".66"/><use href="#curve" transform="rotate(25.650000000000002) scale(1.467)" stroke-width=".66"/><use href="#curve" transform="rotate(27) scale(1.500)" stroke-width=".66"/><use href="#curve" transform="rotate(28.35) scale(1.533)" stroke-width=".66"/><use href="#curve" transform="rotate(29.700000000000003) scale(1.566)" stroke-width=".66"/><use href="#curve" transform="rotate(31.05) scale(1.599)" stroke-width=".66"/><use href="#curve" transform="rotate(32.400000000000006) scale(1.632)" stroke-width=".66"/><use href="#curve" transform="rotate(33.75) scale(1.665)" stroke-width=".66"/><use href="#curve" transform="rotate(35.1) scale(1.698)" stroke-width=".66"/><use href="#curve" transform="rotate(36.45) scale(1.731)" stroke-width=".66"/><use href="#curve" transform="rotate(37.800000000000004) scale(1.764)" stroke-width=".66"/><use href="#curve" transform="rotate(39.150000000000006) scale(1.797)" stroke-width=".66"/>
 </svg>
-<div class="phones"><button class="phone" type="button" aria-label="Agrandir l’écran Carburant" data-title="Carburant"><span class="glass"><span><img src="img/accueil.webp" width="810" height="1755" fetchpriority="high" alt="Exemple à Yerres, recommandation d’une station pour le SP95-E10 avec son prix et sa distance."></span></span></button><button class="phone" type="button" aria-label="Agrandir l’écran Recharge" data-title="Recharge"><span class="glass"><span><img src="img/recharge.webp" width="810" height="1755" fetchpriority="high" alt="Exemple à Yerres, recommandation d’une borne compatible CCS avec sa puissance et sa distance."></span></span></button></div>
+<div class="phones"><button class="phone" type="button" aria-label="Agrandir l’écran Carburant" data-title="Carburant"><span class="glass"><span><img src="img/accueil.webp" width="810" height="1755" fetchpriority="high" alt="Capture d’écran Et Clac Carburant à Yerres : station-service recommandée pour le SP95-E10 avec prix officiel au litre, date et distance."></span></span></button><button class="phone" type="button" aria-label="Agrandir l’écran Recharge" data-title="Recharge"><span class="glass"><span><img src="img/recharge.webp" width="810" height="1755" fetchpriority="high" alt="Capture d’écran Et Clac Recharge à Yerres : borne de recharge voiture électrique compatible Combo CCS avec puissance en kW et distance."></span></span></button></div>
 <div class="switcher" role="group" aria-label="Écran au premier plan"><button type="button" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h12m-10 0V4q0-2 2-2h5q2 0 2 2v17M5 10h9m0 3h1q2 0 2 2v2a2 2 0 0 0 4 0V7l-4-4m4 7h-3V5"/></svg>Carburant</button><button type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></svg>Recharge</button></div></div>
       </div>
 
@@ -378,6 +427,10 @@
         </a>
         </div>
         <!-- conseils:fin -->
+        <p class="tabs" aria-label="Rubriques Conseils">
+          <a href="conseils.html">Conseils carburant</a>
+          <a href="conseils-electrique.html">Conseils recharge électrique</a>
+        </p>
       </div>
     </section>
 
@@ -452,6 +505,10 @@
             <div class="a"><p>Des données publiques ouvertes de la DGCCRF (prix-carburants.gouv.fr), déclarées par les stations. Chaque prix est affiché avec sa date ; un prix ancien est signalé, jamais caché. Les prix peuvent avoir changé : vérifiez sur place.</p></div>
           </details>
           <details class="reveal">
+            <summary>Comment éviter les stations-service en rupture de carburant ?</summary>
+            <div class="a"><p>Et Clac reprend les ruptures temporaires ou définitives déclarées par les stations dans le flux officiel de la DGCCRF et les écarte automatiquement des recommandations pour votre carburant. Les données étant déclaratives, pensez à garder une seconde station en solution de repli.</p></div>
+          </details>
+          <details class="reveal">
             <summary>Comment être prévenu quand un prix baisse ?</summary>
             <div class="a"><p>Ajoutez vos stations en favoris, puis activez « Baisse de prix sur mes favoris » dans Réglages › Notifications. Et Clac vous prévient dès 2 centimes de baisse, entre 8 h et 21 h. La comparaison est faite sur votre téléphone.</p></div>
           </details>
@@ -466,6 +523,10 @@
           <details class="reveal">
             <summary>Où trouver le gazole le moins cher près de chez moi ?</summary>
             <div class="a"><p>Choisissez « Gazole » dans Et Clac : les stations autour de vous sont classées, la moins chère est signalée, et chaque prix porte sa date. Le tri « Moins cher » et la carte des prix montrent le reste.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Comment trouver les stations E85 (superéthanol) ou GPLc les moins chères ?</summary>
+            <div class="a"><p>Sélectionnez « E85 » ou « GPLc » dans Et Clac : seules les stations qui distribuent ce carburant apparaissent, triées par recommandation, prix ou distance. Lorsque les stations sont rares autour de vous, le rayon de recherche s’élargit automatiquement jusqu’à 30 km.</p></div>
           </details>
           <details class="reveal">
             <summary>Quelle application pour comparer les prix des carburants ?</summary>

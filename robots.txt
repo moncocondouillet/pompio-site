@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moncocondouillet.github.io/pompio-site/sitemap.xml

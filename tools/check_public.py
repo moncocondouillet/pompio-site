@@ -47,6 +47,13 @@ def main(root):
         data = item.read_text(encoding="utf-8")
         assert not re.search(r"[\w.+-]+@gmail\.com", data, re.I), item
 
+    robots_txt = (root / "robots.txt").read_text(encoding="utf-8")
+    assert f"Sitemap: {BASE}sitemap.xml" in robots_txt, "robots.txt incomplet"
+    manifest = json.loads((root / "site.webmanifest").read_text(encoding="utf-8"))
+    assert manifest.get("name") and manifest.get("icons"), "site.webmanifest incomplet"
+    feed = ElementTree.parse(root / "feed.xml")
+    assert feed.findall("./channel/item"), "feed.xml vide"
+
     for url in urls:
         assert url.startswith(BASE), url
         source = path(url).read_text(encoding="utf-8")
@@ -54,6 +61,8 @@ def main(root):
         assert page.canonicals == [url], url
         assert "noindex" not in page.meta.get("robots", ""), url
         assert page.headings == 1 and page.meta.get("description"), url
+        for tag in ("og:title", "og:description", "og:image", "twitter:card"):
+            assert page.meta.get(tag), f"{tag} manquant sur {url}"
         if url.startswith(BASE + "conseils/"):
             assert page.meta.get("og:type") == "article", url
             scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', source, re.S)
@@ -62,6 +71,7 @@ def main(root):
             assert article["mainEntityOfPage"] == url, url
             assert article["datePublished"] == page.meta.get("article:published_time"), url
             assert article["image"].startswith(BASE) and path(article["image"]).is_file(), url
+            assert not article["image"].endswith(".svg"), f"Image SVG dans JSON-LD Article : {url}"
 
     queue = deque([BASE])
     reached = set()

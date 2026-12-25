@@ -21,9 +21,11 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+from email.utils import format_datetime
 import html
 import json
 import re
+import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,10 +36,24 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
         "septembre", "octobre", "novembre", "décembre"]
 # Pages fixes du plan du site : date de leur dernière modification.
 PAGES_FIXES = {"": "2026-12-25", "partenariats.html": "2026-12-25"}
+ARCHIVE_MAJ = "2026-12-25"
 # Le premier conseil a été avancé sur le site uniquement.
 PREMIER_PLEIN = "bien-demarrer-avec-pompio-le-plein-au-bon-endroit"
+PREMIER_VE = "bien-demarrer-avec-pompio-trouvez-une-recharge-adaptee"
 DATES_WEB = {PREMIER_PLEIN: "2026-12-18"}
-MISES_A_JOUR = {PREMIER_PLEIN: "2026-12-19"}
+MISES_A_JOUR = {PREMIER_PLEIN: "2026-12-25", PREMIER_VE: "2026-12-25"}
+SEO_ARTICLES = {
+    PREMIER_PLEIN: (
+        "Comment comparer les prix des stations-service ?",
+        "Comparez le prix au litre, la distance et la date du prix. "
+        "Calculez l’écart sur votre plein pour savoir si la station moins chère vaut le détour.",
+    ),
+    PREMIER_VE: (
+        "Comment trouver une borne de recharge compatible ?",
+        "Renseignez vos prises (Type 2, Combo CCS, CHAdeMO) et la puissance de votre voiture électrique "
+        "pour comparer les bornes compatibles autour de vous.",
+    ),
+}
 
 # Cette capture ne peut être affichée qu’une fois le conseil paru.
 CAPTURE_SLUG = "route-des-vacances-dhiver-quand-faut-il-faire-le-plein"
@@ -64,6 +80,30 @@ def date_fr(d: dt.date, jour: bool = False, annee: bool = True) -> str:
     return f"{JOURS[d.weekday()]} {s}" if jour else s
 
 
+def img_size(rel_path: str) -> tuple[int, int] | None:
+    """Lit les dimensions d'un PNG ou WebP sans dépendance externe."""
+    p = ROOT / rel_path
+    if not p.is_file():
+        return None
+    data = p.read_bytes()[:40]
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        return struct.unpack(">II", data[16:24])
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP" and len(data) >= 30:
+        chunk = data[12:16]
+        if chunk == b"VP8X":
+            return (1 + int.from_bytes(data[24:27], "little"), 1 + int.from_bytes(data[27:30], "little"))
+        if chunk == b"VP8 " and data[23:26] == b"\x9d\x01\x2a":
+            return (struct.unpack("<H", data[26:28])[0] & 0x3FFF, struct.unpack("<H", data[28:30])[0] & 0x3FFF)
+        if chunk == b"VP8L" and data[20] == 0x2F:
+            bits = struct.unpack("<I", data[21:25])[0]
+            return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+    return None
+
+
+def title_with_brand(titre: str) -> str:
+    return titre if "et clac" in titre.lower() else f"{titre} | Et Clac"
+
+
 class Rubrique:
     """Une famille de conseils : thermique ou électrique."""
 
@@ -71,7 +111,9 @@ class Rubrique:
         self.cle, self.page, self.dossier, self.dessins, self.nom = cle, page, dossier, dessins, nom
         data = json.loads((ROOT / "data" / fichier).read_text(encoding="utf-8"))
         vis = data.get("visualSystem", {})
-        self.svg = {k: v.get("file") for k, v in vis.get("level1", {}).get("catalog", {}).items()}
+        catalog = vis.get("level1", {}).get("catalog", {})
+        self.svg = {k: v.get("file") for k, v in catalog.items()}
+        self.svg_name = {k: v.get("name", "") for k, v in catalog.items()}
         self.photo = {k: Path(v.get("file", "")).name for k, v in vis.get("level2", {}).get("catalog", {}).items()}
         self.articles = []
         for a in data.get("articles", []):
@@ -102,6 +144,11 @@ class Rubrique:
         if s and (ROOT / self.dessins / Path(s).name).exists():
             return f"{self.dessins}/{Path(s).name}"
         return "img/conseils/photo/road-general.webp"
+
+    def image_alt(self, a: dict) -> str:
+        v = a.get("visual") or {}
+        label = self.svg_name.get(v.get("masterSvg") or "")
+        return f"Illustration : {label}." if label else f"Illustration de l’article : {a['title']}."
 
     def url(self, a: dict) -> str:
         return f"{self.dossier}/{a['slug']}.html"
@@ -142,9 +189,15 @@ def prefixer(fragment: str, prefixe: str) -> str:
 
 
 def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, extra_head: str = "",
-         og_image: str = "img/banniere.png", *, kind: str = "website", indexable: bool = True) -> str:
+         og_image: str = "img/banniere.png", *, kind: str = "website", indexable: bool = True,
+         keywords: str = "", og_alt: str = "") -> str:
     entete, pied = gabarit()
-    robots = "index, follow, max-image-preview:large" if indexable else "noindex, follow"
+    robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" if indexable else "noindex, follow"
+    kw_meta = f'  <meta name="keywords" content="{esc(keywords)}">\n' if keywords else ""
+    size = img_size(og_image)
+    og_dims = (f'  <meta property="og:image:width" content="{size[0]}">\n'
+               f'  <meta property="og:image:height" content="{size[1]}">\n') if size else ""
+    img_alt = esc(og_alt or titre)
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -152,7 +205,11 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(titre)}</title>
   <meta name="description" content="{esc(description)}">
-  <link rel="canonical" href="{BASE}{chemin}">
+{kw_meta}  <link rel="canonical" href="{BASE}{chemin}">
+  <link rel="alternate" hreflang="fr-FR" href="{BASE}{chemin}">
+  <link rel="alternate" hreflang="x-default" href="{BASE}{chemin}">
+  <link rel="alternate" type="application/rss+xml" title="Conseils Et Clac — Carburant et recharge" href="{BASE}feed.xml">
+  <link rel="manifest" href="{prefixe}site.webmanifest">
   <meta name="robots" content="{robots}">
   <meta name="theme-color" content="#0E211B">
   <script>document.documentElement.classList.add("js");</script>
@@ -166,8 +223,13 @@ def page(titre: str, description: str, chemin: str, corps: str, prefixe: str, ex
   <meta property="og:title" content="{esc(titre)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:image" content="{BASE}{og_image}">
+{og_dims}  <meta property="og:image:alt" content="{img_alt}">
   <meta property="og:url" content="{BASE}{chemin}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(titre)}">
+  <meta name="twitter:description" content="{esc(description)}">
+  <meta name="twitter:image" content="{BASE}{og_image}">
+  <meta name="twitter:image:alt" content="{img_alt}">
 {extra_head}  <script src="{prefixe}script.js" defer></script>
 </head>
 <body>
@@ -301,11 +363,31 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
     capture = any(a["slug"] == CAPTURE_SLUG for r in (rub, autre) for a in r.parus(today))
     scene = ('<div class="stage reveal">\n          <div class="device"><img src="img/article.webp" width="540" height="1170" loading="lazy" decoding="async" '
              'alt="Un conseil dans l’application : « En bref », puis les stations autour de vous."></div>\n        </div>\n        ') if capture else ""
+    if rub.cle == "thermique":
+        meta_rub = "Et Clac · conseils carburant"
+        h1_rub = "Conseils carburant,<br>chaque lundi."
+        lead_rub = ("Chaque semaine, un conseil concret pour payer votre plein moins cher : "
+                    "prix des carburants, stations-service, ruptures et grands départs.")
+        titre = "Conseils carburant : payer son plein moins cher | Et Clac"
+        desc = ("Guides pratiques chaque lundi pour payer votre carburant moins cher en France : "
+                "prix des stations-service, Gazole, SP95-E10, E85, ruptures et grands départs.")
+        kw = "conseils carburant, économiser essence, prix gazole, SP95-E10, E85, station-service moins chère, consommation voiture, départs vacances, Et Clac"
+        crumb_label = "Conseils carburant"
+    else:
+        meta_rub = "Et Clac · conseils recharge électrique"
+        h1_rub = "Conseils recharge,<br>chaque lundi."
+        lead_rub = ("Chaque semaine, un conseil concret pour rouler et recharger sereinement : "
+                    "bornes compatibles, puissance, tarifs au kWh, autonomie et longs trajets.")
+        titre = "Conseils recharge électrique : bornes et budget | Et Clac"
+        desc = ("Guides pratiques chaque lundi pour la voiture électrique : bornes de recharge "
+                "compatibles (Type 2, Combo CCS), tarifs au kWh, autonomie, hiver et longs trajets.")
+        kw = "conseils voiture électrique, borne de recharge compatible, Type 2, Combo CCS, tarif kWh recharge, autonomie électrique, IRVE, longs trajets, Et Clac"
+        crumb_label = "Conseils recharge électrique"
     corps = f"""  <main id="contenu" class="tips-page">
     <div class="wrap tips-top">
-      <p class="meta">Et Clac · conseils</p>
-      <h1>Un conseil<br>chaque lundi.</h1>
-      <p class="lead-doc">Carburant ou recharge : chaque semaine, un conseil clair pour dépenser moins et rouler l’esprit tranquille. Avant chaque grand départ, le conseil du moment passe à la une.</p>
+      <p class="meta">{meta_rub}</p>
+      <h1>{h1_rub}</h1>
+      <p class="lead-doc">{lead_rub}</p>
       {onglets}
 
       {haut}
@@ -322,12 +404,41 @@ def page_archive(rub: Rubrique, autre: Rubrique, today: dt.date) -> str:
     </div>
   </main>
 """
-    sujet = "carburant" if rub.cle == "thermique" else "recharge électrique"
-    titre = (f"Conseils {sujet} : payer moins et mieux rouler, chaque lundi | Et Clac")
-    desc = ("Chaque lundi, un conseil pratique pour dépenser moins en carburant : prix, plein, départs en vacances, consommation."
-            if rub.cle == "thermique" else
-            "Chaque lundi, un conseil pratique pour la voiture électrique : recharge, bornes, autonomie, coût, longs trajets.")
-    return typo_page(page(titre, desc, rub.page, corps, "", indexable=bool(parus)))
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "name": typo(titre),
+                "description": typo(desc),
+                "url": BASE + rub.page,
+                "inLanguage": "fr-FR",
+                "isPartOf": {"@type": "WebSite", "@id": BASE + "#website", "name": "Et Clac", "url": BASE},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": idx,
+                            "url": BASE + rub.url(art),
+                            "name": typo(art["title"]),
+                        }
+                        for idx, art in enumerate(reversed(parus), 1)
+                    ],
+                },
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Et Clac", "item": BASE},
+                    {"@type": "ListItem", "position": 2, "name": crumb_label, "item": BASE + rub.page},
+                ],
+            },
+        ],
+    }
+    extra = '  <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
+    return typo_page(page(titre, desc, rub.page, corps, "", extra, indexable=bool(parus), keywords=kw,
+                          og_alt="Et Clac, la bonne station. Maintenant. Conseils carburant et recharge."))
 
 
 def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
@@ -348,13 +459,15 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         d = (f'<a class="next" href="{suiv["slug"]}.html"><span>Conseil suivant</span><b>{esc(suiv["title"])}</b></a>' if suiv else "<span></span>")
         nav = f'\n      <nav class="art-nav" aria-label="Autres conseils">{g}{d}</nav>'
     appel = esc((a.get("cta") or {}).get("label") or "Comparer les stations autour de moi")
+    rub_lien = "Conseils carburant" if rub.cle == "thermique" else "Conseils recharge électrique"
+    fig_alt = rub.image_alt(a)
     corps = f"""  <main id="contenu" class="article">
     <article class="wrap art">
-      <p class="meta"><a href="{prefixe}{rub.page}">Conseils</a> · {esc(a.get('category', 'Conseil'))}</p>
+      <p class="meta"><a href="{prefixe}{rub.page}">{rub_lien}</a> · {esc(a.get('category', 'Conseil'))}</p>
       <h1>{esc(a['title'])}</h1>
       <p class="art-lead">{esc(a.get('lead', ''))}</p>
       <p class="tip-meta"><time datetime="{a['publishAt']}">{date_fr(a['_date'], jour=True)}</time> · {a.get('readTimeMinutes', 3)}{NB}min de lecture</p>
-      <figure class="art-fig reveal"><img src="{prefixe}{img}" width="960" height="540" decoding="async" alt=""></figure>
+      <figure class="art-fig reveal"><img src="{prefixe}{img}" width="960" height="540" decoding="async" alt="{esc(fig_alt)}"></figure>
       <div class="art-body">
         <aside class="panel charter art-brief reveal" aria-label="En bref">
           <p class="lbl">En bref</p>
@@ -382,34 +495,48 @@ def page_article(a: dict, rub: Rubrique, parus: list[dict]) -> str:
         corps = modele.substitute(blocs, lead=esc(a["lead"]), jour=date_fr(a["_date"]),
                                   date=a["publishAt"], photo=img, resume=bref, nav=nav, fleche=FLECHE)
     chemin = rub.url(a)
-    titre = a["title"]
-    description = a.get("lead", "")
-    if a["slug"] == PREMIER_PLEIN:
-        titre = "Comment comparer les prix des stations-service ?"
-        description = ("Comparez le prix au litre, la distance et la date du prix. "
-                       "Calculez l’écart sur votre plein pour savoir si la station moins chère vaut le détour.")
+    titre, description = SEO_ARTICLES.get(a["slug"], (a["title"], a.get("lead", "")))
+    og = img if img.endswith(".webp") else "img/banniere.png"
+    og_alt = fig_alt if og != "img/banniere.png" else f"{titre} — Et Clac"
+    date_mod = MISES_A_JOUR.get(a["slug"], a["publishAt"])
+    base_kw = (["prix carburant", "station-service", "Et Clac"]
+               if rub.cle == "thermique"
+               else ["borne de recharge", "voiture électrique", "IRVE", "Et Clac"])
+    tags = []
+    for t in [*a.get("tags", []), *base_kw]:
+        if t and t.lower() not in {x.lower() for x in tags}:
+            tags.append(t)
+    words = len(re.findall(r"\w+", " ".join([a["title"], a.get("lead", ""), *a.get("summary", []),
+                                            *(f"{s.get('title', '')} {s.get('body', '')}" for s in a["sections"]),
+                                            a.get("caution", "")])))
     ld = {
         "@context": "https://schema.org",
         "@graph": [
             {"@type": "Article", "headline": typo(titre), "description": typo(description),
-             "datePublished": a["publishAt"], "dateModified": MISES_A_JOUR.get(a["slug"], a["publishAt"]), "inLanguage": "fr-FR",
-             "articleSection": a.get("category", "Conseil"), "keywords": ", ".join(a.get("tags", [])),
-             "image": BASE + img, "mainEntityOfPage": BASE + chemin,
-             "author": {"@type": "Organization", "name": "Et Clac", "url": BASE},
-             "publisher": {"@type": "Organization", "name": "Et Clac", "url": BASE,
-                           "logo": {"@type": "ImageObject", "url": BASE + "img/icone-512.png"}}},
+             "datePublished": a["publishAt"], "dateModified": date_mod, "inLanguage": "fr-FR",
+             "articleSection": a.get("category", "Conseil"), "keywords": ", ".join(tags),
+             "wordCount": words, "timeRequired": f"PT{a.get('readTimeMinutes', 3)}M",
+             "image": BASE + og, "mainEntityOfPage": BASE + chemin,
+             "isPartOf": {"@type": "CollectionPage", "name": rub_lien, "url": BASE + rub.page},
+             "author": {"@type": "Organization", "@id": BASE + "#organization", "name": "Et Clac", "url": BASE},
+             "publisher": {"@type": "Organization", "@id": BASE + "#organization", "name": "Et Clac", "url": BASE,
+                           "logo": {"@type": "ImageObject", "url": BASE + "img/icone-512.png", "width": 512, "height": 512}}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Et Clac", "item": BASE},
-                {"@type": "ListItem", "position": 2, "name": f"Conseils {rub.nom.lower()}", "item": BASE + rub.page},
+                {"@type": "ListItem", "position": 2, "name": rub_lien, "item": BASE + rub.page},
                 {"@type": "ListItem", "position": 3, "name": typo(a["title"]), "item": BASE + chemin}]},
         ],
     }
     extra = '  <script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
     if a["slug"] == PREMIER_PLEIN:
         extra += '  <link rel="stylesheet" href="../magazine.css">\n  <script defer src="../plein.js"></script>\n'
-    og = img if img.endswith(".webp") else "img/banniere.png"
     extra += f'  <meta property="article:published_time" content="{a["publishAt"]}">\n'
-    return page(f"{titre} | Et Clac", description, chemin, corps, prefixe, extra, og, kind="article")
+    extra += f'  <meta property="article:modified_time" content="{date_mod}">\n'
+    extra += f'  <meta property="article:section" content="{esc(a.get("category", "Conseil"))}">\n'
+    for t in a.get("tags", [])[:6]:
+        extra += f'  <meta property="article:tag" content="{esc(t)}">\n'
+    return page(title_with_brand(titre), description, chemin, corps, prefixe, extra, og,
+                kind="article", keywords=", ".join(tags), og_alt=og_alt)
 
 
 def typo_page(doc: str) -> str:
@@ -434,11 +561,47 @@ def plan_du_site(rubriques: list[Rubrique], today: dt.date) -> str:
         parus = rub.parus(today)
         if not parus:
             continue
-        maj = parus[-1]["publishAt"]
+        maj = max(parus[-1]["publishAt"], ARCHIVE_MAJ)
         lignes.append(f"  <url><loc>{BASE}{rub.page}</loc><lastmod>{maj}</lastmod></url>")
         lignes += [f"  <url><loc>{BASE}{rub.url(a)}</loc><lastmod>{MISES_A_JOUR.get(a['slug'], a['publishAt'])}</lastmod></url>" for a in parus]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(lignes) + "\n</urlset>\n")
+
+
+def flux_rss(rubriques: list[Rubrique], today: dt.date) -> str:
+    tous = [a for r in rubriques for a in r.parus(today)]
+    tous.sort(key=lambda a: (a["_date"], a["slug"]), reverse=True)
+    items = []
+    for a in tous[:30]:
+        rub = a["_rub"]
+        url = BASE + rub.url(a)
+        titre, desc = SEO_ARTICLES.get(a["slug"], (a["title"], a.get("lead", "")))
+        pub = format_datetime(dt.datetime(a["_date"].year, a["_date"].month, a["_date"].day, 7, 0, tzinfo=dt.timezone.utc))
+        cat = esc(a.get("category", rub.nom))
+        items.append(
+            f"    <item>\n"
+            f"      <title>{esc(titre)}</title>\n"
+            f"      <link>{url}</link>\n"
+            f"      <guid isPermaLink=\"true\">{url}</guid>\n"
+            f"      <pubDate>{pub}</pubDate>\n"
+            f"      <category>{cat}</category>\n"
+            f"      <description>{esc(desc)}</description>\n"
+            f"    </item>"
+        )
+    build_date = format_datetime(dt.datetime(today.year, today.month, today.day, 7, 0, tzinfo=dt.timezone.utc))
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '  <channel>\n'
+        '    <title>Conseils Et Clac — Carburant et recharge électrique</title>\n'
+        f'    <link>{BASE}conseils.html</link>\n'
+        f'    <atom:link href="{BASE}feed.xml" rel="self" type="application/rss+xml"/>\n'
+        '    <description>Chaque lundi, un conseil pratique pour payer votre carburant moins cher et trouver des bornes de recharge compatibles en France.</description>\n'
+        '    <language>fr-fr</language>\n'
+        f'    <lastBuildDate>{build_date}</lastBuildDate>\n'
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
 
 
 def ecrire(chemin: Path, texte: str) -> bool:
@@ -460,7 +623,7 @@ def main() -> None:
             from zoneinfo import ZoneInfo
             today = dt.datetime.now(ZoneInfo("Europe/Paris")).date()
         except Exception:  # sans base de fuseaux : l'heure UTC + 1 h suffit pour un lundi matin
-            today = (dt.datetime.utcnow() + dt.timedelta(hours=1)).date()
+            today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)).date()
 
     th = Rubrique("thermique", "conseils-thermique.json", "conseils.html", "conseils", "img/conseils/dessin", "Thermique")
     ve = Rubrique("electrique", "conseils-electrique.json", "conseils-electrique.html", "conseils/electrique", "img/conseils/dessin-ve", "Électrique")
@@ -484,6 +647,8 @@ def main() -> None:
                 modifies.append(rub.url(a))
     if ecrire(ROOT / "sitemap.xml", plan_du_site([th, ve], today)):
         modifies.append("sitemap.xml")
+    if ecrire(ROOT / "feed.xml", flux_rss([th, ve], today)):
+        modifies.append("feed.xml")
     print(f"Conseils au {today.isoformat()} : {len(th.parus(today))} thermiques, {len(ve.parus(today))} électriques parus ; "
           f"{len(modifies)} fichier(s) modifié(s).")
     for m in modifies[:12]:
